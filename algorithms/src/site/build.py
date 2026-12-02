@@ -10,6 +10,7 @@ import html, json, os, re, shutil, sys
 import markdown
 from pygments.lexers import CppLexer
 from pygments.token import STANDARD_TYPES
+from algos import ALGOS, FAMILIES
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 OUT = os.path.join(HERE, "out", "algorithms")
@@ -54,8 +55,8 @@ CHAPTERS = [
      "69_AGWARM 69_AG1 69_AG2 69_AG3 69_AG4"),
 ]
 
-SITE_EN = "Algorithm Grader · How & Solution"
-SITE_TH = "อัลกอริทึม · วิธีคิดและโค้ดเฉลย"
+SITE_EN = "Algorithm Patterns · How & Solution"
+SITE_TH = "รูปแบบอัลกอริทึม · วิธีคิดและโค้ดเฉลย"
 
 # ---------------------------------------------------------------- helpers
 def parse(path):
@@ -92,11 +93,26 @@ def hl_lines(src):
         lines.pop()
     return lines
 
+CIRCLED = "①②③④⑤⑥⑦⑧⑨"
+def badges(h):
+    """circled digits written in code comments become coloured slot badges"""
+    return re.sub("[①-⑨]", lambda m: f'<span class="slot z{CIRCLED.index(m.group(0)) + 1}">{CIRCLED.index(m.group(0)) + 1}</span>', h)
+
 CODE_ID = [0]
-def codebox(name, src, download=None):
+def codebox(name, src, download=None, slots=None):
+    """slots: {line number (1-based): slot number} -> those lines are tinted and the first of each run gets a badge"""
     CODE_ID[0] += 1
     cid = f"code{CODE_ID[0]}"
-    body = "".join(f'<span class="ln">{l}</span>' for l in hl_lines(src))
+    slots = slots or {}
+    rows = []
+    for i, l in enumerate(hl_lines(src), 1):
+        k = slots.get(i)
+        if k:
+            first = slots.get(i - 1) != k
+            rows.append(f'<span class="ln sl z{k}">{badges(l)}' + (f'<span class="sbadge z{k}">{k}</span>' if first else "") + "</span>")
+        else:
+            rows.append(f'<span class="ln">{badges(l)}</span>')
+    body = "".join(rows)
     dl = f'<a href="{download}" download>⬇ .cpp</a>' if download else ""
     return (f'<div class="codebox"><div class="cbar"><span>{E(name)}</span><span class="sp"></span>{dl}'
             f'<button data-copy="{cid}">Copy</button></div>'
@@ -111,12 +127,15 @@ def md(text, ctx):
     def fence(m):
         lang, body = m.group(1).strip(), m.group(2)
         if lang in ("cpp", "c++"):
-            return hole('<pre class="snip hl">' + "\n".join(hl_lines(body)) + "</pre>")
+            return hole('<pre class="snip hl">' + badges("\n".join(hl_lines(body))) + "</pre>")
         return hole(f'<pre class="diagram">{E(body)}</pre>')
     text = re.sub(r"^```([^\n]*)\n(.*?)\n```[ \t]*$", fence, text, flags=re.S | re.M)
     text = re.sub(r"\{\{code\}\}", lambda m: hole(ctx["code"]), text)
     text = re.sub(r"\{\{viz(?::([\w-]+))?\}\}", lambda m: hole(
         f'<div class="viz" data-viz="{ctx["id"] + (":" + m.group(1) if m.group(1) else "")}"></div>'), text)
+    if "prob" in ctx:
+        text = re.sub(r"\{\{prob:([\w]+)\}\}", lambda m: hole(ctx["prob"](m.group(1), ctx["lang"])), text)
+        text = re.sub(r"\{\{map:([^}]*)\}\}", lambda m: hole(ctx["map"](m.group(1))), text)
     text = re.sub(r"\{\{tested\}\}", lambda m: hole(ctx.get("tested", "")), text)
     # callout boxes
     out, stack = [], []
@@ -143,13 +162,24 @@ def md(text, ctx):
         ctx.setdefault("toc_" + ctx["lang"], []).append((slug, re.sub("<[^>]+>", "", inner)))
         return f'<h2 id="{slug}"><span class="sn">{n[0]}</span>{inner}</h2>'
     h = re.sub(r"<h2>(.*?)</h2>", h2, h)
-    return h
+    return badges(h)
 
 def both(en, th, tag="span"):
     return f'<{tag} class="en">{en}</{tag}><{tag} class="th">{th}</{tag}>'
 
 # ---------------------------------------------------------------- page shell
-def shell(title, body, side, color="#3d5afe", scripts=()):
+PINK, BLUE = "#c2185b", "#1d4ed8"
+FAM = {f[0]: f for f in FAMILIES}
+ALGO_OF = {}                     # pid -> (algorithm index, step number 1..)
+for ai, a in enumerate(ALGOS):
+    for k, pid in enumerate(a[6].split(), 1):
+        ALGO_OF[pid] = (ai, k)
+def acolor(ai):
+    return PINK if ai % 2 == 0 else BLUE
+def apage(ai):
+    return f"alg-{ALGOS[ai][0]}.html"
+
+def shell(title, body, side, color=PINK, scripts=()):
     sc = "".join(f'<script src="{s}"></script>' for s in scripts)
     return f"""<!DOCTYPE html>
 <html lang="en" data-lang="en">
@@ -158,7 +188,7 @@ def shell(title, body, side, color="#3d5afe", scripts=()):
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{E(title)}</title>
 <link rel="stylesheet" href="assets/site.css">
-<script>(function(){{try{{var l=localStorage.getItem('alg-lang'),t=localStorage.getItem('alg-theme');var h=document.documentElement;if(l)h.dataset.lang=l;h.dataset.theme=t||((window.matchMedia&&matchMedia('(prefers-color-scheme: dark)').matches)?'dark':'light');}}catch(e){{}}}})();</script>
+<script>(function(){{try{{var l=localStorage.getItem('alg-lang'),t=localStorage.getItem('alg-theme');var h=document.documentElement;if(l)h.dataset.lang=l;h.dataset.theme=t||'light';}}catch(e){{}}}})();</script>
 <style>:root{{--chc:{color}}}</style>
 </head>
 <body>
@@ -182,18 +212,30 @@ def shell(title, body, side, color="#3d5afe", scripts=()):
 """
 
 def sidebar(probs, current=None):
+    cur_algo = ALGO_OF[current][0] if current in ALGO_OF else (int(current[4:]) if current and current.startswith("algo") else None)
     s = ['<input id="search" class="search" placeholder="Search problems… / ค้นหา…">',
-         f'<ul><li><a href="index.html" class="{"on" if current == "home" else ""}">{both("🏠 Home", "🏠 หน้าแรก")}</a></li></ul>']
-    for ch in CHAPTERS:
-        num, slug, en, th, col = ch[:5]
-        s.append(f'<h4 style="--chc:{col}"><span class="num">{num}</span><a href="ch{num}.html" class="{"on" if current == "ch" + num else ""}">{both(E(en), E(th))}</a></h4><ul>')
-        for pid in ch[7].split():
-            p = probs.get(pid)
-            if not p:
+         f'<ul><li><a href="index.html" class="{"on" if current == "home" else ""}">{both("🏠 Home: all algorithms", "🏠 หน้าแรก: อัลกอริทึมทั้งหมด")}</a></li></ul>']
+    fam = None
+    for ai, a in enumerate(ALGOS):
+        slug, fk, en, th = a[:4]
+        if fk != fam:
+            fam = fk
+            s.append(f'<div class="fam">{both(E(FAM[fk][1]), E(FAM[fk][2]))}</div>')
+        opened = " open" if ai == cur_algo else ""
+        on = "on" if current == "algo" + str(ai) else ""
+        s.append(f'<details class="alg" style="--chc:{acolor(ai)}"{opened}><summary><span class="num">{ai + 1:02d}</span>'
+                 f'<a href="{apage(ai)}" class="{on}">{both(E(en), E(th))}</a></summary><ul>')
+        for k, pid in enumerate(a[6].split(), 1):
+            if pid not in probs:
                 continue
             on = "on" if current == pid else ""
-            s.append(f'<li><a class="{on}" href="{pid}.html"><span class="pid">{pid}</span></a></li>')
-        s.append("</ul>")
+            s.append(f'<li><a class="{on}" href="{pid}.html"><span class="k">{k}</span><span class="pid">{pid}</span></a></li>')
+        s.append("</ul></details>")
+    s.append(f'<div class="fam">{both("By course chapter", "ตามบทของคอร์ส")}</div><ul class="chs">')
+    for ch in CHAPTERS:
+        on = "on" if current == "ch" + ch[0] else ""
+        s.append(f'<li><a class="{on}" href="ch{ch[0]}.html"><span class="pid">{ch[0]}</span>{both(E(ch[2]), E(ch[3]))}</a></li>')
+    s.append("</ul>")
     return "\n".join(s)
 
 def stars(n):
@@ -207,22 +249,27 @@ def main():
     shutil.copytree(os.path.join(HERE, "assets"), os.path.join(OUT, "assets"))
     os.makedirs(os.path.join(OUT, "viz"))
 
+    chapter_of = {pid: ch for ch in CHAPTERS for pid in ch[7].split()}
     probs, missing, order = {}, [], []
-    for ch in CHAPTERS:
-        for pid in ch[7].split():
-            order.append((pid, ch))
+    for a in ALGOS:
+        for pid in a[6].split():
             path = os.path.join(HERE, "p", pid + ".md")
             if not os.path.exists(path):
                 missing.append(pid); continue
             meta, en, th = parse(path)
-            probs[pid] = dict(meta=meta, en=en, th=th, ch=ch)
-    order = [(pid, ch) for pid, ch in order if pid in probs]
+            probs[pid] = dict(meta=meta, en=en, th=th, ch=chapter_of[pid])
+            order.append(pid)
+
+    def tl(m):   # (EN title, TH title)
+        return m["title"], m.get("title_th", m["title"])
 
     warnings = []
-    for idx, (pid, ch) in enumerate(order):
-        P = probs[pid]; meta = P["meta"]
-        num, slug, cen, cth, col = ch[:5]
+    code_files = {}
+    for idx, pid in enumerate(order):
+        P = probs[pid]; meta = P["meta"]; ch = P["ch"]
+        ai, step = ALGO_OF[pid]; A = ALGOS[ai]; col = acolor(ai)
         files = [f.strip() for f in meta.get("files", f"sol/{pid}/main.cpp").split(",") if f.strip()]
+        code_files[pid] = files
         code_html = []
         for f in files:
             src = open(os.path.join(HERE, f), encoding="utf-8").read()
@@ -254,22 +301,25 @@ def main():
             warnings.append(f"{pid}: no visualizer")
         tags_en = [t.strip() for t in meta.get("tech", "").split(",") if t.strip()]
         tags_th = [t.strip() for t in meta.get("tech_th", meta.get("tech", "")).split(",") if t.strip()]
-        chips = ('<div class="chips">' + "".join(f'<span class="chip t en">{E(t)}</span>' for t in tags_en) +
+        nsteps = len(A[6].split())
+        chips = ('<div class="chips">' +
+                 f'<a class="chip alg" href="{apage(ai)}#en-{pid}">{both("Algorithm: " + E(A[2]) + f" · step {step} of {nsteps}", "อัลกอริทึม: " + E(A[3]) + f" · ขั้นที่ {step} จาก {nsteps}")}</a>' +
+                 "".join(f'<span class="chip t en">{E(t)}</span>' for t in tags_en) +
                  "".join(f'<span class="chip t th">{E(t)}</span>' for t in tags_th) +
                  (f'<span class="chip cx">{E(meta["complexity"])}</span>' if meta.get("complexity") else "") +
                  f'<span class="chip"><span class="stars">{stars(int(meta.get("stars", "1")))}</span></span></div>')
         toc = lambda lang: '<div class="toc ' + lang + '">' + "".join(f'<a href="#{s}">{n + 1}. {E(t)}</a>' for n, (s, t) in enumerate(ctx.get("toc_" + lang, []))) + "</div>"
         pdf = meta.get("pdf", f"C:\\dataAlgoGraderProblems\\{pid}\\problem.pdf")
-        prev_ = order[idx - 1][0] if idx > 0 else None
-        next_ = order[idx + 1][0] if idx + 1 < len(order) else None
+        prev_ = order[idx - 1] if idx > 0 else None
+        next_ = order[idx + 1] if idx + 1 < len(order) else None
         def pn_link(q, cls, en, th):
             if not q: return "<span style='flex:1'></span>"
             t = probs[q]["meta"]
             return f'<a class="{cls}" href="{q}.html"><small>{both(en, th)}</small><b>{q}</b> · {both(E(t["title"]), E(t.get("title_th", t["title"])))}</a>'
         body = f"""
-<div class="crumb"><a href="index.html">{both("Home", "หน้าแรก")}</a> › <a href="ch{num}.html">{num} · {both(E(cen), E(cth))}</a></div>
+<div class="crumb"><a href="index.html">{both("Home", "หน้าแรก")}</a> › <a href="{apage(ai)}">{ai + 1:02d} · {both(E(A[2]), E(A[3]))}</a> › {pid}</div>
 <div class="phead">
-<div class="pidbig">{pid}</div>
+<div class="pidbig">{pid} <span class="chref">· {both("course chapter", "บทในคอร์ส")} <a href="ch{ch[0]}.html">{ch[0]}</a></span></div>
 <h1>{both(E(meta["title"]), E(meta.get("title_th", meta["title"])))}</h1>
 {chips}
 <div class="lead">{both(E(meta.get("key", "")), E(meta.get("key_th", meta.get("key", ""))), "p")}</div>
@@ -284,32 +334,108 @@ def main():
         open(os.path.join(OUT, pid + ".html"), "w", encoding="utf-8").write(
             shell(title, body, sidebar(probs, pid), col, scripts))
 
-    # chapter pages
+    # ------------------------------------------------ algorithm pages
+    def prob_head(pid, lang):
+        m = probs[pid]["meta"]; ai, k = ALGO_OF[pid]
+        t_en, t_th = tl(m)
+        key = m.get("key", "") if lang == "en" else m.get("key_th", m.get("key", ""))
+        link = "Full page: how + step-by-step visualizer →" if lang == "en" else "หน้าเต็ม: วิธีคิด + ภาพจำลองทีละขั้น →"
+        return (f'<div class="probhead" id="{lang}-{pid}"><span class="stepn">{k}</span><div class="pbody">'
+                f'<div class="pidline"><code>{pid}</code> <span class="stars">{stars(int(m.get("stars", "1")))}</span></div>'
+                f'<h3>{E(t_en if lang == "en" else t_th)}</h3><div class="pkey">{E(key)}</div>'
+                f'<a class="full" href="{pid}.html">{link}</a></div></div>')
+
+    def map_code(arg):
+        parts = arg.split()
+        pid, rest = parts[0], parts[1:]
+        files = code_files[pid]
+        f = files[0]
+        if rest and rest[0].startswith("@"):
+            want = rest.pop(0)[1:]
+            f = next(x for x in files if os.path.basename(x) == want)
+        slots = {}
+        for r in rest:
+            k, _, spans = r.partition("=")
+            for sp in spans.split(","):
+                a_, _, b_ = sp.partition("-")
+                for ln in range(int(a_), int(b_ or a_) + 1):
+                    slots[ln] = int(k)
+        src = open(os.path.join(HERE, f), encoding="utf-8").read()
+        nlines = len(src.rstrip("\n").split("\n"))
+        if slots and max(slots) > nlines:
+            warnings.append(f"map {pid}: line {max(slots)} > {nlines}")
+        return codebox(f"{pid} / {os.path.basename(f)}", src, f"code/{pid}__{os.path.basename(f)}", slots)
+
+    for ai, A in enumerate(ALGOS):
+        slug, fk, en, th, sen, sth, ids = A
+        col = acolor(ai)
+        path = os.path.join(HERE, "a", slug + ".md")
+        bodies = {"en": "", "th": ""}
+        ctx = {"id": "alg-" + slug, "code": "", "prob": prob_head, "map": map_code}
+        meta = {}
+        if os.path.exists(path):
+            meta, ben, bth = parse(path)
+            for lang, b in (("en", ben), ("th", bth)):
+                ctx["lang"] = lang
+                bodies[lang] = md(b, ctx)
+                for k in ("{{", "}}", ":::", "```", "HOLE"):
+                    if k in bodies[lang]:
+                        warnings.append(f"alg {slug}/{lang}: leftover {k}")
+                for pid in ids.split():
+                    if f'id="{lang}-{pid}"' not in bodies[lang]:
+                        warnings.append(f"alg {slug}/{lang}: no section for {pid}")
+        else:
+            warnings.append(f"alg {slug}: no page source")
+        scripts = []
+        vz = os.path.join(HERE, "viz", f"alg-{slug}.js")
+        if os.path.exists(vz):
+            shutil.copy(vz, os.path.join(OUT, "viz", f"alg-{slug}.js")); scripts.append(f"viz/alg-{slug}.js")
+        ladder = lambda lang: (f'<div class="ladder {lang}">' + "".join(
+            f'<a href="#{lang}-{pid}"><span class="stepn">{k}</span><span class="lt"><code>{pid}</code>'
+            f'<span>{E(tl(probs[pid]["meta"])[0 if lang == "en" else 1])}</span></span></a>'
+            for k, pid in enumerate(ids.split(), 1) if pid in probs) + "</div>")
+        toc = lambda lang: '<div class="toc ' + lang + '">' + "".join(f'<a href="#{s}">{n + 1}. {E(t)}</a>' for n, (s, t) in enumerate(ctx.get("toc_" + lang, []))) + "</div>"
+        pv = f'<a class="pv" href="{apage(ai - 1)}"><small>{both("← previous algorithm", "← อัลกอริทึมก่อนหน้า")}</small>{both(E(ALGOS[ai - 1][2]), E(ALGOS[ai - 1][3]))}</a>' if ai > 0 else "<span style='flex:1'></span>"
+        nx = f'<a class="nx" href="{apage(ai + 1)}"><small>{both("next algorithm →", "อัลกอริทึมถัดไป →")}</small>{both(E(ALGOS[ai + 1][2]), E(ALGOS[ai + 1][3]))}</a>' if ai + 1 < len(ALGOS) else "<span style='flex:1'></span>"
+        cx = f'<span class="chip cx">{E(meta["complexity"])}</span>' if meta.get("complexity") else ""
+        body = f"""
+<div class="crumb"><a href="index.html">{both("Home", "หน้าแรก")}</a> › {both(E(FAM[fk][1]), E(FAM[fk][2]))}</div>
+<div class="phead">
+<div class="pidbig">{both("Algorithm", "อัลกอริทึม")} {ai + 1:02d}</div>
+<h1>{both(E(en), E(th))}</h1>
+<div class="lead">{both(E(sen), E(sth), "p")}</div>
+<div class="chips"><span class="chip t">{len(ids.split())} {both("problems", "ข้อ")}</span>{cx}</div>
+<h4 class="lh">{both("The ladder: problems in the order they are mapped below", "บันได: โจทย์เรียงตามลำดับที่จะไล่ด้านล่าง")}</h4>
+{ladder("en")}{ladder("th")}
+{toc("en")}{toc("th")}
+</div>
+<div class="md en">{bodies["en"]}</div>
+<div class="md th">{bodies["th"]}</div>
+<div class="pn">{pv}{nx}</div>
+"""
+        open(os.path.join(OUT, apage(ai)), "w", encoding="utf-8").write(
+            shell(f"{en} · {SITE_EN}", body, sidebar(probs, "algo" + str(ai)), col, scripts))
+
+    # ------------------------------------------------ chapter pages (course order)
     for ch in CHAPTERS:
-        num, slug, en, th, col, sen, sth, ids = ch
+        num, slug, en, th, _col, sen, sth, ids = ch
         cp = os.path.join(HERE, "c", num + ".md")
         intro_en = intro_th = ""
-        scripts = []
         if os.path.exists(cp):
             _, ien, ith = parse(cp)
             ctx = {"id": "ch" + num, "code": ""}
             ctx["lang"] = "en"; intro_en = md(ien, ctx)
             ctx["lang"] = "th"; intro_th = md(ith, ctx)
-            vz = os.path.join(HERE, "viz", "ch" + num + ".js")
-            if os.path.exists(vz):
-                shutil.copy(vz, os.path.join(OUT, "viz", "ch" + num + ".js")); scripts.append(f"viz/ch{num}.js")
-        else:
-            warnings.append(f"chapter {num}: no primer")
         items = []
         for pid in ids.split():
             if pid not in probs: continue
-            m = probs[pid]["meta"]
-            items.append(f'<a href="{pid}.html"><span class="pid">{pid}</span><span class="pt">{both(E(m["title"]), E(m.get("title_th", m["title"])))}</span>'
+            m = probs[pid]["meta"]; ai, k = ALGO_OF[pid]
+            items.append(f'<a href="{pid}.html" style="--chc:{acolor(ai)}"><span class="pid">{pid}</span><span class="pt">{both(E(m["title"]), E(m.get("title_th", m["title"])))}</span>'
                          f'<span class="stars">{stars(int(m.get("stars", "1")))}</span>'
-                         f'<span class="pk">{both(E(m.get("key", "")), E(m.get("key_th", m.get("key", ""))))}</span></a>')
+                         f'<span class="pk">{both("Algorithm: " + E(ALGOS[ai][2]), "อัลกอริทึม: " + E(ALGOS[ai][3]))}</span></a>')
         body = f"""
-<div class="crumb"><a href="index.html">{both("Home", "หน้าแรก")}</a> › {num}</div>
-<div class="pidbig phead"><span class="pidbig">{both("Chapter", "บทที่")} {num}</span></div>
+<div class="crumb"><a href="index.html">{both("Home", "หน้าแรก")}</a> › {both("course chapter", "บทในคอร์ส")} {num}</div>
+<div class="phead"><span class="pidbig">{both("Course chapter", "บทในคอร์ส")} {num}</span></div>
 <h1>{both(E(en), E(th))}</h1>
 {both(E(sen), E(sth), "p")}
 <h2><span class="sn">★</span>{both("Problems in this chapter", "โจทย์ในบทนี้")}</h2>
@@ -317,15 +443,20 @@ def main():
 <div class="md en">{intro_en}</div><div class="md th">{intro_th}</div>
 """
         open(os.path.join(OUT, f"ch{num}.html"), "w", encoding="utf-8").write(
-            shell(f"{num} · {en}", body, sidebar(probs, "ch" + num), col, scripts))
+            shell(f"{num} · {en}", body, sidebar(probs, "ch" + num), PINK))
 
-    # home
-    cards = []
-    for ch in CHAPTERS:
-        num, slug, en, th, col, sen, sth, ids = ch
-        n = len([p for p in ids.split() if p in probs])
-        cards.append(f'<a class="card" style="--chc:{col}" href="ch{num}.html"><div class="cn">{num}</div><h3>{both(E(en), E(th))}</h3>'
-                     f'<p>{both(E(sen), E(sth))}</p><div class="cnt">{n} {both("problems", "ข้อ")}</div></a>')
+    # ------------------------------------------------ home: algorithms grouped by family
+    groups = []
+    for fk, fen, fth in FAMILIES:
+        cards = []
+        for ai, A in enumerate(ALGOS):
+            if A[1] != fk: continue
+            ids = [p for p in A[6].split() if p in probs]
+            cards.append(f'<a class="card" style="--chc:{acolor(ai)}" href="{apage(ai)}"><div class="cn">{ai + 1:02d}</div>'
+                         f'<h3>{both(E(A[2]), E(A[3]))}</h3><p>{both(E(A[4]), E(A[5]))}</p>'
+                         f'<div class="cnt">{len(ids)} {both("problems", "ข้อ")} · <code>{" ".join(ids[:3])}{" …" if len(ids) > 3 else ""}</code></div></a>')
+        groups.append(f'<h2 class="famh">{both(E(fen), E(fth))}</h2><div class="cards">{"".join(cards)}</div>')
+    chs = "".join(f'<a href="ch{ch[0]}.html"><span class="pid">{ch[0]}</span>{both(E(ch[2]), E(ch[3]))}</a>' for ch in CHAPTERS)
     hm = os.path.join(HERE, "home.md")
     home_en = home_th = ""
     if os.path.exists(hm):
@@ -336,16 +467,19 @@ def main():
     total = len(probs)
     body = f"""
 <div class="hero">
-<h1>{both("How &amp; Solution", "วิธีคิด &amp; โค้ดเฉลย")}</h1>
-{both(f"Every algorithm problem of the grader course, chapters 08 to 19 ({total} problems). Each page explains <b>which technique</b> solves it and <b>exactly how</b> it maps onto the problem, with step-by-step concept visualizations, then gives an optimal, tested C++ solution.",
-      f"โจทย์อัลกอริทึมทุกข้อของคอร์ส บทที่ 08 ถึง 19 (ทั้งหมด {total} ข้อ) แต่ละหน้าอธิบายว่า<b>ใช้เทคนิคอะไร</b> และ<b>นำมาใช้กับโจทย์อย่างไร</b>อย่างละเอียด พร้อมภาพจำลองแนวคิดทีละขั้น และโค้ด C++ ที่เหมาะสมที่สุดซึ่งผ่านการทดสอบแล้ว", "p")}
+<h1>{both("Algorithms, <em>one pattern at a time</em>", "อัลกอริทึม <em>ทีละรูปแบบ</em>")}</h1>
+{both(f"All {total} algorithm problems of the grader course, grouped by the algorithm that solves them. Each algorithm page explains <b>how</b> and <b>why</b> it works, gives its code pattern with numbered parts, then maps the pattern onto every problem's solution, easiest first, with the matching lines marked.",
+      f"โจทย์อัลกอริทึมทั้ง {total} ข้อของคอร์ส จัดกลุ่มตามอัลกอริทึมที่ใช้แก้ แต่ละหน้าอธิบายว่าอัลกอริทึม<b>ทำงานอย่างไร</b>และ<b>ทำไมถึงถูก</b> ให้รูปแบบโค้ดที่แบ่งเป็นส่วนมีหมายเลข แล้วไล่จับคู่รูปแบบนั้นกับโค้ดเฉลยของทุกข้อ จากง่ายไปยาก พร้อมไฮไลต์บรรทัดที่ตรงกัน", "p")}
+<div class="legendrow"><span class="slot z1">1</span><span class="slot z2">2</span><span class="slot z3">3</span> {both("= the numbered parts of a pattern, marked the same way in every solution", "= ส่วนที่มีหมายเลขของรูปแบบ ทำเครื่องหมายแบบเดียวกันในทุกเฉลย")}</div>
 </div>
-<div class="cards">{"".join(cards)}</div>
+{"".join(groups)}
+<h2 class="famh">{both("By course chapter", "ตามบทของคอร์ส")}</h2>
+<div class="chgrid">{chs}</div>
 <div class="md en">{home_en}</div><div class="md th">{home_th}</div>
 """
     open(os.path.join(OUT, "index.html"), "w", encoding="utf-8").write(
-        shell(SITE_EN, body.replace('class="en">', 'class="en">', 1), sidebar(probs, "home")))
-    print(f"built {OUT}: {len(probs)} problems; missing {len(missing)}: {' '.join(missing)}")
+        shell(SITE_EN, body, sidebar(probs, "home")))
+    print(f"built {OUT}: {len(probs)} problems, {len(ALGOS)} algorithms; missing {len(missing)}: {' '.join(missing)}")
     for w in warnings:
         print("WARN", w)
 

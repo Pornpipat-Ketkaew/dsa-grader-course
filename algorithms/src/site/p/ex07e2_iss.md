@@ -5,7 +5,7 @@ tech: Counting DP (unordered, coin-change order), Allow one part size at a time
 tech_th: DP นับวิธี (ไม่สนลำดับ แบบ coin change), อนุญาตขนาดชิ้นทีละขนาด
 complexity: O(N²) time · O(N) memory
 key: A non-decreasing sequence is a partition of N written in sorted order, so order must NOT create new answers. Allow part sizes 1, 2, …, N one at a time in the outer loop and update ways[sum] += ways[sum − part] for increasing sums: every sequence is then built only in its sorted order.
-key_th: ลำดับที่ไม่ลดคือการแบ่งจำนวน N ที่เขียนเรียงแล้ว ลำดับจึง **ต้องไม่** สร้างคำตอบใหม่ อนุญาตขนาดชิ้น 1, 2, …, N ทีละขนาดในลูปนอก และอัปเดต ways[sum] += ways[sum − part] สำหรับ sum ที่เพิ่มขึ้น แล้วทุกลำดับจะถูกสร้างแค่ในลำดับที่เรียงแล้วเท่านั้น
+key_th: ลำดับที่ไม่ลดคือการแบ่งจำนวน N ที่เขียนเรียงแล้ว ลำดับจึงต้องไม่สร้างคำตอบใหม่ อนุญาตขนาดชิ้น 1, 2, …, N ทีละขนาดในลูปนอก และอัปเดต ways[sum] += ways[sum − part] สำหรับ sum ที่เพิ่มขึ้น แล้วทุกลำดับจะถูกสร้างแค่ในลำดับที่เรียงแล้วเท่านั้น
 tests: the PDF sample (10 → 42), N = 1, N = 5 (7, listed in the PDF), N = 100 (190 569 292), and 30 random N against a brute force that enumerates sequences.
 tests_th: ตัวอย่างใน PDF (10 → 42), N = 1, N = 5 (7 ตามที่ PDF ยกตัวอย่าง), N = 100 (190 569 292) และสุ่ม N 30 ค่าเทียบกับ brute force ที่แจกแจงลำดับ
 ==== en

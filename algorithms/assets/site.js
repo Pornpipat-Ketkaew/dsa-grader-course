@@ -13,7 +13,7 @@
   }
   function setTheme(t) { H.dataset.theme = t; store.set("alg-theme", t); }
   setLang(store.get("alg-lang", "en"));
-  setTheme(store.get("alg-theme", (window.matchMedia && matchMedia("(prefers-color-scheme: dark)").matches) ? "dark" : "light"));
+  setTheme(store.get("alg-theme", "light"));
 
   document.addEventListener("DOMContentLoaded", () => {
     setLang(H.dataset.lang);
@@ -29,6 +29,10 @@
     if (q) q.oninput = () => {
       const s = q.value.trim().toLowerCase();
       document.querySelectorAll(".side li").forEach(li => { li.style.display = !s || li.textContent.toLowerCase().includes(s) ? "" : "none"; });
+      document.querySelectorAll(".side details").forEach(d => {
+        if (d.dataset.was === undefined) d.dataset.was = d.open ? "1" : "";
+        d.open = s ? [...d.querySelectorAll("li")].some(li => li.style.display !== "none") || d.querySelector("summary").textContent.toLowerCase().includes(s) : !!d.dataset.was;
+      });
     };
     // copy buttons
     document.querySelectorAll("[data-copy]").forEach(b => b.onclick = () => {

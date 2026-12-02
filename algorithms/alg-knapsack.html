@@ -1,0 +1,610 @@
+<!DOCTYPE html>
+<html lang="en" data-lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DP III: knapsack &amp; subset sums · Algorithm Patterns · How &amp; Solution</title>
+<link rel="stylesheet" href="assets/site.css">
+<script>(function(){try{var l=localStorage.getItem('alg-lang'),t=localStorage.getItem('alg-theme');var h=document.documentElement;if(l)h.dataset.lang=l;h.dataset.theme=t||'light';}catch(e){}})();</script>
+<style>:root{--chc:#c2185b}</style>
+</head>
+<body>
+<header class="top">
+  <button id="menuBtn" aria-label="menu">☰</button>
+  <a class="brand" href="index.html"><span class="logo">A</span><span><span class="en">Algorithm Patterns · How &amp; Solution</span><span class="th">รูปแบบอัลกอริทึม · วิธีคิดและโค้ดเฉลย</span></span></a>
+  <span class="sp"></span>
+  <a class="btn" href="../index.html"><span class="en">Course home</span><span class="th">หน้าหลักคอร์ส</span></a>
+  <span class="seg"><button data-setlang="en">EN</button><button data-setlang="th">ไทย</button></span>
+  <button id="themeBtn" title="dark / light">◐</button>
+</header>
+<div class="wrap">
+<nav class="side"><input id="search" class="search" placeholder="Search problems… / ค้นหา…">
+<ul><li><a href="index.html" class=""><span class="en">🏠 Home: all algorithms</span><span class="th">🏠 หน้าแรก: อัลกอริทึมทั้งหมด</span></a></li></ul>
+<div class="fam"><span class="en">Searching</span><span class="th">การค้นหา</span></div>
+<details class="alg" style="--chc:#c2185b"><summary><span class="num">01</span><a href="alg-binary-search.html" class=""><span class="en">Binary search</span><span class="th">การค้นหาแบบทวิภาค (Binary search)</span></a></summary><ul>
+<li><a class="" href="ex01e3.html"><span class="k">1</span><span class="pid">ex01e3</span></a></li>
+<li><a class="" href="ex02e3_bs.html"><span class="k">2</span><span class="pid">ex02e3_bs</span></a></li>
+<li><a class="" href="d61_q1_ordered_set.html"><span class="k">3</span><span class="pid">d61_q1_ordered_set</span></a></li>
+<li><a class="" href="d63_q1b_interval_count.html"><span class="k">4</span><span class="pid">d63_q1b_interval_count</span></a></li>
+<li><a class="" href="d63_q1a_hiatus.html"><span class="k">5</span><span class="pid">d63_q1a_hiatus</span></a></li>
+<li><a class="" href="da68_m_count_value.html"><span class="k">6</span><span class="pid">da68_m_count_value</span></a></li>
+<li><a class="" href="da67_m_chocolate_truffle.html"><span class="k">7</span><span class="pid">da67_m_chocolate_truffle</span></a></li>
+<li><a class="" href="ex01m3.html"><span class="k">8</span><span class="pid">ex01m3</span></a></li>
+</ul></details>
+<details class="alg" style="--chc:#1d4ed8"><summary><span class="num">02</span><a href="alg-prefix-sums.html" class=""><span class="en">Prefix sums</span><span class="th">ผลรวมสะสม (Prefix sums)</span></a></summary><ul>
+<li><a class="" href="a64_q1_lawn_mowing.html"><span class="k">1</span><span class="pid">a64_q1_lawn_mowing</span></a></li>
+<li><a class="" href="d65_q1c_ice_cream.html"><span class="k">2</span><span class="pid">d65_q1c_ice_cream</span></a></li>
+<li><a class="" href="a65_q2a_huge_array.html"><span class="k">3</span><span class="pid">a65_q2a_huge_array</span></a></li>
+</ul></details>
+<div class="fam"><span class="en">Counting &amp; scanning</span><span class="th">การนับและการกวาด</span></div>
+<details class="alg" style="--chc:#c2185b"><summary><span class="num">03</span><a href="alg-counting.html" class=""><span class="en">Counting, hashing &amp; sorting</span><span class="th">การนับ แฮช และการเรียง</span></a></summary><ul>
+<li><a class="" href="ex00e3.html"><span class="k">1</span><span class="pid">ex00e3</span></a></li>
+<li><a class="" href="d62_q1a_vote.html"><span class="k">2</span><span class="pid">d62_q1a_vote</span></a></li>
+<li><a class="" href="d62_q1b_grandfather.html"><span class="k">3</span><span class="pid">d62_q1b_grandfather</span></a></li>
+<li><a class="" href="ex04m1_sort.html"><span class="k">4</span><span class="pid">ex04m1_sort</span></a></li>
+<li><a class="" href="a66_q2a_insertion_count.html"><span class="k">5</span><span class="pid">a66_q2a_insertion_count</span></a></li>
+</ul></details>
+<details class="alg" style="--chc:#1d4ed8"><summary><span class="num">04</span><a href="alg-one-pass.html" class=""><span class="en">One-pass scans: two pointers, sweep &amp; Kadane</span><span class="th">กวาดรอบเดียว: two pointers, sweep และ Kadane</span></a></summary><ul>
+<li><a class="" href="d57_q3_zuma.html"><span class="k">1</span><span class="pid">d57_q3_zuma</span></a></li>
+<li><a class="" href="a60b_q1_diagsum.html"><span class="k">2</span><span class="pid">a60b_q1_diagsum</span></a></li>
+<li><a class="" href="da68_m2_interesting_events.html"><span class="k">3</span><span class="pid">da68_m2_interesting_events</span></a></li>
+<li><a class="" href="da66_m1_line_monopoly.html"><span class="k">4</span><span class="pid">da66_m1_line_monopoly</span></a></li>
+</ul></details>
+<div class="fam"><span class="en">Backtracking</span><span class="th">การย้อนรอย (Backtracking)</span></div>
+<details class="alg" style="--chc:#c2185b"><summary><span class="num">05</span><a href="alg-backtracking-generate.html" class=""><span class="en">Backtracking I: generating sequences</span><span class="th">Backtracking ภาค 1: สร้างลำดับทุกแบบ</span></a></summary><ul>
+<li><a class="" href="ex00e5.html"><span class="k">1</span><span class="pid">ex00e5</span></a></li>
+<li><a class="" href="ex00e4.html"><span class="k">2</span><span class="pid">ex00e4</span></a></li>
+<li><a class="" href="da67_f_abc_permutation.html"><span class="k">3</span><span class="pid">da67_f_abc_permutation</span></a></li>
+<li><a class="" href="da68_f_abcd_permutation.html"><span class="k">4</span><span class="pid">da68_f_abcd_permutation</span></a></li>
+<li><a class="" href="69_AG1.html"><span class="k">5</span><span class="pid">69_AG1</span></a></li>
+<li><a class="" href="a64_q1_permu_before.html"><span class="k">6</span><span class="pid">a64_q1_permu_before</span></a></li>
+<li><a class="" href="ex07e1_nqueen.html"><span class="k">7</span><span class="pid">ex07e1_nqueen</span></a></li>
+</ul></details>
+<details class="alg" style="--chc:#1d4ed8"><summary><span class="num">06</span><a href="alg-branch-and-bound.html" class=""><span class="en">Backtracking II: search with pruning</span><span class="th">Backtracking ภาค 2: ค้นหาพร้อมตัดกิ่ง</span></a></summary><ul>
+<li><a class="" href="da66_f1_map_walk.html"><span class="k">1</span><span class="pid">da66_f1_map_walk</span></a></li>
+<li><a class="" href="a64_q4_path_sum.html"><span class="k">2</span><span class="pid">a64_q4_path_sum</span></a></li>
+<li><a class="" href="a66_q1a_day_cover.html"><span class="k">3</span><span class="pid">a66_q1a_day_cover</span></a></li>
+<li><a class="" href="a65_q1_tower_defense.html"><span class="k">4</span><span class="pid">a65_q1_tower_defense</span></a></li>
+<li><a class="" href="ex07e3_coloring.html"><span class="k">5</span><span class="pid">ex07e3_coloring</span></a></li>
+</ul></details>
+<div class="fam"><span class="en">Divide &amp; conquer</span><span class="th">แบ่งแยกและเอาชนะ</span></div>
+<details class="alg" style="--chc:#c2185b"><summary><span class="num">07</span><a href="alg-divide-and-conquer.html" class=""><span class="en">Divide &amp; conquer</span><span class="th">แบ่งแยกและเอาชนะ (Divide &amp; conquer)</span></a></summary><ul>
+<li><a class="" href="a62_q1a_recur.html"><span class="k">1</span><span class="pid">a62_q1a_recur</span></a></li>
+<li><a class="" href="a60_q1_matmod.html"><span class="k">2</span><span class="pid">a60_q1_matmod</span></a></li>
+<li><a class="" href="a62_q1b_virus.html"><span class="k">3</span><span class="pid">a62_q1b_virus</span></a></li>
+<li><a class="" href="a63_q1b_virus2.html"><span class="k">4</span><span class="pid">a63_q1b_virus2</span></a></li>
+<li><a class="" href="da68_f2_remaining_merge.html"><span class="k">5</span><span class="pid">da68_f2_remaining_merge</span></a></li>
+</ul></details>
+<div class="fam"><span class="en">Greedy</span><span class="th">อัลกอริทึมละโมบ</span></div>
+<details class="alg" style="--chc:#1d4ed8"><summary><span class="num">08</span><a href="alg-greedy.html" class=""><span class="en">Greedy</span><span class="th">อัลกอริทึมละโมบ (Greedy)</span></a></summary><ul>
+<li><a class="" href="ex04e1_interval.html"><span class="k">1</span><span class="pid">ex04e1_interval</span></a></li>
+<li><a class="" href="a58_m_p4.html"><span class="k">2</span><span class="pid">a58_m_p4</span></a></li>
+<li><a class="" href="ex04e2_fknapsack.html"><span class="k">3</span><span class="pid">ex04e2_fknapsack</span></a></li>
+<li><a class="" href="a60b_mid_p1_buffet.html"><span class="k">4</span><span class="pid">a60b_mid_p1_buffet</span></a></li>
+<li><a class="" href="da67_m2_dungeon.html"><span class="k">5</span><span class="pid">da67_m2_dungeon</span></a></li>
+<li><a class="" href="da68_f_game_of_trades.html"><span class="k">6</span><span class="pid">da68_f_game_of_trades</span></a></li>
+</ul></details>
+<div class="fam"><span class="en">Dynamic programming</span><span class="th">กำหนดการพลวัต (DP)</span></div>
+<details class="alg" style="--chc:#c2185b"><summary><span class="num">09</span><a href="alg-dp-1d.html" class=""><span class="en">DP I: one-dimensional recurrences</span><span class="th">DP ภาค 1: ความสัมพันธ์เวียนเกิดมิติเดียว</span></a></summary><ul>
+<li><a class="" href="ex02e1_fibo.html"><span class="k">1</span><span class="pid">ex02e1_fibo</span></a></li>
+<li><a class="" href="da66_f1_linear_recurrence.html"><span class="k">2</span><span class="pid">da66_f1_linear_recurrence</span></a></li>
+<li><a class="" href="a62_q1b_chocolate.html"><span class="k">3</span><span class="pid">a62_q1b_chocolate</span></a></li>
+</ul></details>
+<details class="alg" style="--chc:#1d4ed8"><summary><span class="num">10</span><a href="alg-dp-2d.html" class=""><span class="en">DP II: two-dimensional tables</span><span class="th">DP ภาค 2: ตารางสองมิติ</span></a></summary><ul>
+<li><a class="" href="ex02e2_cnk.html"><span class="k">1</span><span class="pid">ex02e2_cnk</span></a></li>
+<li><a class="" href="ex02m1_triangle.html"><span class="k">2</span><span class="pid">ex02m1_triangle</span></a></li>
+<li><a class="" href="ex03e1_lcs.html"><span class="k">3</span><span class="pid">ex03e1_lcs</span></a></li>
+<li><a class="" href="da68_f_hidden_palindrome.html"><span class="k">4</span><span class="pid">da68_f_hidden_palindrome</span></a></li>
+</ul></details>
+<details class="alg" style="--chc:#c2185b" open><summary><span class="num">11</span><a href="alg-knapsack.html" class="on"><span class="en">DP III: knapsack &amp; subset sums</span><span class="th">DP ภาค 3: knapsack และผลรวมย่อย</span></a></summary><ul>
+<li><a class="" href="da68_f2_zero_one_subset_sum.html"><span class="k">1</span><span class="pid">da68_f2_zero_one_subset_sum</span></a></li>
+<li><a class="" href="da68_f2_sackknap.html"><span class="k">2</span><span class="pid">da68_f2_sackknap</span></a></li>
+<li><a class="" href="ex07e2_iss.html"><span class="k">3</span><span class="pid">ex07e2_iss</span></a></li>
+</ul></details>
+<details class="alg" style="--chc:#1d4ed8"><summary><span class="num">12</span><a href="alg-dp-states.html" class=""><span class="en">DP IV: designing the state</span><span class="th">DP ภาค 4: การออกแบบสถานะ</span></a></summary><ul>
+<li><a class="" href="a64_q2_table_no_11.html"><span class="k">1</span><span class="pid">a64_q2_table_no_11</span></a></li>
+<li><a class="" href="da67_f_one_two_apart.html"><span class="k">2</span><span class="pid">da67_f_one_two_apart</span></a></li>
+<li><a class="" href="69_AG2.html"><span class="k">3</span><span class="pid">69_AG2</span></a></li>
+<li><a class="" href="da66_f2_new_game_plus.html"><span class="k">4</span><span class="pid">da66_f2_new_game_plus</span></a></li>
+<li><a class="" href="da67_f_travelling_tourist.html"><span class="k">5</span><span class="pid">da67_f_travelling_tourist</span></a></li>
+</ul></details>
+<div class="fam"><span class="en">Graphs</span><span class="th">กราฟ</span></div>
+<details class="alg" style="--chc:#c2185b"><summary><span class="num">13</span><a href="alg-graph-storage.html" class=""><span class="en">Storing a graph</span><span class="th">การเก็บกราฟ</span></a></summary><ul>
+<li><a class="" href="d57_q1_dense.html"><span class="k">1</span><span class="pid">d57_q1_dense</span></a></li>
+<li><a class="" href="d57_q1_sparse.html"><span class="k">2</span><span class="pid">d57_q1_sparse</span></a></li>
+<li><a class="" href="a65_q0_degrees.html"><span class="k">3</span><span class="pid">a65_q0_degrees</span></a></li>
+</ul></details>
+<details class="alg" style="--chc:#1d4ed8"><summary><span class="num">14</span><a href="alg-bfs.html" class=""><span class="en">Breadth-first search (BFS)</span><span class="th">การค้นหาตามแนวกว้าง (BFS)</span></a></summary><ul>
+<li><a class="" href="ex05m2_connection.html"><span class="k">1</span><span class="pid">ex05m2_connection</span></a></li>
+<li><a class="" href="da68_f_k_connected_city.html"><span class="k">2</span><span class="pid">da68_f_k_connected_city</span></a></li>
+<li><a class="" href="ex05m1_cycle.html"><span class="k">3</span><span class="pid">ex05m1_cycle</span></a></li>
+<li><a class="" href="a62_q2a_pandemic.html"><span class="k">4</span><span class="pid">a62_q2a_pandemic</span></a></li>
+<li><a class="" href="da67_f_border_extend.html"><span class="k">5</span><span class="pid">da67_f_border_extend</span></a></li>
+<li><a class="" href="da66_f1_sea_bridge.html"><span class="k">6</span><span class="pid">da66_f1_sea_bridge</span></a></li>
+</ul></details>
+<details class="alg" style="--chc:#c2185b"><summary><span class="num">15</span><a href="alg-dfs-components.html" class=""><span class="en">DFS &amp; connected components</span><span class="th">DFS และส่วนประกอบเชื่อมโยง</span></a></summary><ul>
+<li><a class="" href="a60a_q3_component.html"><span class="k">1</span><span class="pid">a60a_q3_component</span></a></li>
+<li><a class="" href="69_AGWARM.html"><span class="k">2</span><span class="pid">69_AGWARM</span></a></li>
+<li><a class="" href="a62_q2a_line_graph.html"><span class="k">3</span><span class="pid">a62_q2a_line_graph</span></a></li>
+<li><a class="" href="da66_f2_grid_loop.html"><span class="k">4</span><span class="pid">da66_f2_grid_loop</span></a></li>
+<li><a class="" href="a59_q3_cycle.html"><span class="k">5</span><span class="pid">a59_q3_cycle</span></a></li>
+</ul></details>
+<details class="alg" style="--chc:#1d4ed8"><summary><span class="num">16</span><a href="alg-dijkstra.html" class=""><span class="en">Dijkstra&#x27;s shortest paths</span><span class="th">เส้นทางสั้นที่สุดแบบ Dijkstra</span></a></summary><ul>
+<li><a class="" href="a61_q2_farthest.html"><span class="k">1</span><span class="pid">a61_q2_farthest</span></a></li>
+<li><a class="" href="da66_f1_buffet_flight.html"><span class="k">2</span><span class="pid">da66_f1_buffet_flight</span></a></li>
+<li><a class="" href="ex06e3_columbia.html"><span class="k">3</span><span class="pid">ex06e3_columbia</span></a></li>
+<li><a class="" href="a58_q3_p3a_hacking.html"><span class="k">4</span><span class="pid">a58_q3_p3a_hacking</span></a></li>
+<li><a class="" href="da68_f2_closed_city.html"><span class="k">5</span><span class="pid">da68_f2_closed_city</span></a></li>
+<li><a class="" href="69_AG4.html"><span class="k">6</span><span class="pid">69_AG4</span></a></li>
+</ul></details>
+<details class="alg" style="--chc:#c2185b"><summary><span class="num">17</span><a href="alg-bellman-floyd.html" class=""><span class="en">Bellman–Ford &amp; Floyd–Warshall</span><span class="th">Bellman–Ford และ Floyd–Warshall</span></a></summary><ul>
+<li><a class="" href="ex06e2_shortest.html"><span class="k">1</span><span class="pid">ex06e2_shortest</span></a></li>
+<li><a class="" href="a64_q3_shortest_start.html"><span class="k">2</span><span class="pid">a64_q3_shortest_start</span></a></li>
+<li><a class="" href="ex06m2_exchange.html"><span class="k">3</span><span class="pid">ex06m2_exchange</span></a></li>
+<li><a class="" href="a65_q3a_expressway.html"><span class="k">4</span><span class="pid">a65_q3a_expressway</span></a></li>
+</ul></details>
+<details class="alg" style="--chc:#1d4ed8"><summary><span class="num">18</span><a href="alg-mst.html" class=""><span class="en">Minimum spanning tree: Prim &amp; Kruskal</span><span class="th">ต้นไม้แผ่ทั่วน้อยสุด: Prim และ Kruskal</span></a></summary><ul>
+<li><a class="" href="ex06e1_cable.html"><span class="k">1</span><span class="pid">ex06e1_cable</span></a></li>
+<li><a class="" href="a60a_q3_xor_road.html"><span class="k">2</span><span class="pid">a60a_q3_xor_road</span></a></li>
+<li><a class="" href="da68_f_internet_provider.html"><span class="k">3</span><span class="pid">da68_f_internet_provider</span></a></li>
+<li><a class="" href="69_AG3.html"><span class="k">4</span><span class="pid">69_AG3</span></a></li>
+</ul></details>
+<div class="fam"><span class="en">By course chapter</span><span class="th">ตามบทของคอร์ส</span></div><ul class="chs">
+<li><a class="" href="ch08.html"><span class="pid">08</span><span class="en">Binary search &amp; prefix sums</span><span class="th">Binary search และผลรวมสะสม</span></a></li>
+<li><a class="" href="ch09.html"><span class="pid">09</span><span class="en">Sorting, hashing &amp; counting</span><span class="th">การเรียง แฮช และการนับ</span></a></li>
+<li><a class="" href="ch10.html"><span class="pid">10</span><span class="en">Sweep, two pointers &amp; Kadane</span><span class="th">Sweep line, two pointers และ Kadane</span></a></li>
+<li><a class="" href="ch11.html"><span class="pid">11</span><span class="en">Recursion &amp; backtracking</span><span class="th">Recursion และ Backtracking</span></a></li>
+<li><a class="" href="ch12.html"><span class="pid">12</span><span class="en">Divide &amp; conquer</span><span class="th">แบ่งแยกและเอาชนะ (Divide &amp; Conquer)</span></a></li>
+<li><a class="" href="ch13.html"><span class="pid">13</span><span class="en">Greedy</span><span class="th">อัลกอริทึมละโมบ (Greedy)</span></a></li>
+<li><a class="" href="ch14.html"><span class="pid">14</span><span class="en">Dynamic programming I</span><span class="th">กำหนดการพลวัต (DP) ภาค 1</span></a></li>
+<li><a class="" href="ch15.html"><span class="pid">15</span><span class="en">Dynamic programming II: states</span><span class="th">DP ภาค 2: การออกแบบสถานะ</span></a></li>
+<li><a class="" href="ch16.html"><span class="pid">16</span><span class="en">Graphs: BFS &amp; DFS</span><span class="th">กราฟ: BFS และ DFS</span></a></li>
+<li><a class="" href="ch17.html"><span class="pid">17</span><span class="en">Shortest paths</span><span class="th">เส้นทางสั้นที่สุด</span></a></li>
+<li><a class="" href="ch18.html"><span class="pid">18</span><span class="en">Minimum spanning tree &amp; DSU</span><span class="th">ต้นไม้แผ่ทั่วน้อยสุด (MST) และ DSU</span></a></li>
+<li><a class="" href="ch19.html"><span class="pid">19</span><span class="en">Mock exam 69</span><span class="th">ข้อสอบเสมือนจริง 69</span></a></li>
+</ul></nav>
+<main><div class="page">
+
+<div class="crumb"><a href="index.html"><span class="en">Home</span><span class="th">หน้าแรก</span></a> › <span class="en">Dynamic programming</span><span class="th">กำหนดการพลวัต (DP)</span></div>
+<div class="phead">
+<div class="pidbig"><span class="en">Algorithm</span><span class="th">อัลกอริทึม</span> 11</div>
+<h1><span class="en">DP III: knapsack &amp; subset sums</span><span class="th">DP ภาค 3: knapsack และผลรวมย่อย</span></h1>
+<div class="lead"><p class="en">Process the items one by one over a table indexed by weight or sum.</p><p class="th">พิจารณาของทีละชิ้น บนตารางที่มีดัชนีเป็นน้ำหนักหรือผลรวม</p></div>
+<div class="chips"><span class="chip t">3 <span class="en">problems</span><span class="th">ข้อ</span></span><span class="chip cx">O(items × target) time, O(target) memory</span></div>
+<h4 class="lh"><span class="en">The ladder: problems in the order they are mapped below</span><span class="th">บันได: โจทย์เรียงตามลำดับที่จะไล่ด้านล่าง</span></h4>
+<div class="ladder en"><a href="#en-da68_f2_zero_one_subset_sum"><span class="stepn">1</span><span class="lt"><code>da68_f2_zero_one_subset_sum</code><span>0-1 Subset Sum</span></span></a><a href="#en-da68_f2_sackknap"><span class="stepn">2</span><span class="lt"><code>da68_f2_sackknap</code><span>SackKnap</span></span></a><a href="#en-ex07e2_iss"><span class="stepn">3</span><span class="lt"><code>ex07e2_iss</code><span>Increasing Sequence Sum</span></span></a></div><div class="ladder th"><a href="#th-da68_f2_zero_one_subset_sum"><span class="stepn">1</span><span class="lt"><code>da68_f2_zero_one_subset_sum</code><span>0-1 Subset Sum (แทนเลข 1 ให้ผลรวมพอดี)</span></span></a><a href="#th-da68_f2_sackknap"><span class="stepn">2</span><span class="lt"><code>da68_f2_sackknap</code><span>SackKnap (เป้น้ำหนักพอดี ราคาน้อยที่สุด)</span></span></a><a href="#th-ex07e2_iss"><span class="stepn">3</span><span class="lt"><code>ex07e2_iss</code><span>Increasing Sequence Sum (นับการแบ่งจำนวน)</span></span></a></div>
+<div class="toc en"><a href="#en-s1">1. How it works</a><a href="#en-s2">2. Why it is correct</a><a href="#en-s3">3. The pattern</a><a href="#en-s4">4. The map</a><a href="#en-s5">5. Problem by problem</a><a href="#en-s6">6. Traps</a></div><div class="toc th"><a href="#th-s1">1. ทำงานอย่างไร</a><a href="#th-s2">2. ทำไมถึงถูก</a><a href="#th-s3">3. รูปแบบโค้ด</a><a href="#th-s4">4. แผนที่</a><a href="#th-s5">5. ไล่ทีละข้อ</a><a href="#th-s6">6. กับดัก</a></div>
+</div>
+<div class="md en"><h2 id="en-s1"><span class="sn">1</span>How it works</h2>
+<p>Knapsack-style DP answers questions about <strong>choosing items so that a total hits (or stays under) a target</strong>: the cheapest way to reach weight W, the number of ways to reach sum S. The table is indexed by the <strong>total</strong>, and the items are added <strong>one at a time</strong>:</p>
+<pre class="diagram">items: 2, 3                 table[total] after each item (true = reachable)
+total            0  1  2  3  4  5
+start            T  .  .  .  .  .        only the empty set
+after item 2     T  .  T  .  .  .        table[t] |= table[t - 2]
+after item 3     T  .  T  T  .  T        table[t] |= table[t - 3]   (5 = 2 + 3)</pre>
+<p>After processing items 1..i, <code>table[t]</code> describes <strong>only sets made of those items</strong>. Adding item i + 1 means: every total t can now also be reached from <code>t − weight</code> by taking the new item.</p>
+<p>The direction of the inner loop decides how often an item may be used:</p>
+<table>
+<thead>
+<tr>
+<th>loop over totals</th>
+<th><code>table[t − weight]</code> already includes the new item?</th>
+<th>meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>downward</strong> (target → weight)</td>
+<td>no</td>
+<td>each item <strong>at most once</strong> (0/1 knapsack)</td>
+</tr>
+<tr>
+<td><strong>upward</strong> (weight → target)</td>
+<td>yes</td>
+<td>each item <strong>any number of times</strong></td>
+</tr>
+<tr>
+<td>two arrays (<code>ways</code> → <code>next</code>)</td>
+<td>no, by construction</td>
+<td>exactly one more item per layer</td>
+</tr>
+</tbody>
+</table>
+<h2 id="en-s2"><span class="sn">2</span>Why it is correct</h2>
+<div class="box proof">
+<div class="bt">Every set is counted once, in item order</div>
+<p>Any set of items can be built by deciding the items in input order. After item i, the table entry for t covers exactly the sets of items 1..i with total t: either item i is not in the set (the old value) or it is (the value at <code>t − weight</code> <strong>before</strong> item i). For counting, these two cases do not overlap, so their sum is exact; for minimum price, the better of the two is the best. Walking downward makes <code>table[t − weight]</code> still the "before item i" value.</p>
+</div>
+<p>The same idea counts <strong>partitions</strong>: put the part sizes in the outer loop (smallest first) and every multiset is built in sorted order, so each sequence is counted once, never once per permutation.</p>
+<h2 id="en-s3"><span class="sn">3</span>The pattern</h2>
+<pre class="snip hl"><span class="c1">// <span class="slot z1">1</span> the table indexed by the total</span>
+<span class="n">vector</span><span class="o">&lt;</span><span class="kt">long</span><span class="w"> </span><span class="kt">long</span><span class="o">&gt;</span><span class="w"> </span><span class="n">best</span><span class="p">(</span><span class="n">target</span><span class="w"> </span><span class="o">+</span><span class="w"> </span><span class="mi">1</span><span class="p">,</span><span class="w"> </span><span class="n">IMPOSSIBLE</span><span class="p">)</span><span class="p">;</span>
+<span class="c1">// <span class="slot z2">2</span> the empty set reaches total 0</span>
+<span class="n">best</span><span class="p">[</span><span class="mi">0</span><span class="p">]</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mi">0</span><span class="p">;</span>
+<span class="c1">// <span class="slot z3">3</span> items one at a time; totals downward so each item is used at most once</span>
+<span class="k">for</span><span class="w"> </span><span class="p">(</span><span class="kt">int</span><span class="w"> </span><span class="n">item</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mi">0</span><span class="p">;</span><span class="w"> </span><span class="n">item</span><span class="w"> </span><span class="o">&lt;</span><span class="w"> </span><span class="n">n</span><span class="p">;</span><span class="w"> </span><span class="n">item</span><span class="o">+</span><span class="o">+</span><span class="p">)</span>
+<span class="w">    </span><span class="k">for</span><span class="w"> </span><span class="p">(</span><span class="kt">int</span><span class="w"> </span><span class="n">total</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">target</span><span class="p">;</span><span class="w"> </span><span class="n">total</span><span class="w"> </span><span class="o">&gt;</span><span class="o">=</span><span class="w"> </span><span class="n">weight</span><span class="p">[</span><span class="n">item</span><span class="p">]</span><span class="p">;</span><span class="w"> </span><span class="n">total</span><span class="o">-</span><span class="o">-</span><span class="p">)</span>
+<span class="w">        </span><span class="c1">// <span class="slot z4">4</span> without the item, or with it on top of best[total - weight]</span>
+<span class="w">        </span><span class="k">if</span><span class="w"> </span><span class="p">(</span><span class="n">best</span><span class="p">[</span><span class="n">total</span><span class="w"> </span><span class="o">-</span><span class="w"> </span><span class="n">weight</span><span class="p">[</span><span class="n">item</span><span class="p">]</span><span class="p">]</span><span class="w"> </span><span class="o">!</span><span class="o">=</span><span class="w"> </span><span class="n">IMPOSSIBLE</span><span class="p">)</span>
+<span class="w">            </span><span class="n">best</span><span class="p">[</span><span class="n">total</span><span class="p">]</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">min_or_set</span><span class="p">(</span><span class="n">best</span><span class="p">[</span><span class="n">total</span><span class="p">]</span><span class="p">,</span><span class="w"> </span><span class="n">best</span><span class="p">[</span><span class="n">total</span><span class="w"> </span><span class="o">-</span><span class="w"> </span><span class="n">weight</span><span class="p">[</span><span class="n">item</span><span class="p">]</span><span class="p">]</span><span class="w"> </span><span class="o">+</span><span class="w"> </span><span class="n">price</span><span class="p">[</span><span class="n">item</span><span class="p">]</span><span class="p">)</span><span class="p">;</span>
+<span class="c1">// <span class="slot z5">5</span> the answer</span>
+<span class="n">cout</span><span class="w"> </span><span class="o">&lt;</span><span class="o">&lt;</span><span class="w"> </span><span class="n">best</span><span class="p">[</span><span class="n">target</span><span class="p">]</span><span class="w"> </span><span class="o">&lt;</span><span class="o">&lt;</span><span class="w"> </span><span class="sc">&#x27;</span><span class="sc">\n</span><span class="sc">&#x27;</span><span class="p">;</span></pre>
+<h2 id="en-s4"><span class="sn">4</span>The map</h2>
+<table>
+<thead>
+<tr>
+<th>step</th>
+<th>problem</th>
+<th><span class="slot z1">1</span> table[total] =</th>
+<th><span class="slot z3">3</span> items / direction</th>
+<th><span class="slot z4">4</span> transition</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>da68_f2_zero_one_subset_sum</td>
+<td>ways to fill the 1s so far to that sum</td>
+<td>one layer per 1, two arrays</td>
+<td><code>next[sum + value] += ways[sum]</code>, value 1..K</td>
+</tr>
+<tr>
+<td>2</td>
+<td>da68_f2_sackknap</td>
+<td>cheapest price for <strong>exactly</strong> that weight</td>
+<td>items once, totals <strong>downward</strong></td>
+<td><code>min(cheapest[t], cheapest[t − w] + price)</code></td>
+</tr>
+<tr>
+<td>3</td>
+<td>ex07e2_iss</td>
+<td>non-decreasing sequences with that sum</td>
+<td>part sizes 1..n, sums <strong>upward</strong></td>
+<td><code>ways[sum] += ways[sum − part]</code></td>
+</tr>
+</tbody>
+</table>
+<h2 id="en-s5"><span class="sn">5</span>Problem by problem</h2>
+<div class="probhead" id="en-da68_f2_zero_one_subset_sum"><span class="stepn">1</span><div class="pbody"><div class="pidline"><code>da68_f2_zero_one_subset_sum</code> <span class="stars">★★☆</span></div><h3>0-1 Subset Sum</h3><div class="pkey">Zeros contribute nothing and positions of the 1s do not matter, so the question is: in how many ways can `ones` values, each 1..K, add up to S? Fill the 1s one at a time: ways after f ones at sum s = Σ_{x=1..K} ways after f−1 ones at sum s − x.</div><a class="full" href="da68_f2_zero_one_subset_sum.html">Full page: how + step-by-step visualizer →</a></div></div>
+<p><strong>First reduce, then a layered table.</strong> A 0 adds nothing and the positions of the 1s do not matter, so only the number of 1s counts. Each 1 becomes a value 1..K, so the question is "in how many ways can <code>ones</code> values in 1..K add up to S?". Each layer adds one more value; using a separate <code>next</code> array guarantees exactly one value per layer.</p>
+<ul>
+<li><span class="slot z1">1</span> <code>ones</code> (the zeros are ignored) and <code>ways[sum]</code></li>
+<li><span class="slot z2">2</span> <code>ways[0] = 1</code></li>
+<li><span class="slot z3">3</span> <code>filled = 1..ones</code>, then every sum, then every value 1..maxValue</li>
+<li><span class="slot z4">4</span> <code>next[sum + value] += ways[sum]</code>, then <code>ways = next</code></li>
+<li><span class="slot z5">5</span> <code>ways[target]</code></li>
+</ul>
+<div class="codebox"><div class="cbar"><span>da68_f2_zero_one_subset_sum / main.cpp</span><span class="sp"></span><a href="code/da68_f2_zero_one_subset_sum__main.cpp" download>⬇ .cpp</a><button data-copy="code187">Copy</button></div><pre class="hl"><code id="code187" hidden>#include &lt;iostream&gt;
+#include &lt;vector&gt;
+using namespace std;
+
+int main() {
+    ios_base::sync_with_stdio(false);
+    cin.tie(nullptr);
+    int n, maxValue, target;
+    cin &gt;&gt; n &gt;&gt; maxValue &gt;&gt; target;
+    int ones = 0;
+    // index = 0..n-1: only the number of 1s matters, a 0 always adds nothing
+    for (int index = 0; index &lt; n; index++) {
+        int bit;
+        cin &gt;&gt; bit;
+        ones += bit;
+    }
+    // ways[sum] = ways to fill the 1s handled so far so that they add up to sum
+    vector&lt;long long&gt; ways(target + 1, 0);
+    ways[0] = 1;                                   // no 1 filled yet: the empty sum
+    // filled = 1..ones: replace one more 1 by a value 1..maxValue
+    for (int filled = 1; filled &lt;= ones; filled++) {
+        vector&lt;long long&gt; next(target + 1, 0);
+        // sum = 0..target: extend every sum reached by the previous 1s
+        for (int sum = 0; sum &lt;= target; sum++) {
+            if (ways[sum] == 0) continue;
+            // value = 1..maxValue while the new sum stays within the target
+            for (int value = 1; value &lt;= maxValue &amp;&amp; sum + value &lt;= target; value++)
+                next[sum + value] += ways[sum];
+        }
+        ways = next;
+    }
+    cout &lt;&lt; ways[target] &lt;&lt; &#x27;\n&#x27;;
+}
+</code><span class="ln"><span class="cp">#</span><span class="cp">include</span><span class="w"> </span><span class="cpf">&lt;iostream&gt;</span></span><span class="ln"><span class="cp">#</span><span class="cp">include</span><span class="w"> </span><span class="cpf">&lt;vector&gt;</span></span><span class="ln"><span class="k">using</span><span class="w"> </span><span class="k">namespace</span><span class="w"> </span><span class="nn">std</span><span class="p">;</span></span><span class="ln"></span><span class="ln"><span class="kt">int</span><span class="w"> </span><span class="nf">main</span><span class="p">(</span><span class="p">)</span><span class="w"> </span><span class="p">{</span></span><span class="ln"><span class="w">    </span><span class="n">ios_base</span><span class="o">:</span><span class="o">:</span><span class="n">sync_with_stdio</span><span class="p">(</span><span class="nb">false</span><span class="p">)</span><span class="p">;</span></span><span class="ln"><span class="w">    </span><span class="n">cin</span><span class="p">.</span><span class="n">tie</span><span class="p">(</span><span class="nb">nullptr</span><span class="p">)</span><span class="p">;</span></span><span class="ln"><span class="w">    </span><span class="kt">int</span><span class="w"> </span><span class="n">n</span><span class="p">,</span><span class="w"> </span><span class="n">maxValue</span><span class="p">,</span><span class="w"> </span><span class="n">target</span><span class="p">;</span></span><span class="ln"><span class="w">    </span><span class="n">cin</span><span class="w"> </span><span class="o">&gt;</span><span class="o">&gt;</span><span class="w"> </span><span class="n">n</span><span class="w"> </span><span class="o">&gt;</span><span class="o">&gt;</span><span class="w"> </span><span class="n">maxValue</span><span class="w"> </span><span class="o">&gt;</span><span class="o">&gt;</span><span class="w"> </span><span class="n">target</span><span class="p">;</span></span><span class="ln sl z1"><span class="w">    </span><span class="kt">int</span><span class="w"> </span><span class="n">ones</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mi">0</span><span class="p">;</span><span class="sbadge z1">1</span></span><span class="ln sl z1"><span class="w">    </span><span class="c1">// index = 0..n-1: only the number of 1s matters, a 0 always adds nothing</span></span><span class="ln sl z1"><span class="w">    </span><span class="k">for</span><span class="w"> </span><span class="p">(</span><span class="kt">int</span><span class="w"> </span><span class="n">index</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mi">0</span><span class="p">;</span><span class="w"> </span><span class="n">index</span><span class="w"> </span><span class="o">&lt;</span><span class="w"> </span><span class="n">n</span><span class="p">;</span><span class="w"> </span><span class="n">index</span><span class="o">+</span><span class="o">+</span><span class="p">)</span><span class="w"> </span><span class="p">{</span></span><span class="ln sl z1"><span class="w">        </span><span class="kt">int</span><span class="w"> </span><span class="n">bit</span><span class="p">;</span></span><span class="ln sl z1"><span class="w">        </span><span class="n">cin</span><span class="w"> </span><span class="o">&gt;</span><span class="o">&gt;</span><span class="w"> </span><span class="n">bit</span><span class="p">;</span></span><span class="ln sl z1"><span class="w">        </span><span class="n">ones</span><span class="w"> </span><span class="o">+</span><span class="o">=</span><span class="w"> </span><span class="n">bit</span><span class="p">;</span></span><span class="ln sl z1"><span class="w">    </span><span class="p">}</span></span><span class="ln sl z1"><span class="w">    </span><span class="c1">// ways[sum] = ways to fill the 1s handled so far so that they add up to sum</span></span><span class="ln sl z1"><span class="w">    </span><span class="n">vector</span><span class="o">&lt;</span><span class="kt">long</span><span class="w"> </span><span class="kt">long</span><span class="o">&gt;</span><span class="w"> </span><span class="n">ways</span><span class="p">(</span><span class="n">target</span><span class="w"> </span><span class="o">+</span><span class="w"> </span><span class="mi">1</span><span class="p">,</span><span class="w"> </span><span class="mi">0</span><span class="p">)</span><span class="p">;</span></span><span class="ln sl z2"><span class="w">    </span><span class="n">ways</span><span class="p">[</span><span class="mi">0</span><span class="p">]</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mi">1</span><span class="p">;</span><span class="w">                                   </span><span class="c1">// no 1 filled yet: the empty sum</span><span class="sbadge z2">2</span></span><span class="ln sl z3"><span class="w">    </span><span class="c1">// filled = 1..ones: replace one more 1 by a value 1..maxValue</span><span class="sbadge z3">3</span></span><span class="ln sl z3"><span class="w">    </span><span class="k">for</span><span class="w"> </span><span class="p">(</span><span class="kt">int</span><span class="w"> </span><span class="n">filled</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mi">1</span><span class="p">;</span><span class="w"> </span><span class="n">filled</span><span class="w"> </span><span class="o">&lt;</span><span class="o">=</span><span class="w"> </span><span class="n">ones</span><span class="p">;</span><span class="w"> </span><span class="n">filled</span><span class="o">+</span><span class="o">+</span><span class="p">)</span><span class="w"> </span><span class="p">{</span></span><span class="ln sl z3"><span class="w">        </span><span class="n">vector</span><span class="o">&lt;</span><span class="kt">long</span><span class="w"> </span><span class="kt">long</span><span class="o">&gt;</span><span class="w"> </span><span class="n">next</span><span class="p">(</span><span class="n">target</span><span class="w"> </span><span class="o">+</span><span class="w"> </span><span class="mi">1</span><span class="p">,</span><span class="w"> </span><span class="mi">0</span><span class="p">)</span><span class="p">;</span></span><span class="ln sl z3"><span class="w">        </span><span class="c1">// sum = 0..target: extend every sum reached by the previous 1s</span></span><span class="ln sl z3"><span class="w">        </span><span class="k">for</span><span class="w"> </span><span class="p">(</span><span class="kt">int</span><span class="w"> </span><span class="n">sum</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mi">0</span><span class="p">;</span><span class="w"> </span><span class="n">sum</span><span class="w"> </span><span class="o">&lt;</span><span class="o">=</span><span class="w"> </span><span class="n">target</span><span class="p">;</span><span class="w"> </span><span class="n">sum</span><span class="o">+</span><span class="o">+</span><span class="p">)</span><span class="w"> </span><span class="p">{</span></span><span class="ln sl z3"><span class="w">            </span><span class="k">if</span><span class="w"> </span><span class="p">(</span><span class="n">ways</span><span class="p">[</span><span class="n">sum</span><span class="p">]</span><span class="w"> </span><span class="o">=</span><span class="o">=</span><span class="w"> </span><span class="mi">0</span><span class="p">)</span><span class="w"> </span><span class="k">continue</span><span class="p">;</span></span><span class="ln sl z3"><span class="w">            </span><span class="c1">// value = 1..maxValue while the new sum stays within the target</span></span><span class="ln sl z3"><span class="w">            </span><span class="k">for</span><span class="w"> </span><span class="p">(</span><span class="kt">int</span><span class="w"> </span><span class="n">value</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mi">1</span><span class="p">;</span><span class="w"> </span><span class="n">value</span><span class="w"> </span><span class="o">&lt;</span><span class="o">=</span><span class="w"> </span><span class="n">maxValue</span><span class="w"> </span><span class="o">&amp;</span><span class="o">&amp;</span><span class="w"> </span><span class="n">sum</span><span class="w"> </span><span class="o">+</span><span class="w"> </span><span class="n">value</span><span class="w"> </span><span class="o">&lt;</span><span class="o">=</span><span class="w"> </span><span class="n">target</span><span class="p">;</span><span class="w"> </span><span class="n">value</span><span class="o">+</span><span class="o">+</span><span class="p">)</span></span><span class="ln sl z4"><span class="w">                </span><span class="n">next</span><span class="p">[</span><span class="n">sum</span><span class="w"> </span><span class="o">+</span><span class="w"> </span><span class="n">value</span><span class="p">]</span><span class="w"> </span><span class="o">+</span><span class="o">=</span><span class="w"> </span><span class="n">ways</span><span class="p">[</span><span class="n">sum</span><span class="p">]</span><span class="p">;</span><span class="sbadge z4">4</span></span><span class="ln"><span class="w">        </span><span class="p">}</span></span><span class="ln sl z4"><span class="w">        </span><span class="n">ways</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">next</span><span class="p">;</span><span class="sbadge z4">4</span></span><span class="ln"><span class="w">    </span><span class="p">}</span></span><span class="ln sl z5"><span class="w">    </span><span class="n">cout</span><span class="w"> </span><span class="o">&lt;</span><span class="o">&lt;</span><span class="w"> </span><span class="n">ways</span><span class="p">[</span><span class="n">target</span><span class="p">]</span><span class="w"> </span><span class="o">&lt;</span><span class="o">&lt;</span><span class="w"> </span><span class="sc">&#x27;</span><span class="sc">\n</span><span class="sc">&#x27;</span><span class="p">;</span><span class="sbadge z5">5</span></span><span class="ln"><span class="p">}</span></span></pre></div>
+<div class="probhead" id="en-da68_f2_sackknap"><span class="stepn">2</span><div class="pbody"><div class="pidline"><code>da68_f2_sackknap</code> <span class="stars">★★☆</span></div><h3>SackKnap</h3><div class="pkey">cheapest[w] = lowest price of a set of items weighing exactly w (or impossible). Add the items one by one; for each, walk w from V down to its weight and try cheapest[w − weight] + price. Walking down guarantees each item is used at most once. Answer cheapest[V] or −1.</div><a class="full" href="da68_f2_sackknap.html">Full page: how + step-by-step visualizer →</a></div></div>
+<p><strong>The 0/1 knapsack, with an exact target.</strong> <code>cheapest[w]</code> is the lowest price of a set weighing <strong>exactly</strong> w, or <code>IMPOSSIBLE</code>. One array is enough because the totals are walked <strong>downward</strong>: <code>cheapest[total − weight]</code> has not been updated for this item yet, so the item is used at most once.</p>
+<ul>
+<li><span class="slot z1">1</span> <code>cheapest[weight]</code>, starting <code>IMPOSSIBLE</code></li>
+<li><span class="slot z2">2</span> <code>cheapest[0] = 0</code></li>
+<li><span class="slot z3">3</span> every item; <code>total = target</code> down to <code>weight</code> (int, counting down)</li>
+<li><span class="slot z4">4</span> if <code>without</code> is possible: keep the cheaper of the old value and <code>without + price</code></li>
+<li><span class="slot z5">5</span> <code>cheapest[target]</code> (−1 if impossible)</li>
+</ul>
+<div class="codebox"><div class="cbar"><span>da68_f2_sackknap / main.cpp</span><span class="sp"></span><a href="code/da68_f2_sackknap__main.cpp" download>⬇ .cpp</a><button data-copy="code188">Copy</button></div><pre class="hl"><code id="code188" hidden>#include &lt;iostream&gt;
+#include &lt;vector&gt;
+using namespace std;
+
+const long long IMPOSSIBLE = -1;
+
+int main() {
+    ios_base::sync_with_stdio(false);
+    cin.tie(nullptr);
+    int itemCount, target;
+    cin &gt;&gt; itemCount &gt;&gt; target;
+    // cheapest[weight] = lowest total price of items whose weights add up to exactly weight
+    vector&lt;long long&gt; cheapest(target + 1, IMPOSSIBLE);
+    cheapest[0] = 0;                               // the empty group
+    // item = 0..itemCount-1: add the items one at a time
+    for (int item = 0; item &lt; itemCount; item++) {
+        int weight;
+        long long price;
+        cin &gt;&gt; weight &gt;&gt; price;
+        // total = target down to weight (big to small, int because it counts down):
+        // cheapest[total - weight] still excludes this item, so it is used at most once
+        for (int total = target; total &gt;= weight; total--) {
+            long long without = cheapest[total - weight];
+            if (without != IMPOSSIBLE &amp;&amp; (cheapest[total] == IMPOSSIBLE || without + price &lt; cheapest[total]))
+                cheapest[total] = without + price;
+        }
+    }
+    cout &lt;&lt; cheapest[target] &lt;&lt; &#x27;\n&#x27;;            // IMPOSSIBLE prints -1
+}
+</code><span class="ln"><span class="cp">#</span><span class="cp">include</span><span class="w"> </span><span class="cpf">&lt;iostream&gt;</span></span><span class="ln"><span class="cp">#</span><span class="cp">include</span><span class="w"> </span><span class="cpf">&lt;vector&gt;</span></span><span class="ln"><span class="k">using</span><span class="w"> </span><span class="k">namespace</span><span class="w"> </span><span class="nn">std</span><span class="p">;</span></span><span class="ln"></span><span class="ln sl z1"><span class="k">const</span><span class="w"> </span><span class="kt">long</span><span class="w"> </span><span class="kt">long</span><span class="w"> </span><span class="n">IMPOSSIBLE</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mi">-1</span><span class="p">;</span><span class="sbadge z1">1</span></span><span class="ln"></span><span class="ln"><span class="kt">int</span><span class="w"> </span><span class="nf">main</span><span class="p">(</span><span class="p">)</span><span class="w"> </span><span class="p">{</span></span><span class="ln"><span class="w">    </span><span class="n">ios_base</span><span class="o">:</span><span class="o">:</span><span class="n">sync_with_stdio</span><span class="p">(</span><span class="nb">false</span><span class="p">)</span><span class="p">;</span></span><span class="ln"><span class="w">    </span><span class="n">cin</span><span class="p">.</span><span class="n">tie</span><span class="p">(</span><span class="nb">nullptr</span><span class="p">)</span><span class="p">;</span></span><span class="ln"><span class="w">    </span><span class="kt">int</span><span class="w"> </span><span class="n">itemCount</span><span class="p">,</span><span class="w"> </span><span class="n">target</span><span class="p">;</span></span><span class="ln"><span class="w">    </span><span class="n">cin</span><span class="w"> </span><span class="o">&gt;</span><span class="o">&gt;</span><span class="w"> </span><span class="n">itemCount</span><span class="w"> </span><span class="o">&gt;</span><span class="o">&gt;</span><span class="w"> </span><span class="n">target</span><span class="p">;</span></span><span class="ln sl z1"><span class="w">    </span><span class="c1">// cheapest[weight] = lowest total price of items whose weights add up to exactly weight</span><span class="sbadge z1">1</span></span><span class="ln sl z1"><span class="w">    </span><span class="n">vector</span><span class="o">&lt;</span><span class="kt">long</span><span class="w"> </span><span class="kt">long</span><span class="o">&gt;</span><span class="w"> </span><span class="n">cheapest</span><span class="p">(</span><span class="n">target</span><span class="w"> </span><span class="o">+</span><span class="w"> </span><span class="mi">1</span><span class="p">,</span><span class="w"> </span><span class="n">IMPOSSIBLE</span><span class="p">)</span><span class="p">;</span></span><span class="ln sl z2"><span class="w">    </span><span class="n">cheapest</span><span class="p">[</span><span class="mi">0</span><span class="p">]</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mi">0</span><span class="p">;</span><span class="w">                               </span><span class="c1">// the empty group</span><span class="sbadge z2">2</span></span><span class="ln sl z3"><span class="w">    </span><span class="c1">// item = 0..itemCount-1: add the items one at a time</span><span class="sbadge z3">3</span></span><span class="ln sl z3"><span class="w">    </span><span class="k">for</span><span class="w"> </span><span class="p">(</span><span class="kt">int</span><span class="w"> </span><span class="n">item</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mi">0</span><span class="p">;</span><span class="w"> </span><span class="n">item</span><span class="w"> </span><span class="o">&lt;</span><span class="w"> </span><span class="n">itemCount</span><span class="p">;</span><span class="w"> </span><span class="n">item</span><span class="o">+</span><span class="o">+</span><span class="p">)</span><span class="w"> </span><span class="p">{</span></span><span class="ln sl z3"><span class="w">        </span><span class="kt">int</span><span class="w"> </span><span class="n">weight</span><span class="p">;</span></span><span class="ln sl z3"><span class="w">        </span><span class="kt">long</span><span class="w"> </span><span class="kt">long</span><span class="w"> </span><span class="n">price</span><span class="p">;</span></span><span class="ln sl z3"><span class="w">        </span><span class="n">cin</span><span class="w"> </span><span class="o">&gt;</span><span class="o">&gt;</span><span class="w"> </span><span class="n">weight</span><span class="w"> </span><span class="o">&gt;</span><span class="o">&gt;</span><span class="w"> </span><span class="n">price</span><span class="p">;</span></span><span class="ln sl z3"><span class="w">        </span><span class="c1">// total = target down to weight (big to small, int because it counts down):</span></span><span class="ln sl z3"><span class="w">        </span><span class="c1">// cheapest[total - weight] still excludes this item, so it is used at most once</span></span><span class="ln sl z3"><span class="w">        </span><span class="k">for</span><span class="w"> </span><span class="p">(</span><span class="kt">int</span><span class="w"> </span><span class="n">total</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">target</span><span class="p">;</span><span class="w"> </span><span class="n">total</span><span class="w"> </span><span class="o">&gt;</span><span class="o">=</span><span class="w"> </span><span class="n">weight</span><span class="p">;</span><span class="w"> </span><span class="n">total</span><span class="o">-</span><span class="o">-</span><span class="p">)</span><span class="w"> </span><span class="p">{</span></span><span class="ln sl z4"><span class="w">            </span><span class="kt">long</span><span class="w"> </span><span class="kt">long</span><span class="w"> </span><span class="n">without</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">cheapest</span><span class="p">[</span><span class="n">total</span><span class="w"> </span><span class="o">-</span><span class="w"> </span><span class="n">weight</span><span class="p">]</span><span class="p">;</span><span class="sbadge z4">4</span></span><span class="ln sl z4"><span class="w">            </span><span class="k">if</span><span class="w"> </span><span class="p">(</span><span class="n">without</span><span class="w"> </span><span class="o">!</span><span class="o">=</span><span class="w"> </span><span class="n">IMPOSSIBLE</span><span class="w"> </span><span class="o">&amp;</span><span class="o">&amp;</span><span class="w"> </span><span class="p">(</span><span class="n">cheapest</span><span class="p">[</span><span class="n">total</span><span class="p">]</span><span class="w"> </span><span class="o">=</span><span class="o">=</span><span class="w"> </span><span class="n">IMPOSSIBLE</span><span class="w"> </span><span class="o">|</span><span class="o">|</span><span class="w"> </span><span class="n">without</span><span class="w"> </span><span class="o">+</span><span class="w"> </span><span class="n">price</span><span class="w"> </span><span class="o">&lt;</span><span class="w"> </span><span class="n">cheapest</span><span class="p">[</span><span class="n">total</span><span class="p">]</span><span class="p">)</span><span class="p">)</span></span><span class="ln sl z4"><span class="w">                </span><span class="n">cheapest</span><span class="p">[</span><span class="n">total</span><span class="p">]</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">without</span><span class="w"> </span><span class="o">+</span><span class="w"> </span><span class="n">price</span><span class="p">;</span></span><span class="ln"><span class="w">        </span><span class="p">}</span></span><span class="ln"><span class="w">    </span><span class="p">}</span></span><span class="ln sl z5"><span class="w">    </span><span class="n">cout</span><span class="w"> </span><span class="o">&lt;</span><span class="o">&lt;</span><span class="w"> </span><span class="n">cheapest</span><span class="p">[</span><span class="n">target</span><span class="p">]</span><span class="w"> </span><span class="o">&lt;</span><span class="o">&lt;</span><span class="w"> </span><span class="sc">&#x27;</span><span class="sc">\n</span><span class="sc">&#x27;</span><span class="p">;</span><span class="w">            </span><span class="c1">// IMPOSSIBLE prints -1</span><span class="sbadge z5">5</span></span><span class="ln"><span class="p">}</span></span></pre></div>
+<div class="probhead" id="en-ex07e2_iss"><span class="stepn">3</span><div class="pbody"><div class="pidline"><code>ex07e2_iss</code> <span class="stars">★★☆</span></div><h3>Increasing Sequence Sum</h3><div class="pkey">A non-decreasing sequence is a partition of N written in sorted order, so order must NOT create new answers. Allow part sizes 1, 2, …, N one at a time in the outer loop and update ways[sum] += ways[sum − part] for increasing sums: every sequence is then built only in its sorted order.</div><a class="full" href="ex07e2_iss.html">Full page: how + step-by-step visualizer →</a></div></div>
+<p><strong>New: unlimited items, and order must not count twice.</strong> A non-decreasing sequence is a partition of N written in sorted order. Put the part sizes in the <strong>outer</strong> loop, smallest first, so each partition is built in exactly one order. The sums go <strong>upward</strong>, so <code>ways[sum − part]</code> may already use <code>part</code>: a part can repeat.</p>
+<ul>
+<li><span class="slot z1">1</span> <code>ways[sum]</code> using parts 1..part</li>
+<li><span class="slot z2">2</span> <code>ways[0] = 1</code></li>
+<li><span class="slot z3">3</span> <code>part = 1..n</code> outside, <code>sum = part..n</code> upward inside</li>
+<li><span class="slot z4">4</span> <code>ways[sum] += ways[sum − part]</code></li>
+<li><span class="slot z5">5</span> <code>ways[n]</code></li>
+</ul>
+<div class="codebox"><div class="cbar"><span>ex07e2_iss / main.cpp</span><span class="sp"></span><a href="code/ex07e2_iss__main.cpp" download>⬇ .cpp</a><button data-copy="code189">Copy</button></div><pre class="hl"><code id="code189" hidden>#include &lt;iostream&gt;
+#include &lt;vector&gt;
+using namespace std;
+
+int main() {
+    ios_base::sync_with_stdio(false);
+    cin.tie(nullptr);
+    int n;
+    cin &gt;&gt; n;
+    // ways[sum] = number of non-decreasing sequences with this sum using only parts 1..part
+    vector&lt;long long&gt; ways(n + 1, 0);
+    ways[0] = 1;                                     // the empty sequence
+    // part = 1..n: allow one more part size, smallest first, so each sequence is
+    // built in sorted order and counted exactly once
+    for (int part = 1; part &lt;= n; part++) {
+        // sum = part..n (increasing): ways[sum - part] may already use `part`,
+        // which lets a part repeat any number of times
+        for (int sum = part; sum &lt;= n; sum++) ways[sum] += ways[sum - part];
+    }
+    cout &lt;&lt; ways[n] &lt;&lt; &#x27;\n&#x27;;
+}
+</code><span class="ln"><span class="cp">#</span><span class="cp">include</span><span class="w"> </span><span class="cpf">&lt;iostream&gt;</span></span><span class="ln"><span class="cp">#</span><span class="cp">include</span><span class="w"> </span><span class="cpf">&lt;vector&gt;</span></span><span class="ln"><span class="k">using</span><span class="w"> </span><span class="k">namespace</span><span class="w"> </span><span class="nn">std</span><span class="p">;</span></span><span class="ln"></span><span class="ln"><span class="kt">int</span><span class="w"> </span><span class="nf">main</span><span class="p">(</span><span class="p">)</span><span class="w"> </span><span class="p">{</span></span><span class="ln"><span class="w">    </span><span class="n">ios_base</span><span class="o">:</span><span class="o">:</span><span class="n">sync_with_stdio</span><span class="p">(</span><span class="nb">false</span><span class="p">)</span><span class="p">;</span></span><span class="ln"><span class="w">    </span><span class="n">cin</span><span class="p">.</span><span class="n">tie</span><span class="p">(</span><span class="nb">nullptr</span><span class="p">)</span><span class="p">;</span></span><span class="ln"><span class="w">    </span><span class="kt">int</span><span class="w"> </span><span class="n">n</span><span class="p">;</span></span><span class="ln"><span class="w">    </span><span class="n">cin</span><span class="w"> </span><span class="o">&gt;</span><span class="o">&gt;</span><span class="w"> </span><span class="n">n</span><span class="p">;</span></span><span class="ln sl z1"><span class="w">    </span><span class="c1">// ways[sum] = number of non-decreasing sequences with this sum using only parts 1..part</span><span class="sbadge z1">1</span></span><span class="ln sl z1"><span class="w">    </span><span class="n">vector</span><span class="o">&lt;</span><span class="kt">long</span><span class="w"> </span><span class="kt">long</span><span class="o">&gt;</span><span class="w"> </span><span class="n">ways</span><span class="p">(</span><span class="n">n</span><span class="w"> </span><span class="o">+</span><span class="w"> </span><span class="mi">1</span><span class="p">,</span><span class="w"> </span><span class="mi">0</span><span class="p">)</span><span class="p">;</span></span><span class="ln sl z2"><span class="w">    </span><span class="n">ways</span><span class="p">[</span><span class="mi">0</span><span class="p">]</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mi">1</span><span class="p">;</span><span class="w">                                     </span><span class="c1">// the empty sequence</span><span class="sbadge z2">2</span></span><span class="ln sl z3"><span class="w">    </span><span class="c1">// part = 1..n: allow one more part size, smallest first, so each sequence is</span><span class="sbadge z3">3</span></span><span class="ln sl z3"><span class="w">    </span><span class="c1">// built in sorted order and counted exactly once</span></span><span class="ln sl z3"><span class="w">    </span><span class="k">for</span><span class="w"> </span><span class="p">(</span><span class="kt">int</span><span class="w"> </span><span class="n">part</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mi">1</span><span class="p">;</span><span class="w"> </span><span class="n">part</span><span class="w"> </span><span class="o">&lt;</span><span class="o">=</span><span class="w"> </span><span class="n">n</span><span class="p">;</span><span class="w"> </span><span class="n">part</span><span class="o">+</span><span class="o">+</span><span class="p">)</span><span class="w"> </span><span class="p">{</span></span><span class="ln sl z3"><span class="w">        </span><span class="c1">// sum = part..n (increasing): ways[sum - part] may already use `part`,</span></span><span class="ln sl z3"><span class="w">        </span><span class="c1">// which lets a part repeat any number of times</span></span><span class="ln sl z4"><span class="w">        </span><span class="k">for</span><span class="w"> </span><span class="p">(</span><span class="kt">int</span><span class="w"> </span><span class="n">sum</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">part</span><span class="p">;</span><span class="w"> </span><span class="n">sum</span><span class="w"> </span><span class="o">&lt;</span><span class="o">=</span><span class="w"> </span><span class="n">n</span><span class="p">;</span><span class="w"> </span><span class="n">sum</span><span class="o">+</span><span class="o">+</span><span class="p">)</span><span class="w"> </span><span class="n">ways</span><span class="p">[</span><span class="n">sum</span><span class="p">]</span><span class="w"> </span><span class="o">+</span><span class="o">=</span><span class="w"> </span><span class="n">ways</span><span class="p">[</span><span class="n">sum</span><span class="w"> </span><span class="o">-</span><span class="w"> </span><span class="n">part</span><span class="p">]</span><span class="p">;</span><span class="sbadge z4">4</span></span><span class="ln"><span class="w">    </span><span class="p">}</span></span><span class="ln sl z5"><span class="w">    </span><span class="n">cout</span><span class="w"> </span><span class="o">&lt;</span><span class="o">&lt;</span><span class="w"> </span><span class="n">ways</span><span class="p">[</span><span class="n">n</span><span class="p">]</span><span class="w"> </span><span class="o">&lt;</span><span class="o">&lt;</span><span class="w"> </span><span class="sc">&#x27;</span><span class="sc">\n</span><span class="sc">&#x27;</span><span class="p">;</span><span class="sbadge z5">5</span></span><span class="ln"><span class="p">}</span></span></pre></div>
+<h2 id="en-s6"><span class="sn">6</span>Traps</h2>
+<div class="box warn">
+<div class="bt">Mistakes that cost points</div>
+<ul>
+<li><strong>Upward loop in a 0/1 knapsack.</strong> Then an item is reused and the price is too low. Downward for "at most once".</li>
+<li><strong>Swapping the loops when counting.</strong> Sums outside and parts inside counts <strong>ordered</strong> sequences (1+2 and 2+1 twice). Parts outside counts each multiset once.</li>
+<li><strong>"Exactly W" vs "at most W".</strong> For exactly W, start every entry except 0 as impossible; for at most W, start them all at 0.</li>
+<li><strong>Overflow in counts.</strong> Integer Sequence Sum grows fast: use <code>long long</code> (or the modulus the problem gives).</li>
+</ul>
+</div></div>
+<div class="md th"><h2 id="th-s1"><span class="sn">1</span>ทำงานอย่างไร</h2>
+<p>DP แบบ knapsack ตอบคำถามเรื่อง<strong>การเลือกของให้ผลรวมถึง (หรือไม่เกิน) เป้าหมาย</strong>: วิธีที่ถูกที่สุดที่ได้น้ำหนัก W หรือจำนวนวิธีที่ได้ผลรวม S ตารางใช้<strong>ผลรวม</strong>เป็นดัชนี และเพิ่มของ<strong>ทีละชิ้น</strong></p>
+<pre class="diagram">items: 2, 3                 table[total] after each item (true = reachable)
+total            0  1  2  3  4  5
+start            T  .  .  .  .  .        only the empty set
+after item 2     T  .  T  .  .  .        table[t] |= table[t - 2]
+after item 3     T  .  T  T  .  T        table[t] |= table[t - 3]   (5 = 2 + 3)</pre>
+<p>หลังพิจารณาของชิ้นที่ 1..i แล้ว <code>table[t]</code> อธิบาย<strong>เฉพาะเซตที่ทำจากของเหล่านั้น</strong> การเพิ่มชิ้นที่ i + 1 หมายถึง: ผลรวม t ทุกค่าตอนนี้ไปถึงได้จาก <code>t − weight</code> ด้วยการหยิบของชิ้นใหม่</p>
+<p>ทิศของลูปข้างในกำหนดว่าของชิ้นหนึ่งใช้ได้กี่ครั้ง</p>
+<table>
+<thead>
+<tr>
+<th>ลูปผลรวม</th>
+<th><code>table[t − weight]</code> รวมของชิ้นใหม่แล้วหรือยัง</th>
+<th>ความหมาย</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>ลง</strong> (target → weight)</td>
+<td>ยัง</td>
+<td>ของแต่ละชิ้น<strong>ไม่เกินหนึ่งครั้ง</strong> (0/1 knapsack)</td>
+</tr>
+<tr>
+<td><strong>ขึ้น</strong> (weight → target)</td>
+<td>แล้ว</td>
+<td>ของแต่ละชิ้น<strong>กี่ครั้งก็ได้</strong></td>
+</tr>
+<tr>
+<td>สองอาร์เรย์ (<code>ways</code> → <code>next</code>)</td>
+<td>ยัง ตามโครงสร้าง</td>
+<td>เพิ่มของหนึ่งชิ้นพอดีต่อชั้น</td>
+</tr>
+</tbody>
+</table>
+<h2 id="th-s2"><span class="sn">2</span>ทำไมถึงถูก</h2>
+<div class="box proof">
+<div class="bt">ทุกเซตถูกนับครั้งเดียว ตามลำดับของ</div>
+<p>เซตของใด ๆ สร้างได้โดยตัดสินของตามลำดับที่ให้มา หลังชิ้นที่ i ช่องของ t ครอบคลุมเซตของชิ้น 1..i ที่มีผลรวม t พอดี: ชิ้น i ไม่อยู่ในเซต (ค่าเดิม) หรืออยู่ (ค่าที่ <code>t − weight</code> <strong>ก่อน</strong>ชิ้น i) สำหรับการนับ สองกรณีนี้ไม่ซ้อนกัน ผลรวมจึงถูกต้อง สำหรับราคาต่ำสุด ค่าที่ดีกว่าของสองกรณีคือค่าที่ดีที่สุด การเดินลงทำให้ <code>table[t − weight]</code> ยังเป็นค่า "ก่อนชิ้น i"</p>
+</div>
+<p>แนวคิดเดียวกันนับ <strong>partition</strong> ได้: ใส่ขนาดชิ้นในลูปนอก (เล็กก่อน) ทุก multiset จะถูกสร้างตามลำดับที่เรียงแล้ว แต่ละลำดับจึงถูกนับครั้งเดียว ไม่ใช่ครั้งละหนึ่ง permutation</p>
+<h2 id="th-s3"><span class="sn">3</span>รูปแบบโค้ด</h2>
+<pre class="snip hl"><span class="c1">// <span class="slot z1">1</span> the table indexed by the total</span>
+<span class="n">vector</span><span class="o">&lt;</span><span class="kt">long</span><span class="w"> </span><span class="kt">long</span><span class="o">&gt;</span><span class="w"> </span><span class="n">best</span><span class="p">(</span><span class="n">target</span><span class="w"> </span><span class="o">+</span><span class="w"> </span><span class="mi">1</span><span class="p">,</span><span class="w"> </span><span class="n">IMPOSSIBLE</span><span class="p">)</span><span class="p">;</span>
+<span class="c1">// <span class="slot z2">2</span> the empty set reaches total 0</span>
+<span class="n">best</span><span class="p">[</span><span class="mi">0</span><span class="p">]</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mi">0</span><span class="p">;</span>
+<span class="c1">// <span class="slot z3">3</span> items one at a time; totals downward so each item is used at most once</span>
+<span class="k">for</span><span class="w"> </span><span class="p">(</span><span class="kt">int</span><span class="w"> </span><span class="n">item</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mi">0</span><span class="p">;</span><span class="w"> </span><span class="n">item</span><span class="w"> </span><span class="o">&lt;</span><span class="w"> </span><span class="n">n</span><span class="p">;</span><span class="w"> </span><span class="n">item</span><span class="o">+</span><span class="o">+</span><span class="p">)</span>
+<span class="w">    </span><span class="k">for</span><span class="w"> </span><span class="p">(</span><span class="kt">int</span><span class="w"> </span><span class="n">total</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">target</span><span class="p">;</span><span class="w"> </span><span class="n">total</span><span class="w"> </span><span class="o">&gt;</span><span class="o">=</span><span class="w"> </span><span class="n">weight</span><span class="p">[</span><span class="n">item</span><span class="p">]</span><span class="p">;</span><span class="w"> </span><span class="n">total</span><span class="o">-</span><span class="o">-</span><span class="p">)</span>
+<span class="w">        </span><span class="c1">// <span class="slot z4">4</span> without the item, or with it on top of best[total - weight]</span>
+<span class="w">        </span><span class="k">if</span><span class="w"> </span><span class="p">(</span><span class="n">best</span><span class="p">[</span><span class="n">total</span><span class="w"> </span><span class="o">-</span><span class="w"> </span><span class="n">weight</span><span class="p">[</span><span class="n">item</span><span class="p">]</span><span class="p">]</span><span class="w"> </span><span class="o">!</span><span class="o">=</span><span class="w"> </span><span class="n">IMPOSSIBLE</span><span class="p">)</span>
+<span class="w">            </span><span class="n">best</span><span class="p">[</span><span class="n">total</span><span class="p">]</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">min_or_set</span><span class="p">(</span><span class="n">best</span><span class="p">[</span><span class="n">total</span><span class="p">]</span><span class="p">,</span><span class="w"> </span><span class="n">best</span><span class="p">[</span><span class="n">total</span><span class="w"> </span><span class="o">-</span><span class="w"> </span><span class="n">weight</span><span class="p">[</span><span class="n">item</span><span class="p">]</span><span class="p">]</span><span class="w"> </span><span class="o">+</span><span class="w"> </span><span class="n">price</span><span class="p">[</span><span class="n">item</span><span class="p">]</span><span class="p">)</span><span class="p">;</span>
+<span class="c1">// <span class="slot z5">5</span> the answer</span>
+<span class="n">cout</span><span class="w"> </span><span class="o">&lt;</span><span class="o">&lt;</span><span class="w"> </span><span class="n">best</span><span class="p">[</span><span class="n">target</span><span class="p">]</span><span class="w"> </span><span class="o">&lt;</span><span class="o">&lt;</span><span class="w"> </span><span class="sc">&#x27;</span><span class="sc">\n</span><span class="sc">&#x27;</span><span class="p">;</span></pre>
+<h2 id="th-s4"><span class="sn">4</span>แผนที่</h2>
+<table>
+<thead>
+<tr>
+<th>ขั้น</th>
+<th>โจทย์</th>
+<th><span class="slot z1">1</span> table[total] =</th>
+<th><span class="slot z3">3</span> ของ / ทิศ</th>
+<th><span class="slot z4">4</span> การเปลี่ยนสถานะ</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>da68_f2_zero_one_subset_sum</td>
+<td>จำนวนวิธีเติม 1 ที่ผ่านมาให้ได้ผลรวมนั้น</td>
+<td>หนึ่งชั้นต่อ 1 หนึ่งตัว สองอาร์เรย์</td>
+<td><code>next[sum + value] += ways[sum]</code> value 1..K</td>
+</tr>
+<tr>
+<td>2</td>
+<td>da68_f2_sackknap</td>
+<td>ราคาถูกที่สุดสำหรับน้ำหนักนั้น<strong>พอดี</strong></td>
+<td>ของครั้งเดียว ผลรวม<strong>ลง</strong></td>
+<td><code>min(cheapest[t], cheapest[t − w] + price)</code></td>
+</tr>
+<tr>
+<td>3</td>
+<td>ex07e2_iss</td>
+<td>ลำดับไม่ลดที่มีผลรวมนั้น</td>
+<td>ขนาดชิ้น 1..n ผลรวม<strong>ขึ้น</strong></td>
+<td><code>ways[sum] += ways[sum − part]</code></td>
+</tr>
+</tbody>
+</table>
+<h2 id="th-s5"><span class="sn">5</span>ไล่ทีละข้อ</h2>
+<div class="probhead" id="th-da68_f2_zero_one_subset_sum"><span class="stepn">1</span><div class="pbody"><div class="pidline"><code>da68_f2_zero_one_subset_sum</code> <span class="stars">★★☆</span></div><h3>0-1 Subset Sum (แทนเลข 1 ให้ผลรวมพอดี)</h3><div class="pkey">เลข 0 ไม่มีผลและตำแหน่งของเลข 1 ไม่สำคัญ คำถามจึงเป็น: ค่า `ones` ตัว ตัวละ 1..K รวมกันได้ S กี่วิธี? แทนเลข 1 ทีละตัว: จำนวนวิธีหลังแทน f ตัวที่ผลรวม s = Σ_{x=1..K} จำนวนวิธีหลังแทน f−1 ตัวที่ผลรวม s − x</div><a class="full" href="da68_f2_zero_one_subset_sum.html">หน้าเต็ม: วิธีคิด + ภาพจำลองทีละขั้น →</a></div></div>
+<p><strong>ลดรูปก่อน แล้วใช้ตารางเป็นชั้น</strong> 0 ไม่ได้เพิ่มอะไร และตำแหน่งของ 1 ไม่สำคัญ สำคัญแค่จำนวน 1 ทุก 1 กลายเป็นค่า 1..K คำถามจึงเป็น "ค่า <code>ones</code> ตัวในช่วง 1..K รวมกันได้ S กี่วิธี" แต่ละชั้นเพิ่มค่าหนึ่งตัว การใช้อาร์เรย์ <code>next</code> แยกรับประกันว่าเพิ่มค่าหนึ่งตัวพอดีต่อชั้น</p>
+<ul>
+<li><span class="slot z1">1</span> <code>ones</code> (ไม่สนใจ 0) และ <code>ways[sum]</code></li>
+<li><span class="slot z2">2</span> <code>ways[0] = 1</code></li>
+<li><span class="slot z3">3</span> <code>filled = 1..ones</code> แล้วทุกผลรวม แล้วทุกค่า 1..maxValue</li>
+<li><span class="slot z4">4</span> <code>next[sum + value] += ways[sum]</code> แล้ว <code>ways = next</code></li>
+<li><span class="slot z5">5</span> <code>ways[target]</code></li>
+</ul>
+<div class="codebox"><div class="cbar"><span>da68_f2_zero_one_subset_sum / main.cpp</span><span class="sp"></span><a href="code/da68_f2_zero_one_subset_sum__main.cpp" download>⬇ .cpp</a><button data-copy="code190">Copy</button></div><pre class="hl"><code id="code190" hidden>#include &lt;iostream&gt;
+#include &lt;vector&gt;
+using namespace std;
+
+int main() {
+    ios_base::sync_with_stdio(false);
+    cin.tie(nullptr);
+    int n, maxValue, target;
+    cin &gt;&gt; n &gt;&gt; maxValue &gt;&gt; target;
+    int ones = 0;
+    // index = 0..n-1: only the number of 1s matters, a 0 always adds nothing
+    for (int index = 0; index &lt; n; index++) {
+        int bit;
+        cin &gt;&gt; bit;
+        ones += bit;
+    }
+    // ways[sum] = ways to fill the 1s handled so far so that they add up to sum
+    vector&lt;long long&gt; ways(target + 1, 0);
+    ways[0] = 1;                                   // no 1 filled yet: the empty sum
+    // filled = 1..ones: replace one more 1 by a value 1..maxValue
+    for (int filled = 1; filled &lt;= ones; filled++) {
+        vector&lt;long long&gt; next(target + 1, 0);
+        // sum = 0..target: extend every sum reached by the previous 1s
+        for (int sum = 0; sum &lt;= target; sum++) {
+            if (ways[sum] == 0) continue;
+            // value = 1..maxValue while the new sum stays within the target
+            for (int value = 1; value &lt;= maxValue &amp;&amp; sum + value &lt;= target; value++)
+                next[sum + value] += ways[sum];
+        }
+        ways = next;
+    }
+    cout &lt;&lt; ways[target] &lt;&lt; &#x27;\n&#x27;;
+}
+</code><span class="ln"><span class="cp">#</span><span class="cp">include</span><span class="w"> </span><span class="cpf">&lt;iostream&gt;</span></span><span class="ln"><span class="cp">#</span><span class="cp">include</span><span class="w"> </span><span class="cpf">&lt;vector&gt;</span></span><span class="ln"><span class="k">using</span><span class="w"> </span><span class="k">namespace</span><span class="w"> </span><span class="nn">std</span><span class="p">;</span></span><span class="ln"></span><span class="ln"><span class="kt">int</span><span class="w"> </span><span class="nf">main</span><span class="p">(</span><span class="p">)</span><span class="w"> </span><span class="p">{</span></span><span class="ln"><span class="w">    </span><span class="n">ios_base</span><span class="o">:</span><span class="o">:</span><span class="n">sync_with_stdio</span><span class="p">(</span><span class="nb">false</span><span class="p">)</span><span class="p">;</span></span><span class="ln"><span class="w">    </span><span class="n">cin</span><span class="p">.</span><span class="n">tie</span><span class="p">(</span><span class="nb">nullptr</span><span class="p">)</span><span class="p">;</span></span><span class="ln"><span class="w">    </span><span class="kt">int</span><span class="w"> </span><span class="n">n</span><span class="p">,</span><span class="w"> </span><span class="n">maxValue</span><span class="p">,</span><span class="w"> </span><span class="n">target</span><span class="p">;</span></span><span class="ln"><span class="w">    </span><span class="n">cin</span><span class="w"> </span><span class="o">&gt;</span><span class="o">&gt;</span><span class="w"> </span><span class="n">n</span><span class="w"> </span><span class="o">&gt;</span><span class="o">&gt;</span><span class="w"> </span><span class="n">maxValue</span><span class="w"> </span><span class="o">&gt;</span><span class="o">&gt;</span><span class="w"> </span><span class="n">target</span><span class="p">;</span></span><span class="ln sl z1"><span class="w">    </span><span class="kt">int</span><span class="w"> </span><span class="n">ones</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mi">0</span><span class="p">;</span><span class="sbadge z1">1</span></span><span class="ln sl z1"><span class="w">    </span><span class="c1">// index = 0..n-1: only the number of 1s matters, a 0 always adds nothing</span></span><span class="ln sl z1"><span class="w">    </span><span class="k">for</span><span class="w"> </span><span class="p">(</span><span class="kt">int</span><span class="w"> </span><span class="n">index</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mi">0</span><span class="p">;</span><span class="w"> </span><span class="n">index</span><span class="w"> </span><span class="o">&lt;</span><span class="w"> </span><span class="n">n</span><span class="p">;</span><span class="w"> </span><span class="n">index</span><span class="o">+</span><span class="o">+</span><span class="p">)</span><span class="w"> </span><span class="p">{</span></span><span class="ln sl z1"><span class="w">        </span><span class="kt">int</span><span class="w"> </span><span class="n">bit</span><span class="p">;</span></span><span class="ln sl z1"><span class="w">        </span><span class="n">cin</span><span class="w"> </span><span class="o">&gt;</span><span class="o">&gt;</span><span class="w"> </span><span class="n">bit</span><span class="p">;</span></span><span class="ln sl z1"><span class="w">        </span><span class="n">ones</span><span class="w"> </span><span class="o">+</span><span class="o">=</span><span class="w"> </span><span class="n">bit</span><span class="p">;</span></span><span class="ln sl z1"><span class="w">    </span><span class="p">}</span></span><span class="ln sl z1"><span class="w">    </span><span class="c1">// ways[sum] = ways to fill the 1s handled so far so that they add up to sum</span></span><span class="ln sl z1"><span class="w">    </span><span class="n">vector</span><span class="o">&lt;</span><span class="kt">long</span><span class="w"> </span><span class="kt">long</span><span class="o">&gt;</span><span class="w"> </span><span class="n">ways</span><span class="p">(</span><span class="n">target</span><span class="w"> </span><span class="o">+</span><span class="w"> </span><span class="mi">1</span><span class="p">,</span><span class="w"> </span><span class="mi">0</span><span class="p">)</span><span class="p">;</span></span><span class="ln sl z2"><span class="w">    </span><span class="n">ways</span><span class="p">[</span><span class="mi">0</span><span class="p">]</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mi">1</span><span class="p">;</span><span class="w">                                   </span><span class="c1">// no 1 filled yet: the empty sum</span><span class="sbadge z2">2</span></span><span class="ln sl z3"><span class="w">    </span><span class="c1">// filled = 1..ones: replace one more 1 by a value 1..maxValue</span><span class="sbadge z3">3</span></span><span class="ln sl z3"><span class="w">    </span><span class="k">for</span><span class="w"> </span><span class="p">(</span><span class="kt">int</span><span class="w"> </span><span class="n">filled</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mi">1</span><span class="p">;</span><span class="w"> </span><span class="n">filled</span><span class="w"> </span><span class="o">&lt;</span><span class="o">=</span><span class="w"> </span><span class="n">ones</span><span class="p">;</span><span class="w"> </span><span class="n">filled</span><span class="o">+</span><span class="o">+</span><span class="p">)</span><span class="w"> </span><span class="p">{</span></span><span class="ln sl z3"><span class="w">        </span><span class="n">vector</span><span class="o">&lt;</span><span class="kt">long</span><span class="w"> </span><span class="kt">long</span><span class="o">&gt;</span><span class="w"> </span><span class="n">next</span><span class="p">(</span><span class="n">target</span><span class="w"> </span><span class="o">+</span><span class="w"> </span><span class="mi">1</span><span class="p">,</span><span class="w"> </span><span class="mi">0</span><span class="p">)</span><span class="p">;</span></span><span class="ln sl z3"><span class="w">        </span><span class="c1">// sum = 0..target: extend every sum reached by the previous 1s</span></span><span class="ln sl z3"><span class="w">        </span><span class="k">for</span><span class="w"> </span><span class="p">(</span><span class="kt">int</span><span class="w"> </span><span class="n">sum</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mi">0</span><span class="p">;</span><span class="w"> </span><span class="n">sum</span><span class="w"> </span><span class="o">&lt;</span><span class="o">=</span><span class="w"> </span><span class="n">target</span><span class="p">;</span><span class="w"> </span><span class="n">sum</span><span class="o">+</span><span class="o">+</span><span class="p">)</span><span class="w"> </span><span class="p">{</span></span><span class="ln sl z3"><span class="w">            </span><span class="k">if</span><span class="w"> </span><span class="p">(</span><span class="n">ways</span><span class="p">[</span><span class="n">sum</span><span class="p">]</span><span class="w"> </span><span class="o">=</span><span class="o">=</span><span class="w"> </span><span class="mi">0</span><span class="p">)</span><span class="w"> </span><span class="k">continue</span><span class="p">;</span></span><span class="ln sl z3"><span class="w">            </span><span class="c1">// value = 1..maxValue while the new sum stays within the target</span></span><span class="ln sl z3"><span class="w">            </span><span class="k">for</span><span class="w"> </span><span class="p">(</span><span class="kt">int</span><span class="w"> </span><span class="n">value</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mi">1</span><span class="p">;</span><span class="w"> </span><span class="n">value</span><span class="w"> </span><span class="o">&lt;</span><span class="o">=</span><span class="w"> </span><span class="n">maxValue</span><span class="w"> </span><span class="o">&amp;</span><span class="o">&amp;</span><span class="w"> </span><span class="n">sum</span><span class="w"> </span><span class="o">+</span><span class="w"> </span><span class="n">value</span><span class="w"> </span><span class="o">&lt;</span><span class="o">=</span><span class="w"> </span><span class="n">target</span><span class="p">;</span><span class="w"> </span><span class="n">value</span><span class="o">+</span><span class="o">+</span><span class="p">)</span></span><span class="ln sl z4"><span class="w">                </span><span class="n">next</span><span class="p">[</span><span class="n">sum</span><span class="w"> </span><span class="o">+</span><span class="w"> </span><span class="n">value</span><span class="p">]</span><span class="w"> </span><span class="o">+</span><span class="o">=</span><span class="w"> </span><span class="n">ways</span><span class="p">[</span><span class="n">sum</span><span class="p">]</span><span class="p">;</span><span class="sbadge z4">4</span></span><span class="ln"><span class="w">        </span><span class="p">}</span></span><span class="ln sl z4"><span class="w">        </span><span class="n">ways</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">next</span><span class="p">;</span><span class="sbadge z4">4</span></span><span class="ln"><span class="w">    </span><span class="p">}</span></span><span class="ln sl z5"><span class="w">    </span><span class="n">cout</span><span class="w"> </span><span class="o">&lt;</span><span class="o">&lt;</span><span class="w"> </span><span class="n">ways</span><span class="p">[</span><span class="n">target</span><span class="p">]</span><span class="w"> </span><span class="o">&lt;</span><span class="o">&lt;</span><span class="w"> </span><span class="sc">&#x27;</span><span class="sc">\n</span><span class="sc">&#x27;</span><span class="p">;</span><span class="sbadge z5">5</span></span><span class="ln"><span class="p">}</span></span></pre></div>
+<div class="probhead" id="th-da68_f2_sackknap"><span class="stepn">2</span><div class="pbody"><div class="pidline"><code>da68_f2_sackknap</code> <span class="stars">★★☆</span></div><h3>SackKnap (เป้น้ำหนักพอดี ราคาน้อยที่สุด)</h3><div class="pkey">cheapest[w] = ราคาต่ำสุดของชุดของที่หนักรวม w พอดี (หรือเป็นไปไม่ได้) เพิ่มของทีละชิ้น สำหรับแต่ละชิ้นไล่ w จาก V ลงไปถึงน้ำหนักของมัน แล้วลอง cheapest[w − weight] + price การไล่ลงรับประกันว่าแต่ละชิ้นถูกใช้ไม่เกินครั้งเดียว คำตอบคือ cheapest[V] หรือ −1</div><a class="full" href="da68_f2_sackknap.html">หน้าเต็ม: วิธีคิด + ภาพจำลองทีละขั้น →</a></div></div>
+<p><strong>0/1 knapsack ที่เป้าหมายต้องพอดี</strong> <code>cheapest[w]</code> คือราคาต่ำสุดของเซตที่หนัก w <strong>พอดี</strong> หรือ <code>IMPOSSIBLE</code> อาร์เรย์เดียวพอเพราะเดินผลรวม<strong>ลง</strong>: <code>cheapest[total − weight]</code> ยังไม่ถูกอัปเดตสำหรับของชิ้นนี้ ของจึงถูกใช้ไม่เกินหนึ่งครั้ง</p>
+<ul>
+<li><span class="slot z1">1</span> <code>cheapest[weight]</code> เริ่มเป็น <code>IMPOSSIBLE</code></li>
+<li><span class="slot z2">2</span> <code>cheapest[0] = 0</code></li>
+<li><span class="slot z3">3</span> ของทุกชิ้น <code>total = target</code> ลงถึง <code>weight</code> (int นับถอยหลัง)</li>
+<li><span class="slot z4">4</span> ถ้า <code>without</code> เป็นไปได้: เก็บค่าที่ถูกกว่าระหว่างค่าเดิมกับ <code>without + price</code></li>
+<li><span class="slot z5">5</span> <code>cheapest[target]</code> (−1 ถ้าเป็นไปไม่ได้)</li>
+</ul>
+<div class="codebox"><div class="cbar"><span>da68_f2_sackknap / main.cpp</span><span class="sp"></span><a href="code/da68_f2_sackknap__main.cpp" download>⬇ .cpp</a><button data-copy="code191">Copy</button></div><pre class="hl"><code id="code191" hidden>#include &lt;iostream&gt;
+#include &lt;vector&gt;
+using namespace std;
+
+const long long IMPOSSIBLE = -1;
+
+int main() {
+    ios_base::sync_with_stdio(false);
+    cin.tie(nullptr);
+    int itemCount, target;
+    cin &gt;&gt; itemCount &gt;&gt; target;
+    // cheapest[weight] = lowest total price of items whose weights add up to exactly weight
+    vector&lt;long long&gt; cheapest(target + 1, IMPOSSIBLE);
+    cheapest[0] = 0;                               // the empty group
+    // item = 0..itemCount-1: add the items one at a time
+    for (int item = 0; item &lt; itemCount; item++) {
+        int weight;
+        long long price;
+        cin &gt;&gt; weight &gt;&gt; price;
+        // total = target down to weight (big to small, int because it counts down):
+        // cheapest[total - weight] still excludes this item, so it is used at most once
+        for (int total = target; total &gt;= weight; total--) {
+            long long without = cheapest[total - weight];
+            if (without != IMPOSSIBLE &amp;&amp; (cheapest[total] == IMPOSSIBLE || without + price &lt; cheapest[total]))
+                cheapest[total] = without + price;
+        }
+    }
+    cout &lt;&lt; cheapest[target] &lt;&lt; &#x27;\n&#x27;;            // IMPOSSIBLE prints -1
+}
+</code><span class="ln"><span class="cp">#</span><span class="cp">include</span><span class="w"> </span><span class="cpf">&lt;iostream&gt;</span></span><span class="ln"><span class="cp">#</span><span class="cp">include</span><span class="w"> </span><span class="cpf">&lt;vector&gt;</span></span><span class="ln"><span class="k">using</span><span class="w"> </span><span class="k">namespace</span><span class="w"> </span><span class="nn">std</span><span class="p">;</span></span><span class="ln"></span><span class="ln sl z1"><span class="k">const</span><span class="w"> </span><span class="kt">long</span><span class="w"> </span><span class="kt">long</span><span class="w"> </span><span class="n">IMPOSSIBLE</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mi">-1</span><span class="p">;</span><span class="sbadge z1">1</span></span><span class="ln"></span><span class="ln"><span class="kt">int</span><span class="w"> </span><span class="nf">main</span><span class="p">(</span><span class="p">)</span><span class="w"> </span><span class="p">{</span></span><span class="ln"><span class="w">    </span><span class="n">ios_base</span><span class="o">:</span><span class="o">:</span><span class="n">sync_with_stdio</span><span class="p">(</span><span class="nb">false</span><span class="p">)</span><span class="p">;</span></span><span class="ln"><span class="w">    </span><span class="n">cin</span><span class="p">.</span><span class="n">tie</span><span class="p">(</span><span class="nb">nullptr</span><span class="p">)</span><span class="p">;</span></span><span class="ln"><span class="w">    </span><span class="kt">int</span><span class="w"> </span><span class="n">itemCount</span><span class="p">,</span><span class="w"> </span><span class="n">target</span><span class="p">;</span></span><span class="ln"><span class="w">    </span><span class="n">cin</span><span class="w"> </span><span class="o">&gt;</span><span class="o">&gt;</span><span class="w"> </span><span class="n">itemCount</span><span class="w"> </span><span class="o">&gt;</span><span class="o">&gt;</span><span class="w"> </span><span class="n">target</span><span class="p">;</span></span><span class="ln sl z1"><span class="w">    </span><span class="c1">// cheapest[weight] = lowest total price of items whose weights add up to exactly weight</span><span class="sbadge z1">1</span></span><span class="ln sl z1"><span class="w">    </span><span class="n">vector</span><span class="o">&lt;</span><span class="kt">long</span><span class="w"> </span><span class="kt">long</span><span class="o">&gt;</span><span class="w"> </span><span class="n">cheapest</span><span class="p">(</span><span class="n">target</span><span class="w"> </span><span class="o">+</span><span class="w"> </span><span class="mi">1</span><span class="p">,</span><span class="w"> </span><span class="n">IMPOSSIBLE</span><span class="p">)</span><span class="p">;</span></span><span class="ln sl z2"><span class="w">    </span><span class="n">cheapest</span><span class="p">[</span><span class="mi">0</span><span class="p">]</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mi">0</span><span class="p">;</span><span class="w">                               </span><span class="c1">// the empty group</span><span class="sbadge z2">2</span></span><span class="ln sl z3"><span class="w">    </span><span class="c1">// item = 0..itemCount-1: add the items one at a time</span><span class="sbadge z3">3</span></span><span class="ln sl z3"><span class="w">    </span><span class="k">for</span><span class="w"> </span><span class="p">(</span><span class="kt">int</span><span class="w"> </span><span class="n">item</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mi">0</span><span class="p">;</span><span class="w"> </span><span class="n">item</span><span class="w"> </span><span class="o">&lt;</span><span class="w"> </span><span class="n">itemCount</span><span class="p">;</span><span class="w"> </span><span class="n">item</span><span class="o">+</span><span class="o">+</span><span class="p">)</span><span class="w"> </span><span class="p">{</span></span><span class="ln sl z3"><span class="w">        </span><span class="kt">int</span><span class="w"> </span><span class="n">weight</span><span class="p">;</span></span><span class="ln sl z3"><span class="w">        </span><span class="kt">long</span><span class="w"> </span><span class="kt">long</span><span class="w"> </span><span class="n">price</span><span class="p">;</span></span><span class="ln sl z3"><span class="w">        </span><span class="n">cin</span><span class="w"> </span><span class="o">&gt;</span><span class="o">&gt;</span><span class="w"> </span><span class="n">weight</span><span class="w"> </span><span class="o">&gt;</span><span class="o">&gt;</span><span class="w"> </span><span class="n">price</span><span class="p">;</span></span><span class="ln sl z3"><span class="w">        </span><span class="c1">// total = target down to weight (big to small, int because it counts down):</span></span><span class="ln sl z3"><span class="w">        </span><span class="c1">// cheapest[total - weight] still excludes this item, so it is used at most once</span></span><span class="ln sl z3"><span class="w">        </span><span class="k">for</span><span class="w"> </span><span class="p">(</span><span class="kt">int</span><span class="w"> </span><span class="n">total</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">target</span><span class="p">;</span><span class="w"> </span><span class="n">total</span><span class="w"> </span><span class="o">&gt;</span><span class="o">=</span><span class="w"> </span><span class="n">weight</span><span class="p">;</span><span class="w"> </span><span class="n">total</span><span class="o">-</span><span class="o">-</span><span class="p">)</span><span class="w"> </span><span class="p">{</span></span><span class="ln sl z4"><span class="w">            </span><span class="kt">long</span><span class="w"> </span><span class="kt">long</span><span class="w"> </span><span class="n">without</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">cheapest</span><span class="p">[</span><span class="n">total</span><span class="w"> </span><span class="o">-</span><span class="w"> </span><span class="n">weight</span><span class="p">]</span><span class="p">;</span><span class="sbadge z4">4</span></span><span class="ln sl z4"><span class="w">            </span><span class="k">if</span><span class="w"> </span><span class="p">(</span><span class="n">without</span><span class="w"> </span><span class="o">!</span><span class="o">=</span><span class="w"> </span><span class="n">IMPOSSIBLE</span><span class="w"> </span><span class="o">&amp;</span><span class="o">&amp;</span><span class="w"> </span><span class="p">(</span><span class="n">cheapest</span><span class="p">[</span><span class="n">total</span><span class="p">]</span><span class="w"> </span><span class="o">=</span><span class="o">=</span><span class="w"> </span><span class="n">IMPOSSIBLE</span><span class="w"> </span><span class="o">|</span><span class="o">|</span><span class="w"> </span><span class="n">without</span><span class="w"> </span><span class="o">+</span><span class="w"> </span><span class="n">price</span><span class="w"> </span><span class="o">&lt;</span><span class="w"> </span><span class="n">cheapest</span><span class="p">[</span><span class="n">total</span><span class="p">]</span><span class="p">)</span><span class="p">)</span></span><span class="ln sl z4"><span class="w">                </span><span class="n">cheapest</span><span class="p">[</span><span class="n">total</span><span class="p">]</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">without</span><span class="w"> </span><span class="o">+</span><span class="w"> </span><span class="n">price</span><span class="p">;</span></span><span class="ln"><span class="w">        </span><span class="p">}</span></span><span class="ln"><span class="w">    </span><span class="p">}</span></span><span class="ln sl z5"><span class="w">    </span><span class="n">cout</span><span class="w"> </span><span class="o">&lt;</span><span class="o">&lt;</span><span class="w"> </span><span class="n">cheapest</span><span class="p">[</span><span class="n">target</span><span class="p">]</span><span class="w"> </span><span class="o">&lt;</span><span class="o">&lt;</span><span class="w"> </span><span class="sc">&#x27;</span><span class="sc">\n</span><span class="sc">&#x27;</span><span class="p">;</span><span class="w">            </span><span class="c1">// IMPOSSIBLE prints -1</span><span class="sbadge z5">5</span></span><span class="ln"><span class="p">}</span></span></pre></div>
+<div class="probhead" id="th-ex07e2_iss"><span class="stepn">3</span><div class="pbody"><div class="pidline"><code>ex07e2_iss</code> <span class="stars">★★☆</span></div><h3>Increasing Sequence Sum (นับการแบ่งจำนวน)</h3><div class="pkey">ลำดับที่ไม่ลดคือการแบ่งจำนวน N ที่เขียนเรียงแล้ว ลำดับจึงต้องไม่สร้างคำตอบใหม่ อนุญาตขนาดชิ้น 1, 2, …, N ทีละขนาดในลูปนอก และอัปเดต ways[sum] += ways[sum − part] สำหรับ sum ที่เพิ่มขึ้น แล้วทุกลำดับจะถูกสร้างแค่ในลำดับที่เรียงแล้วเท่านั้น</div><a class="full" href="ex07e2_iss.html">หน้าเต็ม: วิธีคิด + ภาพจำลองทีละขั้น →</a></div></div>
+<p><strong>ใหม่: ของไม่จำกัด และลำดับต้องไม่ทำให้นับซ้ำ</strong> ลำดับไม่ลดคือ partition ของ N ที่เขียนเรียงแล้ว ใส่ขนาดชิ้นใน<strong>ลูปนอก</strong> เล็กก่อน แต่ละ partition จึงถูกสร้างในลำดับเดียว ผลรวมเดิน<strong>ขึ้น</strong> <code>ways[sum − part]</code> จึงอาจใช้ <code>part</code> แล้ว ชิ้นหนึ่งซ้ำได้</p>
+<ul>
+<li><span class="slot z1">1</span> <code>ways[sum]</code> ที่ใช้ชิ้นขนาด 1..part</li>
+<li><span class="slot z2">2</span> <code>ways[0] = 1</code></li>
+<li><span class="slot z3">3</span> <code>part = 1..n</code> ข้างนอก <code>sum = part..n</code> ขึ้นข้างใน</li>
+<li><span class="slot z4">4</span> <code>ways[sum] += ways[sum − part]</code></li>
+<li><span class="slot z5">5</span> <code>ways[n]</code></li>
+</ul>
+<div class="codebox"><div class="cbar"><span>ex07e2_iss / main.cpp</span><span class="sp"></span><a href="code/ex07e2_iss__main.cpp" download>⬇ .cpp</a><button data-copy="code192">Copy</button></div><pre class="hl"><code id="code192" hidden>#include &lt;iostream&gt;
+#include &lt;vector&gt;
+using namespace std;
+
+int main() {
+    ios_base::sync_with_stdio(false);
+    cin.tie(nullptr);
+    int n;
+    cin &gt;&gt; n;
+    // ways[sum] = number of non-decreasing sequences with this sum using only parts 1..part
+    vector&lt;long long&gt; ways(n + 1, 0);
+    ways[0] = 1;                                     // the empty sequence
+    // part = 1..n: allow one more part size, smallest first, so each sequence is
+    // built in sorted order and counted exactly once
+    for (int part = 1; part &lt;= n; part++) {
+        // sum = part..n (increasing): ways[sum - part] may already use `part`,
+        // which lets a part repeat any number of times
+        for (int sum = part; sum &lt;= n; sum++) ways[sum] += ways[sum - part];
+    }
+    cout &lt;&lt; ways[n] &lt;&lt; &#x27;\n&#x27;;
+}
+</code><span class="ln"><span class="cp">#</span><span class="cp">include</span><span class="w"> </span><span class="cpf">&lt;iostream&gt;</span></span><span class="ln"><span class="cp">#</span><span class="cp">include</span><span class="w"> </span><span class="cpf">&lt;vector&gt;</span></span><span class="ln"><span class="k">using</span><span class="w"> </span><span class="k">namespace</span><span class="w"> </span><span class="nn">std</span><span class="p">;</span></span><span class="ln"></span><span class="ln"><span class="kt">int</span><span class="w"> </span><span class="nf">main</span><span class="p">(</span><span class="p">)</span><span class="w"> </span><span class="p">{</span></span><span class="ln"><span class="w">    </span><span class="n">ios_base</span><span class="o">:</span><span class="o">:</span><span class="n">sync_with_stdio</span><span class="p">(</span><span class="nb">false</span><span class="p">)</span><span class="p">;</span></span><span class="ln"><span class="w">    </span><span class="n">cin</span><span class="p">.</span><span class="n">tie</span><span class="p">(</span><span class="nb">nullptr</span><span class="p">)</span><span class="p">;</span></span><span class="ln"><span class="w">    </span><span class="kt">int</span><span class="w"> </span><span class="n">n</span><span class="p">;</span></span><span class="ln"><span class="w">    </span><span class="n">cin</span><span class="w"> </span><span class="o">&gt;</span><span class="o">&gt;</span><span class="w"> </span><span class="n">n</span><span class="p">;</span></span><span class="ln sl z1"><span class="w">    </span><span class="c1">// ways[sum] = number of non-decreasing sequences with this sum using only parts 1..part</span><span class="sbadge z1">1</span></span><span class="ln sl z1"><span class="w">    </span><span class="n">vector</span><span class="o">&lt;</span><span class="kt">long</span><span class="w"> </span><span class="kt">long</span><span class="o">&gt;</span><span class="w"> </span><span class="n">ways</span><span class="p">(</span><span class="n">n</span><span class="w"> </span><span class="o">+</span><span class="w"> </span><span class="mi">1</span><span class="p">,</span><span class="w"> </span><span class="mi">0</span><span class="p">)</span><span class="p">;</span></span><span class="ln sl z2"><span class="w">    </span><span class="n">ways</span><span class="p">[</span><span class="mi">0</span><span class="p">]</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mi">1</span><span class="p">;</span><span class="w">                                     </span><span class="c1">// the empty sequence</span><span class="sbadge z2">2</span></span><span class="ln sl z3"><span class="w">    </span><span class="c1">// part = 1..n: allow one more part size, smallest first, so each sequence is</span><span class="sbadge z3">3</span></span><span class="ln sl z3"><span class="w">    </span><span class="c1">// built in sorted order and counted exactly once</span></span><span class="ln sl z3"><span class="w">    </span><span class="k">for</span><span class="w"> </span><span class="p">(</span><span class="kt">int</span><span class="w"> </span><span class="n">part</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mi">1</span><span class="p">;</span><span class="w"> </span><span class="n">part</span><span class="w"> </span><span class="o">&lt;</span><span class="o">=</span><span class="w"> </span><span class="n">n</span><span class="p">;</span><span class="w"> </span><span class="n">part</span><span class="o">+</span><span class="o">+</span><span class="p">)</span><span class="w"> </span><span class="p">{</span></span><span class="ln sl z3"><span class="w">        </span><span class="c1">// sum = part..n (increasing): ways[sum - part] may already use `part`,</span></span><span class="ln sl z3"><span class="w">        </span><span class="c1">// which lets a part repeat any number of times</span></span><span class="ln sl z4"><span class="w">        </span><span class="k">for</span><span class="w"> </span><span class="p">(</span><span class="kt">int</span><span class="w"> </span><span class="n">sum</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">part</span><span class="p">;</span><span class="w"> </span><span class="n">sum</span><span class="w"> </span><span class="o">&lt;</span><span class="o">=</span><span class="w"> </span><span class="n">n</span><span class="p">;</span><span class="w"> </span><span class="n">sum</span><span class="o">+</span><span class="o">+</span><span class="p">)</span><span class="w"> </span><span class="n">ways</span><span class="p">[</span><span class="n">sum</span><span class="p">]</span><span class="w"> </span><span class="o">+</span><span class="o">=</span><span class="w"> </span><span class="n">ways</span><span class="p">[</span><span class="n">sum</span><span class="w"> </span><span class="o">-</span><span class="w"> </span><span class="n">part</span><span class="p">]</span><span class="p">;</span><span class="sbadge z4">4</span></span><span class="ln"><span class="w">    </span><span class="p">}</span></span><span class="ln sl z5"><span class="w">    </span><span class="n">cout</span><span class="w"> </span><span class="o">&lt;</span><span class="o">&lt;</span><span class="w"> </span><span class="n">ways</span><span class="p">[</span><span class="n">n</span><span class="p">]</span><span class="w"> </span><span class="o">&lt;</span><span class="o">&lt;</span><span class="w"> </span><span class="sc">&#x27;</span><span class="sc">\n</span><span class="sc">&#x27;</span><span class="p">;</span><span class="sbadge z5">5</span></span><span class="ln"><span class="p">}</span></span></pre></div>
+<h2 id="th-s6"><span class="sn">6</span>กับดัก</h2>
+<div class="box warn">
+<div class="bt">ความผิดพลาดที่ทำให้เสียคะแนน</div>
+<ul>
+<li><strong>ลูปขึ้นใน 0/1 knapsack</strong> ของจะถูกใช้ซ้ำและราคาต่ำเกินจริง ใช้ลูปลงสำหรับ "ไม่เกินหนึ่งครั้ง"</li>
+<li><strong>สลับลูปตอนนับ</strong> ผลรวมข้างนอกและชิ้นข้างในนับลำดับที่<strong>มีลำดับ</strong> (1+2 กับ 2+1 นับสองครั้ง) ชิ้นข้างนอกนับแต่ละ multiset ครั้งเดียว</li>
+<li><strong>"พอดี W" กับ "ไม่เกิน W"</strong> ถ้าพอดี W ให้ทุกช่องยกเว้น 0 เริ่มเป็นเป็นไปไม่ได้ ถ้าไม่เกิน W ให้ทุกช่องเริ่มที่ 0</li>
+<li><strong>Overflow ในจำนวนนับ</strong> Integer Sequence Sum โตเร็ว ใช้ <code>long long</code> (หรือ mod ตามที่โจทย์ให้)</li>
+</ul>
+</div></div>
+<div class="pn"><a class="pv" href="alg-dp-2d.html"><small><span class="en">← previous algorithm</span><span class="th">← อัลกอริทึมก่อนหน้า</span></small><span class="en">DP II: two-dimensional tables</span><span class="th">DP ภาค 2: ตารางสองมิติ</span></a><a class="nx" href="alg-dp-states.html"><small><span class="en">next algorithm →</span><span class="th">อัลกอริทึมถัดไป →</span></small><span class="en">DP IV: designing the state</span><span class="th">DP ภาค 4: การออกแบบสถานะ</span></a></div>
+
+</div></main>
+</div>
+<script src="assets/site.js"></script>
+</body>
+</html>

@@ -3,15 +3,15 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Algorithm Grader · How &amp; Solution</title>
+<title>Algorithm Patterns · How &amp; Solution</title>
 <link rel="stylesheet" href="assets/site.css">
-<script>(function(){try{var l=localStorage.getItem('alg-lang'),t=localStorage.getItem('alg-theme');var h=document.documentElement;if(l)h.dataset.lang=l;h.dataset.theme=t||((window.matchMedia&&matchMedia('(prefers-color-scheme: dark)').matches)?'dark':'light');}catch(e){}})();</script>
-<style>:root{--chc:#3d5afe}</style>
+<script>(function(){try{var l=localStorage.getItem('alg-lang'),t=localStorage.getItem('alg-theme');var h=document.documentElement;if(l)h.dataset.lang=l;h.dataset.theme=t||'light';}catch(e){}})();</script>
+<style>:root{--chc:#c2185b}</style>
 </head>
 <body>
 <header class="top">
   <button id="menuBtn" aria-label="menu">☰</button>
-  <a class="brand" href="index.html"><span class="logo">A</span><span><span class="en">Algorithm Grader · How &amp; Solution</span><span class="th">อัลกอริทึม · วิธีคิดและโค้ดเฉลย</span></span></a>
+  <a class="brand" href="index.html"><span class="logo">A</span><span><span class="en">Algorithm Patterns · How &amp; Solution</span><span class="th">รูปแบบอัลกอริทึม · วิธีคิดและโค้ดเฉลย</span></span></a>
   <span class="sp"></span>
   <a class="btn" href="../index.html"><span class="en">Course home</span><span class="th">หน้าหลักคอร์ส</span></a>
   <span class="seg"><button data-setlang="en">EN</button><button data-setlang="th">ไทย</button></span>
@@ -19,139 +19,175 @@
 </header>
 <div class="wrap">
 <nav class="side"><input id="search" class="search" placeholder="Search problems… / ค้นหา…">
-<ul><li><a href="index.html" class="on"><span class="en">🏠 Home</span><span class="th">🏠 หน้าแรก</span></a></li></ul>
-<h4 style="--chc:#0f766e"><span class="num">08</span><a href="ch08.html" class=""><span class="en">Binary search &amp; prefix sums</span><span class="th">Binary search และผลรวมสะสม</span></a></h4><ul>
-<li><a class="" href="ex01e3.html"><span class="pid">ex01e3</span></a></li>
-<li><a class="" href="ex02e3_bs.html"><span class="pid">ex02e3_bs</span></a></li>
-<li><a class="" href="d63_q1b_interval_count.html"><span class="pid">d63_q1b_interval_count</span></a></li>
-<li><a class="" href="d63_q1a_hiatus.html"><span class="pid">d63_q1a_hiatus</span></a></li>
-<li><a class="" href="da68_m_count_value.html"><span class="pid">da68_m_count_value</span></a></li>
-<li><a class="" href="a65_q2a_huge_array.html"><span class="pid">a65_q2a_huge_array</span></a></li>
-<li><a class="" href="da67_m_chocolate_truffle.html"><span class="pid">da67_m_chocolate_truffle</span></a></li>
-<li><a class="" href="a64_q1_lawn_mowing.html"><span class="pid">a64_q1_lawn_mowing</span></a></li>
-<li><a class="" href="d65_q1c_ice_cream.html"><span class="pid">d65_q1c_ice_cream</span></a></li>
-<li><a class="" href="ex01m3.html"><span class="pid">ex01m3</span></a></li>
-</ul>
-<h4 style="--chc:#0e9f8e"><span class="num">09</span><a href="ch09.html" class=""><span class="en">Sorting, hashing &amp; counting</span><span class="th">การเรียง แฮช และการนับ</span></a></h4><ul>
-<li><a class="" href="ex00e3.html"><span class="pid">ex00e3</span></a></li>
-<li><a class="" href="d62_q1a_vote.html"><span class="pid">d62_q1a_vote</span></a></li>
-<li><a class="" href="d62_q1b_grandfather.html"><span class="pid">d62_q1b_grandfather</span></a></li>
-<li><a class="" href="d61_q1_ordered_set.html"><span class="pid">d61_q1_ordered_set</span></a></li>
-<li><a class="" href="a66_q2a_insertion_count.html"><span class="pid">a66_q2a_insertion_count</span></a></li>
-<li><a class="" href="ex04m1_sort.html"><span class="pid">ex04m1_sort</span></a></li>
-</ul>
-<h4 style="--chc:#2f7fd8"><span class="num">10</span><a href="ch10.html" class=""><span class="en">Sweep, two pointers &amp; Kadane</span><span class="th">Sweep line, two pointers และ Kadane</span></a></h4><ul>
-<li><a class="" href="a60b_q1_diagsum.html"><span class="pid">a60b_q1_diagsum</span></a></li>
-<li><a class="" href="da68_m2_interesting_events.html"><span class="pid">da68_m2_interesting_events</span></a></li>
-<li><a class="" href="d57_q3_zuma.html"><span class="pid">d57_q3_zuma</span></a></li>
-<li><a class="" href="da66_m1_line_monopoly.html"><span class="pid">da66_m1_line_monopoly</span></a></li>
-</ul>
-<h4 style="--chc:#8b46d9"><span class="num">11</span><a href="ch11.html" class=""><span class="en">Recursion &amp; backtracking</span><span class="th">Recursion และ Backtracking</span></a></h4><ul>
-<li><a class="" href="ex00e4.html"><span class="pid">ex00e4</span></a></li>
-<li><a class="" href="ex00e5.html"><span class="pid">ex00e5</span></a></li>
-<li><a class="" href="da67_f_abc_permutation.html"><span class="pid">da67_f_abc_permutation</span></a></li>
-<li><a class="" href="da68_f_abcd_permutation.html"><span class="pid">da68_f_abcd_permutation</span></a></li>
-<li><a class="" href="da66_f1_map_walk.html"><span class="pid">da66_f1_map_walk</span></a></li>
-<li><a class="" href="ex07e1_nqueen.html"><span class="pid">ex07e1_nqueen</span></a></li>
-<li><a class="" href="a64_q1_permu_before.html"><span class="pid">a64_q1_permu_before</span></a></li>
-<li><a class="" href="a65_q1_tower_defense.html"><span class="pid">a65_q1_tower_defense</span></a></li>
-<li><a class="" href="a66_q1a_day_cover.html"><span class="pid">a66_q1a_day_cover</span></a></li>
-<li><a class="" href="ex07e3_coloring.html"><span class="pid">ex07e3_coloring</span></a></li>
-<li><a class="" href="a64_q4_path_sum.html"><span class="pid">a64_q4_path_sum</span></a></li>
-</ul>
-<h4 style="--chc:#c2410c"><span class="num">12</span><a href="ch12.html" class=""><span class="en">Divide &amp; conquer</span><span class="th">แบ่งแยกและเอาชนะ (Divide &amp; Conquer)</span></a></h4><ul>
-<li><a class="" href="a62_q1a_recur.html"><span class="pid">a62_q1a_recur</span></a></li>
-<li><a class="" href="a60_q1_matmod.html"><span class="pid">a60_q1_matmod</span></a></li>
-<li><a class="" href="a62_q1b_virus.html"><span class="pid">a62_q1b_virus</span></a></li>
-<li><a class="" href="a63_q1b_virus2.html"><span class="pid">a63_q1b_virus2</span></a></li>
-<li><a class="" href="da68_f2_remaining_merge.html"><span class="pid">da68_f2_remaining_merge</span></a></li>
-</ul>
-<h4 style="--chc:#d97706"><span class="num">13</span><a href="ch13.html" class=""><span class="en">Greedy</span><span class="th">อัลกอริทึมละโมบ (Greedy)</span></a></h4><ul>
-<li><a class="" href="ex04e1_interval.html"><span class="pid">ex04e1_interval</span></a></li>
-<li><a class="" href="a58_m_p4.html"><span class="pid">a58_m_p4</span></a></li>
-<li><a class="" href="ex04e2_fknapsack.html"><span class="pid">ex04e2_fknapsack</span></a></li>
-<li><a class="" href="a60b_mid_p1_buffet.html"><span class="pid">a60b_mid_p1_buffet</span></a></li>
-<li><a class="" href="da67_m2_dungeon.html"><span class="pid">da67_m2_dungeon</span></a></li>
-<li><a class="" href="da68_f_game_of_trades.html"><span class="pid">da68_f_game_of_trades</span></a></li>
-</ul>
-<h4 style="--chc:#db2777"><span class="num">14</span><a href="ch14.html" class=""><span class="en">Dynamic programming I</span><span class="th">กำหนดการพลวัต (DP) ภาค 1</span></a></h4><ul>
-<li><a class="" href="ex02e1_fibo.html"><span class="pid">ex02e1_fibo</span></a></li>
-<li><a class="" href="ex02e2_cnk.html"><span class="pid">ex02e2_cnk</span></a></li>
-<li><a class="" href="ex02m1_triangle.html"><span class="pid">ex02m1_triangle</span></a></li>
-<li><a class="" href="da66_f1_linear_recurrence.html"><span class="pid">da66_f1_linear_recurrence</span></a></li>
-<li><a class="" href="a62_q1b_chocolate.html"><span class="pid">a62_q1b_chocolate</span></a></li>
-<li><a class="" href="ex07e2_iss.html"><span class="pid">ex07e2_iss</span></a></li>
-<li><a class="" href="ex03e1_lcs.html"><span class="pid">ex03e1_lcs</span></a></li>
-<li><a class="" href="da68_f_hidden_palindrome.html"><span class="pid">da68_f_hidden_palindrome</span></a></li>
-<li><a class="" href="da68_f2_zero_one_subset_sum.html"><span class="pid">da68_f2_zero_one_subset_sum</span></a></li>
-<li><a class="" href="da68_f2_sackknap.html"><span class="pid">da68_f2_sackknap</span></a></li>
-</ul>
-<h4 style="--chc:#be185d"><span class="num">15</span><a href="ch15.html" class=""><span class="en">Dynamic programming II: states</span><span class="th">DP ภาค 2: การออกแบบสถานะ</span></a></h4><ul>
-<li><a class="" href="a64_q2_table_no_11.html"><span class="pid">a64_q2_table_no_11</span></a></li>
-<li><a class="" href="da67_f_one_two_apart.html"><span class="pid">da67_f_one_two_apart</span></a></li>
-<li><a class="" href="da66_f2_new_game_plus.html"><span class="pid">da66_f2_new_game_plus</span></a></li>
-<li><a class="" href="da67_f_travelling_tourist.html"><span class="pid">da67_f_travelling_tourist</span></a></li>
-</ul>
-<h4 style="--chc:#1f9d55"><span class="num">16</span><a href="ch16.html" class=""><span class="en">Graphs: BFS &amp; DFS</span><span class="th">กราฟ: BFS และ DFS</span></a></h4><ul>
-<li><a class="" href="d57_q1_dense.html"><span class="pid">d57_q1_dense</span></a></li>
-<li><a class="" href="d57_q1_sparse.html"><span class="pid">d57_q1_sparse</span></a></li>
-<li><a class="" href="a65_q0_degrees.html"><span class="pid">a65_q0_degrees</span></a></li>
-<li><a class="" href="a60a_q3_component.html"><span class="pid">a60a_q3_component</span></a></li>
-<li><a class="" href="da68_f_k_connected_city.html"><span class="pid">da68_f_k_connected_city</span></a></li>
-<li><a class="" href="ex05m1_cycle.html"><span class="pid">ex05m1_cycle</span></a></li>
-<li><a class="" href="a62_q2a_line_graph.html"><span class="pid">a62_q2a_line_graph</span></a></li>
-<li><a class="" href="ex05m2_connection.html"><span class="pid">ex05m2_connection</span></a></li>
-<li><a class="" href="a59_q3_cycle.html"><span class="pid">a59_q3_cycle</span></a></li>
-<li><a class="" href="a62_q2a_pandemic.html"><span class="pid">a62_q2a_pandemic</span></a></li>
-<li><a class="" href="da67_f_border_extend.html"><span class="pid">da67_f_border_extend</span></a></li>
-<li><a class="" href="da66_f1_sea_bridge.html"><span class="pid">da66_f1_sea_bridge</span></a></li>
-<li><a class="" href="da66_f2_grid_loop.html"><span class="pid">da66_f2_grid_loop</span></a></li>
-</ul>
-<h4 style="--chc:#3d5afe"><span class="num">17</span><a href="ch17.html" class=""><span class="en">Shortest paths</span><span class="th">เส้นทางสั้นที่สุด</span></a></h4><ul>
-<li><a class="" href="a61_q2_farthest.html"><span class="pid">a61_q2_farthest</span></a></li>
-<li><a class="" href="da66_f1_buffet_flight.html"><span class="pid">da66_f1_buffet_flight</span></a></li>
-<li><a class="" href="ex06e3_columbia.html"><span class="pid">ex06e3_columbia</span></a></li>
-<li><a class="" href="a58_q3_p3a_hacking.html"><span class="pid">a58_q3_p3a_hacking</span></a></li>
-<li><a class="" href="da68_f2_closed_city.html"><span class="pid">da68_f2_closed_city</span></a></li>
-<li><a class="" href="a64_q3_shortest_start.html"><span class="pid">a64_q3_shortest_start</span></a></li>
-<li><a class="" href="ex06e2_shortest.html"><span class="pid">ex06e2_shortest</span></a></li>
-<li><a class="" href="ex06m2_exchange.html"><span class="pid">ex06m2_exchange</span></a></li>
-<li><a class="" href="a65_q3a_expressway.html"><span class="pid">a65_q3a_expressway</span></a></li>
-</ul>
-<h4 style="--chc:#0891b2"><span class="num">18</span><a href="ch18.html" class=""><span class="en">Minimum spanning tree &amp; DSU</span><span class="th">ต้นไม้แผ่ทั่วน้อยสุด (MST) และ DSU</span></a></h4><ul>
-<li><a class="" href="ex06e1_cable.html"><span class="pid">ex06e1_cable</span></a></li>
-<li><a class="" href="a60a_q3_xor_road.html"><span class="pid">a60a_q3_xor_road</span></a></li>
-<li><a class="" href="da68_f_internet_provider.html"><span class="pid">da68_f_internet_provider</span></a></li>
-</ul>
-<h4 style="--chc:#475569"><span class="num">19</span><a href="ch19.html" class=""><span class="en">Mock exam 69</span><span class="th">ข้อสอบเสมือนจริง 69</span></a></h4><ul>
-<li><a class="" href="69_AGWARM.html"><span class="pid">69_AGWARM</span></a></li>
-<li><a class="" href="69_AG1.html"><span class="pid">69_AG1</span></a></li>
-<li><a class="" href="69_AG2.html"><span class="pid">69_AG2</span></a></li>
-<li><a class="" href="69_AG3.html"><span class="pid">69_AG3</span></a></li>
-<li><a class="" href="69_AG4.html"><span class="pid">69_AG4</span></a></li>
+<ul><li><a href="index.html" class="on"><span class="en">🏠 Home: all algorithms</span><span class="th">🏠 หน้าแรก: อัลกอริทึมทั้งหมด</span></a></li></ul>
+<div class="fam"><span class="en">Searching</span><span class="th">การค้นหา</span></div>
+<details class="alg" style="--chc:#c2185b"><summary><span class="num">01</span><a href="alg-binary-search.html" class=""><span class="en">Binary search</span><span class="th">การค้นหาแบบทวิภาค (Binary search)</span></a></summary><ul>
+<li><a class="" href="ex01e3.html"><span class="k">1</span><span class="pid">ex01e3</span></a></li>
+<li><a class="" href="ex02e3_bs.html"><span class="k">2</span><span class="pid">ex02e3_bs</span></a></li>
+<li><a class="" href="d61_q1_ordered_set.html"><span class="k">3</span><span class="pid">d61_q1_ordered_set</span></a></li>
+<li><a class="" href="d63_q1b_interval_count.html"><span class="k">4</span><span class="pid">d63_q1b_interval_count</span></a></li>
+<li><a class="" href="d63_q1a_hiatus.html"><span class="k">5</span><span class="pid">d63_q1a_hiatus</span></a></li>
+<li><a class="" href="da68_m_count_value.html"><span class="k">6</span><span class="pid">da68_m_count_value</span></a></li>
+<li><a class="" href="da67_m_chocolate_truffle.html"><span class="k">7</span><span class="pid">da67_m_chocolate_truffle</span></a></li>
+<li><a class="" href="ex01m3.html"><span class="k">8</span><span class="pid">ex01m3</span></a></li>
+</ul></details>
+<details class="alg" style="--chc:#1d4ed8"><summary><span class="num">02</span><a href="alg-prefix-sums.html" class=""><span class="en">Prefix sums</span><span class="th">ผลรวมสะสม (Prefix sums)</span></a></summary><ul>
+<li><a class="" href="a64_q1_lawn_mowing.html"><span class="k">1</span><span class="pid">a64_q1_lawn_mowing</span></a></li>
+<li><a class="" href="d65_q1c_ice_cream.html"><span class="k">2</span><span class="pid">d65_q1c_ice_cream</span></a></li>
+<li><a class="" href="a65_q2a_huge_array.html"><span class="k">3</span><span class="pid">a65_q2a_huge_array</span></a></li>
+</ul></details>
+<div class="fam"><span class="en">Counting &amp; scanning</span><span class="th">การนับและการกวาด</span></div>
+<details class="alg" style="--chc:#c2185b"><summary><span class="num">03</span><a href="alg-counting.html" class=""><span class="en">Counting, hashing &amp; sorting</span><span class="th">การนับ แฮช และการเรียง</span></a></summary><ul>
+<li><a class="" href="ex00e3.html"><span class="k">1</span><span class="pid">ex00e3</span></a></li>
+<li><a class="" href="d62_q1a_vote.html"><span class="k">2</span><span class="pid">d62_q1a_vote</span></a></li>
+<li><a class="" href="d62_q1b_grandfather.html"><span class="k">3</span><span class="pid">d62_q1b_grandfather</span></a></li>
+<li><a class="" href="ex04m1_sort.html"><span class="k">4</span><span class="pid">ex04m1_sort</span></a></li>
+<li><a class="" href="a66_q2a_insertion_count.html"><span class="k">5</span><span class="pid">a66_q2a_insertion_count</span></a></li>
+</ul></details>
+<details class="alg" style="--chc:#1d4ed8"><summary><span class="num">04</span><a href="alg-one-pass.html" class=""><span class="en">One-pass scans: two pointers, sweep &amp; Kadane</span><span class="th">กวาดรอบเดียว: two pointers, sweep และ Kadane</span></a></summary><ul>
+<li><a class="" href="d57_q3_zuma.html"><span class="k">1</span><span class="pid">d57_q3_zuma</span></a></li>
+<li><a class="" href="a60b_q1_diagsum.html"><span class="k">2</span><span class="pid">a60b_q1_diagsum</span></a></li>
+<li><a class="" href="da68_m2_interesting_events.html"><span class="k">3</span><span class="pid">da68_m2_interesting_events</span></a></li>
+<li><a class="" href="da66_m1_line_monopoly.html"><span class="k">4</span><span class="pid">da66_m1_line_monopoly</span></a></li>
+</ul></details>
+<div class="fam"><span class="en">Backtracking</span><span class="th">การย้อนรอย (Backtracking)</span></div>
+<details class="alg" style="--chc:#c2185b"><summary><span class="num">05</span><a href="alg-backtracking-generate.html" class=""><span class="en">Backtracking I: generating sequences</span><span class="th">Backtracking ภาค 1: สร้างลำดับทุกแบบ</span></a></summary><ul>
+<li><a class="" href="ex00e5.html"><span class="k">1</span><span class="pid">ex00e5</span></a></li>
+<li><a class="" href="ex00e4.html"><span class="k">2</span><span class="pid">ex00e4</span></a></li>
+<li><a class="" href="da67_f_abc_permutation.html"><span class="k">3</span><span class="pid">da67_f_abc_permutation</span></a></li>
+<li><a class="" href="da68_f_abcd_permutation.html"><span class="k">4</span><span class="pid">da68_f_abcd_permutation</span></a></li>
+<li><a class="" href="69_AG1.html"><span class="k">5</span><span class="pid">69_AG1</span></a></li>
+<li><a class="" href="a64_q1_permu_before.html"><span class="k">6</span><span class="pid">a64_q1_permu_before</span></a></li>
+<li><a class="" href="ex07e1_nqueen.html"><span class="k">7</span><span class="pid">ex07e1_nqueen</span></a></li>
+</ul></details>
+<details class="alg" style="--chc:#1d4ed8"><summary><span class="num">06</span><a href="alg-branch-and-bound.html" class=""><span class="en">Backtracking II: search with pruning</span><span class="th">Backtracking ภาค 2: ค้นหาพร้อมตัดกิ่ง</span></a></summary><ul>
+<li><a class="" href="da66_f1_map_walk.html"><span class="k">1</span><span class="pid">da66_f1_map_walk</span></a></li>
+<li><a class="" href="a64_q4_path_sum.html"><span class="k">2</span><span class="pid">a64_q4_path_sum</span></a></li>
+<li><a class="" href="a66_q1a_day_cover.html"><span class="k">3</span><span class="pid">a66_q1a_day_cover</span></a></li>
+<li><a class="" href="a65_q1_tower_defense.html"><span class="k">4</span><span class="pid">a65_q1_tower_defense</span></a></li>
+<li><a class="" href="ex07e3_coloring.html"><span class="k">5</span><span class="pid">ex07e3_coloring</span></a></li>
+</ul></details>
+<div class="fam"><span class="en">Divide &amp; conquer</span><span class="th">แบ่งแยกและเอาชนะ</span></div>
+<details class="alg" style="--chc:#c2185b"><summary><span class="num">07</span><a href="alg-divide-and-conquer.html" class=""><span class="en">Divide &amp; conquer</span><span class="th">แบ่งแยกและเอาชนะ (Divide &amp; conquer)</span></a></summary><ul>
+<li><a class="" href="a62_q1a_recur.html"><span class="k">1</span><span class="pid">a62_q1a_recur</span></a></li>
+<li><a class="" href="a60_q1_matmod.html"><span class="k">2</span><span class="pid">a60_q1_matmod</span></a></li>
+<li><a class="" href="a62_q1b_virus.html"><span class="k">3</span><span class="pid">a62_q1b_virus</span></a></li>
+<li><a class="" href="a63_q1b_virus2.html"><span class="k">4</span><span class="pid">a63_q1b_virus2</span></a></li>
+<li><a class="" href="da68_f2_remaining_merge.html"><span class="k">5</span><span class="pid">da68_f2_remaining_merge</span></a></li>
+</ul></details>
+<div class="fam"><span class="en">Greedy</span><span class="th">อัลกอริทึมละโมบ</span></div>
+<details class="alg" style="--chc:#1d4ed8"><summary><span class="num">08</span><a href="alg-greedy.html" class=""><span class="en">Greedy</span><span class="th">อัลกอริทึมละโมบ (Greedy)</span></a></summary><ul>
+<li><a class="" href="ex04e1_interval.html"><span class="k">1</span><span class="pid">ex04e1_interval</span></a></li>
+<li><a class="" href="a58_m_p4.html"><span class="k">2</span><span class="pid">a58_m_p4</span></a></li>
+<li><a class="" href="ex04e2_fknapsack.html"><span class="k">3</span><span class="pid">ex04e2_fknapsack</span></a></li>
+<li><a class="" href="a60b_mid_p1_buffet.html"><span class="k">4</span><span class="pid">a60b_mid_p1_buffet</span></a></li>
+<li><a class="" href="da67_m2_dungeon.html"><span class="k">5</span><span class="pid">da67_m2_dungeon</span></a></li>
+<li><a class="" href="da68_f_game_of_trades.html"><span class="k">6</span><span class="pid">da68_f_game_of_trades</span></a></li>
+</ul></details>
+<div class="fam"><span class="en">Dynamic programming</span><span class="th">กำหนดการพลวัต (DP)</span></div>
+<details class="alg" style="--chc:#c2185b"><summary><span class="num">09</span><a href="alg-dp-1d.html" class=""><span class="en">DP I: one-dimensional recurrences</span><span class="th">DP ภาค 1: ความสัมพันธ์เวียนเกิดมิติเดียว</span></a></summary><ul>
+<li><a class="" href="ex02e1_fibo.html"><span class="k">1</span><span class="pid">ex02e1_fibo</span></a></li>
+<li><a class="" href="da66_f1_linear_recurrence.html"><span class="k">2</span><span class="pid">da66_f1_linear_recurrence</span></a></li>
+<li><a class="" href="a62_q1b_chocolate.html"><span class="k">3</span><span class="pid">a62_q1b_chocolate</span></a></li>
+</ul></details>
+<details class="alg" style="--chc:#1d4ed8"><summary><span class="num">10</span><a href="alg-dp-2d.html" class=""><span class="en">DP II: two-dimensional tables</span><span class="th">DP ภาค 2: ตารางสองมิติ</span></a></summary><ul>
+<li><a class="" href="ex02e2_cnk.html"><span class="k">1</span><span class="pid">ex02e2_cnk</span></a></li>
+<li><a class="" href="ex02m1_triangle.html"><span class="k">2</span><span class="pid">ex02m1_triangle</span></a></li>
+<li><a class="" href="ex03e1_lcs.html"><span class="k">3</span><span class="pid">ex03e1_lcs</span></a></li>
+<li><a class="" href="da68_f_hidden_palindrome.html"><span class="k">4</span><span class="pid">da68_f_hidden_palindrome</span></a></li>
+</ul></details>
+<details class="alg" style="--chc:#c2185b"><summary><span class="num">11</span><a href="alg-knapsack.html" class=""><span class="en">DP III: knapsack &amp; subset sums</span><span class="th">DP ภาค 3: knapsack และผลรวมย่อย</span></a></summary><ul>
+<li><a class="" href="da68_f2_zero_one_subset_sum.html"><span class="k">1</span><span class="pid">da68_f2_zero_one_subset_sum</span></a></li>
+<li><a class="" href="da68_f2_sackknap.html"><span class="k">2</span><span class="pid">da68_f2_sackknap</span></a></li>
+<li><a class="" href="ex07e2_iss.html"><span class="k">3</span><span class="pid">ex07e2_iss</span></a></li>
+</ul></details>
+<details class="alg" style="--chc:#1d4ed8"><summary><span class="num">12</span><a href="alg-dp-states.html" class=""><span class="en">DP IV: designing the state</span><span class="th">DP ภาค 4: การออกแบบสถานะ</span></a></summary><ul>
+<li><a class="" href="a64_q2_table_no_11.html"><span class="k">1</span><span class="pid">a64_q2_table_no_11</span></a></li>
+<li><a class="" href="da67_f_one_two_apart.html"><span class="k">2</span><span class="pid">da67_f_one_two_apart</span></a></li>
+<li><a class="" href="69_AG2.html"><span class="k">3</span><span class="pid">69_AG2</span></a></li>
+<li><a class="" href="da66_f2_new_game_plus.html"><span class="k">4</span><span class="pid">da66_f2_new_game_plus</span></a></li>
+<li><a class="" href="da67_f_travelling_tourist.html"><span class="k">5</span><span class="pid">da67_f_travelling_tourist</span></a></li>
+</ul></details>
+<div class="fam"><span class="en">Graphs</span><span class="th">กราฟ</span></div>
+<details class="alg" style="--chc:#c2185b"><summary><span class="num">13</span><a href="alg-graph-storage.html" class=""><span class="en">Storing a graph</span><span class="th">การเก็บกราฟ</span></a></summary><ul>
+<li><a class="" href="d57_q1_dense.html"><span class="k">1</span><span class="pid">d57_q1_dense</span></a></li>
+<li><a class="" href="d57_q1_sparse.html"><span class="k">2</span><span class="pid">d57_q1_sparse</span></a></li>
+<li><a class="" href="a65_q0_degrees.html"><span class="k">3</span><span class="pid">a65_q0_degrees</span></a></li>
+</ul></details>
+<details class="alg" style="--chc:#1d4ed8"><summary><span class="num">14</span><a href="alg-bfs.html" class=""><span class="en">Breadth-first search (BFS)</span><span class="th">การค้นหาตามแนวกว้าง (BFS)</span></a></summary><ul>
+<li><a class="" href="ex05m2_connection.html"><span class="k">1</span><span class="pid">ex05m2_connection</span></a></li>
+<li><a class="" href="da68_f_k_connected_city.html"><span class="k">2</span><span class="pid">da68_f_k_connected_city</span></a></li>
+<li><a class="" href="ex05m1_cycle.html"><span class="k">3</span><span class="pid">ex05m1_cycle</span></a></li>
+<li><a class="" href="a62_q2a_pandemic.html"><span class="k">4</span><span class="pid">a62_q2a_pandemic</span></a></li>
+<li><a class="" href="da67_f_border_extend.html"><span class="k">5</span><span class="pid">da67_f_border_extend</span></a></li>
+<li><a class="" href="da66_f1_sea_bridge.html"><span class="k">6</span><span class="pid">da66_f1_sea_bridge</span></a></li>
+</ul></details>
+<details class="alg" style="--chc:#c2185b"><summary><span class="num">15</span><a href="alg-dfs-components.html" class=""><span class="en">DFS &amp; connected components</span><span class="th">DFS และส่วนประกอบเชื่อมโยง</span></a></summary><ul>
+<li><a class="" href="a60a_q3_component.html"><span class="k">1</span><span class="pid">a60a_q3_component</span></a></li>
+<li><a class="" href="69_AGWARM.html"><span class="k">2</span><span class="pid">69_AGWARM</span></a></li>
+<li><a class="" href="a62_q2a_line_graph.html"><span class="k">3</span><span class="pid">a62_q2a_line_graph</span></a></li>
+<li><a class="" href="da66_f2_grid_loop.html"><span class="k">4</span><span class="pid">da66_f2_grid_loop</span></a></li>
+<li><a class="" href="a59_q3_cycle.html"><span class="k">5</span><span class="pid">a59_q3_cycle</span></a></li>
+</ul></details>
+<details class="alg" style="--chc:#1d4ed8"><summary><span class="num">16</span><a href="alg-dijkstra.html" class=""><span class="en">Dijkstra&#x27;s shortest paths</span><span class="th">เส้นทางสั้นที่สุดแบบ Dijkstra</span></a></summary><ul>
+<li><a class="" href="a61_q2_farthest.html"><span class="k">1</span><span class="pid">a61_q2_farthest</span></a></li>
+<li><a class="" href="da66_f1_buffet_flight.html"><span class="k">2</span><span class="pid">da66_f1_buffet_flight</span></a></li>
+<li><a class="" href="ex06e3_columbia.html"><span class="k">3</span><span class="pid">ex06e3_columbia</span></a></li>
+<li><a class="" href="a58_q3_p3a_hacking.html"><span class="k">4</span><span class="pid">a58_q3_p3a_hacking</span></a></li>
+<li><a class="" href="da68_f2_closed_city.html"><span class="k">5</span><span class="pid">da68_f2_closed_city</span></a></li>
+<li><a class="" href="69_AG4.html"><span class="k">6</span><span class="pid">69_AG4</span></a></li>
+</ul></details>
+<details class="alg" style="--chc:#c2185b"><summary><span class="num">17</span><a href="alg-bellman-floyd.html" class=""><span class="en">Bellman–Ford &amp; Floyd–Warshall</span><span class="th">Bellman–Ford และ Floyd–Warshall</span></a></summary><ul>
+<li><a class="" href="ex06e2_shortest.html"><span class="k">1</span><span class="pid">ex06e2_shortest</span></a></li>
+<li><a class="" href="a64_q3_shortest_start.html"><span class="k">2</span><span class="pid">a64_q3_shortest_start</span></a></li>
+<li><a class="" href="ex06m2_exchange.html"><span class="k">3</span><span class="pid">ex06m2_exchange</span></a></li>
+<li><a class="" href="a65_q3a_expressway.html"><span class="k">4</span><span class="pid">a65_q3a_expressway</span></a></li>
+</ul></details>
+<details class="alg" style="--chc:#1d4ed8"><summary><span class="num">18</span><a href="alg-mst.html" class=""><span class="en">Minimum spanning tree: Prim &amp; Kruskal</span><span class="th">ต้นไม้แผ่ทั่วน้อยสุด: Prim และ Kruskal</span></a></summary><ul>
+<li><a class="" href="ex06e1_cable.html"><span class="k">1</span><span class="pid">ex06e1_cable</span></a></li>
+<li><a class="" href="a60a_q3_xor_road.html"><span class="k">2</span><span class="pid">a60a_q3_xor_road</span></a></li>
+<li><a class="" href="da68_f_internet_provider.html"><span class="k">3</span><span class="pid">da68_f_internet_provider</span></a></li>
+<li><a class="" href="69_AG3.html"><span class="k">4</span><span class="pid">69_AG3</span></a></li>
+</ul></details>
+<div class="fam"><span class="en">By course chapter</span><span class="th">ตามบทของคอร์ส</span></div><ul class="chs">
+<li><a class="" href="ch08.html"><span class="pid">08</span><span class="en">Binary search &amp; prefix sums</span><span class="th">Binary search และผลรวมสะสม</span></a></li>
+<li><a class="" href="ch09.html"><span class="pid">09</span><span class="en">Sorting, hashing &amp; counting</span><span class="th">การเรียง แฮช และการนับ</span></a></li>
+<li><a class="" href="ch10.html"><span class="pid">10</span><span class="en">Sweep, two pointers &amp; Kadane</span><span class="th">Sweep line, two pointers และ Kadane</span></a></li>
+<li><a class="" href="ch11.html"><span class="pid">11</span><span class="en">Recursion &amp; backtracking</span><span class="th">Recursion และ Backtracking</span></a></li>
+<li><a class="" href="ch12.html"><span class="pid">12</span><span class="en">Divide &amp; conquer</span><span class="th">แบ่งแยกและเอาชนะ (Divide &amp; Conquer)</span></a></li>
+<li><a class="" href="ch13.html"><span class="pid">13</span><span class="en">Greedy</span><span class="th">อัลกอริทึมละโมบ (Greedy)</span></a></li>
+<li><a class="" href="ch14.html"><span class="pid">14</span><span class="en">Dynamic programming I</span><span class="th">กำหนดการพลวัต (DP) ภาค 1</span></a></li>
+<li><a class="" href="ch15.html"><span class="pid">15</span><span class="en">Dynamic programming II: states</span><span class="th">DP ภาค 2: การออกแบบสถานะ</span></a></li>
+<li><a class="" href="ch16.html"><span class="pid">16</span><span class="en">Graphs: BFS &amp; DFS</span><span class="th">กราฟ: BFS และ DFS</span></a></li>
+<li><a class="" href="ch17.html"><span class="pid">17</span><span class="en">Shortest paths</span><span class="th">เส้นทางสั้นที่สุด</span></a></li>
+<li><a class="" href="ch18.html"><span class="pid">18</span><span class="en">Minimum spanning tree &amp; DSU</span><span class="th">ต้นไม้แผ่ทั่วน้อยสุด (MST) และ DSU</span></a></li>
+<li><a class="" href="ch19.html"><span class="pid">19</span><span class="en">Mock exam 69</span><span class="th">ข้อสอบเสมือนจริง 69</span></a></li>
 </ul></nav>
 <main><div class="page">
 
 <div class="hero">
-<h1><span class="en">How &amp; Solution</span><span class="th">วิธีคิด &amp; โค้ดเฉลย</span></h1>
-<p class="en">Every algorithm problem of the grader course, chapters 08 to 19 (86 problems). Each page explains <b>which technique</b> solves it and <b>exactly how</b> it maps onto the problem, with step-by-step concept visualizations, then gives an optimal, tested C++ solution.</p><p class="th">โจทย์อัลกอริทึมทุกข้อของคอร์ส บทที่ 08 ถึง 19 (ทั้งหมด 86 ข้อ) แต่ละหน้าอธิบายว่า<b>ใช้เทคนิคอะไร</b> และ<b>นำมาใช้กับโจทย์อย่างไร</b>อย่างละเอียด พร้อมภาพจำลองแนวคิดทีละขั้น และโค้ด C++ ที่เหมาะสมที่สุดซึ่งผ่านการทดสอบแล้ว</p>
+<h1><span class="en">Algorithms, <em>one pattern at a time</em></span><span class="th">อัลกอริทึม <em>ทีละรูปแบบ</em></span></h1>
+<p class="en">All 86 algorithm problems of the grader course, grouped by the algorithm that solves them. Each algorithm page explains <b>how</b> and <b>why</b> it works, gives its code pattern with numbered parts, then maps the pattern onto every problem's solution, easiest first, with the matching lines marked.</p><p class="th">โจทย์อัลกอริทึมทั้ง 86 ข้อของคอร์ส จัดกลุ่มตามอัลกอริทึมที่ใช้แก้ แต่ละหน้าอธิบายว่าอัลกอริทึม<b>ทำงานอย่างไร</b>และ<b>ทำไมถึงถูก</b> ให้รูปแบบโค้ดที่แบ่งเป็นส่วนมีหมายเลข แล้วไล่จับคู่รูปแบบนั้นกับโค้ดเฉลยของทุกข้อ จากง่ายไปยาก พร้อมไฮไลต์บรรทัดที่ตรงกัน</p>
+<div class="legendrow"><span class="slot z1">1</span><span class="slot z2">2</span><span class="slot z3">3</span> <span class="en">= the numbered parts of a pattern, marked the same way in every solution</span><span class="th">= ส่วนที่มีหมายเลขของรูปแบบ ทำเครื่องหมายแบบเดียวกันในทุกเฉลย</span></div>
 </div>
-<div class="cards"><a class="card" style="--chc:#0f766e" href="ch08.html"><div class="cn">08</div><h3><span class="en">Binary search &amp; prefix sums</span><span class="th">Binary search และผลรวมสะสม</span></h3><p><span class="en">Precompute running totals, keep things sorted, and find any boundary in O(log n).</span><span class="th">คำนวณผลรวมสะสมไว้ก่อน เก็บข้อมูลให้เรียง แล้วหารอยต่อใด ๆ ได้ใน O(log n)</span></p><div class="cnt">10 <span class="en">problems</span><span class="th">ข้อ</span></div></a><a class="card" style="--chc:#0e9f8e" href="ch09.html"><div class="cn">09</div><h3><span class="en">Sorting, hashing &amp; counting</span><span class="th">การเรียง แฮช และการนับ</span></h3><p><span class="en">Sort, count or hash first; then the question becomes easy.</span><span class="th">เรียง นับ หรือแฮชก่อน แล้วคำถามจะง่ายขึ้นทันที</span></p><div class="cnt">6 <span class="en">problems</span><span class="th">ข้อ</span></div></a><a class="card" style="--chc:#2f7fd8" href="ch10.html"><div class="cn">10</div><h3><span class="en">Sweep, two pointers &amp; Kadane</span><span class="th">Sweep line, two pointers และ Kadane</span></h3><p><span class="en">Walk the data once, keeping a small summary of what you have seen.</span><span class="th">เดินผ่านข้อมูลรอบเดียว พร้อมเก็บสรุปสั้น ๆ ของสิ่งที่ผ่านมา</span></p><div class="cnt">4 <span class="en">problems</span><span class="th">ข้อ</span></div></a><a class="card" style="--chc:#8b46d9" href="ch11.html"><div class="cn">11</div><h3><span class="en">Recursion &amp; backtracking</span><span class="th">Recursion และ Backtracking</span></h3><p><span class="en">Build the answer one choice at a time; undo the choice; prune dead branches.</span><span class="th">สร้างคำตอบทีละตัวเลือก ย้อนกลับเมื่อเสร็จ และตัดกิ่งที่ไปต่อไม่ได้</span></p><div class="cnt">11 <span class="en">problems</span><span class="th">ข้อ</span></div></a><a class="card" style="--chc:#c2410c" href="ch12.html"><div class="cn">12</div><h3><span class="en">Divide &amp; conquer</span><span class="th">แบ่งแยกและเอาชนะ (Divide &amp; Conquer)</span></h3><p><span class="en">Split into halves, solve each half the same way, combine.</span><span class="th">แบ่งเป็นครึ่ง แก้แต่ละครึ่งด้วยวิธีเดิม แล้วรวมผล</span></p><div class="cnt">5 <span class="en">problems</span><span class="th">ข้อ</span></div></a><a class="card" style="--chc:#d97706" href="ch13.html"><div class="cn">13</div><h3><span class="en">Greedy</span><span class="th">อัลกอริทึมละโมบ (Greedy)</span></h3><p><span class="en">Sort by the right key, commit to the locally best choice, prove it by exchange.</span><span class="th">เรียงตามคีย์ที่ถูก เลือกสิ่งที่ดีที่สุดตอนนี้ และพิสูจน์ด้วยการสลับ</span></p><div class="cnt">6 <span class="en">problems</span><span class="th">ข้อ</span></div></a><a class="card" style="--chc:#db2777" href="ch14.html"><div class="cn">14</div><h3><span class="en">Dynamic programming I</span><span class="th">กำหนดการพลวัต (DP) ภาค 1</span></h3><p><span class="en">Name the sub-problem, write the recurrence, fill the table in dependency order.</span><span class="th">ตั้งชื่อปัญหาย่อย เขียนความสัมพันธ์เวียนเกิด แล้วเติมตารางตามลำดับที่ถูก</span></p><div class="cnt">10 <span class="en">problems</span><span class="th">ข้อ</span></div></a><a class="card" style="--chc:#be185d" href="ch15.html"><div class="cn">15</div><h3><span class="en">Dynamic programming II: states</span><span class="th">DP ภาค 2: การออกแบบสถานะ</span></h3><p><span class="en">When the past matters, add exactly the part of the past that matters to the state.</span><span class="th">เมื่ออดีตมีผล ให้ใส่เฉพาะส่วนของอดีตที่มีผลลงในสถานะ</span></p><div class="cnt">4 <span class="en">problems</span><span class="th">ข้อ</span></div></a><a class="card" style="--chc:#1f9d55" href="ch16.html"><div class="cn">16</div><h3><span class="en">Graphs: BFS &amp; DFS</span><span class="th">กราฟ: BFS และ DFS</span></h3><p><span class="en">Store the graph, walk it level by level or branch by branch, count what you meet.</span><span class="th">เก็บกราฟ เดินทีละชั้นหรือทีละกิ่ง แล้วนับสิ่งที่พบ</span></p><div class="cnt">13 <span class="en">problems</span><span class="th">ข้อ</span></div></a><a class="card" style="--chc:#3d5afe" href="ch17.html"><div class="cn">17</div><h3><span class="en">Shortest paths</span><span class="th">เส้นทางสั้นที่สุด</span></h3><p><span class="en">Relax edges in a clever order: Dijkstra, Bellman-Ford, Floyd-Warshall.</span><span class="th">ผ่อนคลายเส้นเชื่อม (relax) ตามลำดับที่ฉลาด: Dijkstra, Bellman-Ford, Floyd-Warshall</span></p><div class="cnt">9 <span class="en">problems</span><span class="th">ข้อ</span></div></a><a class="card" style="--chc:#0891b2" href="ch18.html"><div class="cn">18</div><h3><span class="en">Minimum spanning tree &amp; DSU</span><span class="th">ต้นไม้แผ่ทั่วน้อยสุด (MST) และ DSU</span></h3><p><span class="en">Connect everything with the cheapest (or richest) set of edges: Prim and Kruskal.</span><span class="th">เชื่อมทุกจุดด้วยชุดเส้นที่ถูกที่สุด (หรือมากที่สุด) ด้วย Prim และ Kruskal</span></p><div class="cnt">3 <span class="en">problems</span><span class="th">ข้อ</span></div></a><a class="card" style="--chc:#475569" href="ch19.html"><div class="cn">19</div><h3><span class="en">Mock exam 69</span><span class="th">ข้อสอบเสมือนจริง 69</span></h3><p><span class="en">Five fresh problems, each one textbook technique with a twist.</span><span class="th">โจทย์ใหม่ 5 ข้อ ข้อละหนึ่งเทคนิคตามตำราที่บิดหนึ่งจุด</span></p><div class="cnt">5 <span class="en">problems</span><span class="th">ข้อ</span></div></a></div>
-<div class="md en"><h2 id="en-s1"><span class="sn">1</span>How each page is organised</h2>
+<h2 class="famh"><span class="en">Searching</span><span class="th">การค้นหา</span></h2><div class="cards"><a class="card" style="--chc:#c2185b" href="alg-binary-search.html"><div class="cn">01</div><h3><span class="en">Binary search</span><span class="th">การค้นหาแบบทวิภาค (Binary search)</span></h3><p><span class="en">Keep two ends with a promise about each; halve the gap until they touch.</span><span class="th">เก็บปลายสองข้างที่มีคำสัญญาประจำตัว แล้วแบ่งครึ่งช่องว่างจนสองปลายชิดกัน</span></p><div class="cnt">8 <span class="en">problems</span><span class="th">ข้อ</span> · <code>ex01e3 ex02e3_bs d61_q1_ordered_set …</code></div></a><a class="card" style="--chc:#1d4ed8" href="alg-prefix-sums.html"><div class="cn">02</div><h3><span class="en">Prefix sums</span><span class="th">ผลรวมสะสม (Prefix sums)</span></h3><p><span class="en">Pay O(n) once for running totals; then any range sum costs one subtraction.</span><span class="th">จ่าย O(n) ครั้งเดียวเพื่อสร้างผลรวมสะสม แล้วผลรวมช่วงใด ๆ ใช้การลบเพียงครั้งเดียว</span></p><div class="cnt">3 <span class="en">problems</span><span class="th">ข้อ</span> · <code>a64_q1_lawn_mowing d65_q1c_ice_cream a65_q2a_huge_array</code></div></a></div><h2 class="famh"><span class="en">Counting &amp; scanning</span><span class="th">การนับและการกวาด</span></h2><div class="cards"><a class="card" style="--chc:#c2185b" href="alg-counting.html"><div class="cn">03</div><h3><span class="en">Counting, hashing &amp; sorting</span><span class="th">การนับ แฮช และการเรียง</span></h3><p><span class="en">Turn the data into counts (array, hash map or tree) and the question becomes a lookup.</span><span class="th">แปลงข้อมูลให้เป็นจำนวนนับ (อาร์เรย์ แฮชแมป หรือต้นไม้) แล้วคำถามจะเหลือแค่การเปิดดู</span></p><div class="cnt">5 <span class="en">problems</span><span class="th">ข้อ</span> · <code>ex00e3 d62_q1a_vote d62_q1b_grandfather …</code></div></a><a class="card" style="--chc:#1d4ed8" href="alg-one-pass.html"><div class="cn">04</div><h3><span class="en">One-pass scans: two pointers, sweep &amp; Kadane</span><span class="th">กวาดรอบเดียว: two pointers, sweep และ Kadane</span></h3><p><span class="en">Walk the data once and carry a small summary that is enough to decide.</span><span class="th">เดินผ่านข้อมูลรอบเดียว พร้อมถือสรุปสั้น ๆ ที่พอสำหรับการตัดสินใจ</span></p><div class="cnt">4 <span class="en">problems</span><span class="th">ข้อ</span> · <code>d57_q3_zuma a60b_q1_diagsum da68_m2_interesting_events …</code></div></a></div><h2 class="famh"><span class="en">Backtracking</span><span class="th">การย้อนรอย (Backtracking)</span></h2><div class="cards"><a class="card" style="--chc:#c2185b" href="alg-backtracking-generate.html"><div class="cn">05</div><h3><span class="en">Backtracking I: generating sequences</span><span class="th">Backtracking ภาค 1: สร้างลำดับทุกแบบ</span></h3><p><span class="en">Fill position by position: choose, explore, un-choose.</span><span class="th">เติมทีละตำแหน่ง: เลือก สำรวจต่อ แล้วถอนการเลือก</span></p><div class="cnt">7 <span class="en">problems</span><span class="th">ข้อ</span> · <code>ex00e5 ex00e4 da67_f_abc_permutation …</code></div></a><a class="card" style="--chc:#1d4ed8" href="alg-branch-and-bound.html"><div class="cn">06</div><h3><span class="en">Backtracking II: search with pruning</span><span class="th">Backtracking ภาค 2: ค้นหาพร้อมตัดกิ่ง</span></h3><p><span class="en">Same recursion, plus a cheap test that proves a branch cannot win, so it is cut.</span><span class="th">recursion แบบเดิม เพิ่มการทดสอบราคาถูกที่พิสูจน์ว่ากิ่งนี้ชนะไม่ได้ แล้วตัดทิ้ง</span></p><div class="cnt">5 <span class="en">problems</span><span class="th">ข้อ</span> · <code>da66_f1_map_walk a64_q4_path_sum a66_q1a_day_cover …</code></div></a></div><h2 class="famh"><span class="en">Divide &amp; conquer</span><span class="th">แบ่งแยกและเอาชนะ</span></h2><div class="cards"><a class="card" style="--chc:#c2185b" href="alg-divide-and-conquer.html"><div class="cn">07</div><h3><span class="en">Divide &amp; conquer</span><span class="th">แบ่งแยกและเอาชนะ (Divide &amp; conquer)</span></h3><p><span class="en">Split into smaller copies of the same problem, solve them the same way, combine.</span><span class="th">แบ่งเป็นปัญหาเดิมที่เล็กลง แก้ด้วยวิธีเดิม แล้วรวมคำตอบ</span></p><div class="cnt">5 <span class="en">problems</span><span class="th">ข้อ</span> · <code>a62_q1a_recur a60_q1_matmod a62_q1b_virus …</code></div></a></div><h2 class="famh"><span class="en">Greedy</span><span class="th">อัลกอริทึมละโมบ</span></h2><div class="cards"><a class="card" style="--chc:#1d4ed8" href="alg-greedy.html"><div class="cn">08</div><h3><span class="en">Greedy</span><span class="th">อัลกอริทึมละโมบ (Greedy)</span></h3><p><span class="en">Sort by the right key, take the locally best choice, never look back.</span><span class="th">เรียงตามคีย์ที่ถูก เลือกสิ่งที่ดีที่สุดตอนนี้ แล้วไม่ย้อนกลับ</span></p><div class="cnt">6 <span class="en">problems</span><span class="th">ข้อ</span> · <code>ex04e1_interval a58_m_p4 ex04e2_fknapsack …</code></div></a></div><h2 class="famh"><span class="en">Dynamic programming</span><span class="th">กำหนดการพลวัต (DP)</span></h2><div class="cards"><a class="card" style="--chc:#c2185b" href="alg-dp-1d.html"><div class="cn">09</div><h3><span class="en">DP I: one-dimensional recurrences</span><span class="th">DP ภาค 1: ความสัมพันธ์เวียนเกิดมิติเดียว</span></h3><p><span class="en">The answer for n is built from answers for smaller n, stored in one array.</span><span class="th">คำตอบของ n สร้างจากคำตอบของ n ที่เล็กกว่า เก็บไว้ในอาร์เรย์เดียว</span></p><div class="cnt">3 <span class="en">problems</span><span class="th">ข้อ</span> · <code>ex02e1_fibo da66_f1_linear_recurrence a62_q1b_chocolate</code></div></a><a class="card" style="--chc:#1d4ed8" href="alg-dp-2d.html"><div class="cn">10</div><h3><span class="en">DP II: two-dimensional tables</span><span class="th">DP ภาค 2: ตารางสองมิติ</span></h3><p><span class="en">Two numbers name a sub-problem; fill the table in an order that respects the arrows.</span><span class="th">ปัญหาย่อยถูกตั้งชื่อด้วยตัวเลขสองตัว เติมตารางตามลำดับที่เคารพทิศของลูกศร</span></p><div class="cnt">4 <span class="en">problems</span><span class="th">ข้อ</span> · <code>ex02e2_cnk ex02m1_triangle ex03e1_lcs …</code></div></a><a class="card" style="--chc:#c2185b" href="alg-knapsack.html"><div class="cn">11</div><h3><span class="en">DP III: knapsack &amp; subset sums</span><span class="th">DP ภาค 3: knapsack และผลรวมย่อย</span></h3><p><span class="en">Process the items one by one over a table indexed by weight or sum.</span><span class="th">พิจารณาของทีละชิ้น บนตารางที่มีดัชนีเป็นน้ำหนักหรือผลรวม</span></p><div class="cnt">3 <span class="en">problems</span><span class="th">ข้อ</span> · <code>da68_f2_zero_one_subset_sum da68_f2_sackknap ex07e2_iss</code></div></a><a class="card" style="--chc:#1d4ed8" href="alg-dp-states.html"><div class="cn">12</div><h3><span class="en">DP IV: designing the state</span><span class="th">DP ภาค 4: การออกแบบสถานะ</span></h3><p><span class="en">When the past matters, put exactly the part of the past that matters into the state.</span><span class="th">เมื่ออดีตมีผล ให้ใส่เฉพาะส่วนของอดีตที่มีผลลงในสถานะ</span></p><div class="cnt">5 <span class="en">problems</span><span class="th">ข้อ</span> · <code>a64_q2_table_no_11 da67_f_one_two_apart 69_AG2 …</code></div></a></div><h2 class="famh"><span class="en">Graphs</span><span class="th">กราฟ</span></h2><div class="cards"><a class="card" style="--chc:#c2185b" href="alg-graph-storage.html"><div class="cn">13</div><h3><span class="en">Storing a graph</span><span class="th">การเก็บกราฟ</span></h3><p><span class="en">Matrix, lists or sets: pick the structure that makes the question cheap.</span><span class="th">เมทริกซ์ รายการ หรือเซต: เลือกโครงสร้างที่ทำให้คำถามถูกที่สุด</span></p><div class="cnt">3 <span class="en">problems</span><span class="th">ข้อ</span> · <code>d57_q1_dense d57_q1_sparse a65_q0_degrees</code></div></a><a class="card" style="--chc:#1d4ed8" href="alg-bfs.html"><div class="cn">14</div><h3><span class="en">Breadth-first search (BFS)</span><span class="th">การค้นหาตามแนวกว้าง (BFS)</span></h3><p><span class="en">Visit by distance rings from the source with a queue; the first visit is the shortest.</span><span class="th">เยี่ยมเป็นวงตามระยะจากต้นทางด้วยคิว การพบครั้งแรกคือระยะที่สั้นที่สุด</span></p><div class="cnt">6 <span class="en">problems</span><span class="th">ข้อ</span> · <code>ex05m2_connection da68_f_k_connected_city ex05m1_cycle …</code></div></a><a class="card" style="--chc:#c2185b" href="alg-dfs-components.html"><div class="cn">15</div><h3><span class="en">DFS &amp; connected components</span><span class="th">DFS และส่วนประกอบเชื่อมโยง</span></h3><p><span class="en">Start a walk from every unvisited vertex; each start is one component.</span><span class="th">เริ่มเดินจากทุกจุดที่ยังไม่ถูกเยี่ยม ทุกครั้งที่เริ่มคือหนึ่งส่วนประกอบ</span></p><div class="cnt">5 <span class="en">problems</span><span class="th">ข้อ</span> · <code>a60a_q3_component 69_AGWARM a62_q2a_line_graph …</code></div></a><a class="card" style="--chc:#1d4ed8" href="alg-dijkstra.html"><div class="cn">16</div><h3><span class="en">Dijkstra&#x27;s shortest paths</span><span class="th">เส้นทางสั้นที่สุดแบบ Dijkstra</span></h3><p><span class="en">Always settle the closest unsettled vertex; with no negative edges it is final.</span><span class="th">ยืนยันจุดที่ใกล้ที่สุดที่ยังไม่ยืนยันเสมอ ถ้าไม่มีเส้นติดลบ ค่านั้นถือเป็นค่าสุดท้าย</span></p><div class="cnt">6 <span class="en">problems</span><span class="th">ข้อ</span> · <code>a61_q2_farthest da66_f1_buffet_flight ex06e3_columbia …</code></div></a><a class="card" style="--chc:#c2185b" href="alg-bellman-floyd.html"><div class="cn">17</div><h3><span class="en">Bellman–Ford &amp; Floyd–Warshall</span><span class="th">Bellman–Ford และ Floyd–Warshall</span></h3><p><span class="en">Relax every edge in rounds (Bellman–Ford) or allow one more stop-over per round (Floyd).</span><span class="th">relax ทุกเส้นเป็นรอบ ๆ (Bellman–Ford) หรือยอมให้แวะเพิ่มทีละจุดต่อรอบ (Floyd)</span></p><div class="cnt">4 <span class="en">problems</span><span class="th">ข้อ</span> · <code>ex06e2_shortest a64_q3_shortest_start ex06m2_exchange …</code></div></a><a class="card" style="--chc:#1d4ed8" href="alg-mst.html"><div class="cn">18</div><h3><span class="en">Minimum spanning tree: Prim &amp; Kruskal</span><span class="th">ต้นไม้แผ่ทั่วน้อยสุด: Prim และ Kruskal</span></h3><p><span class="en">Grow one tree by the cheapest edge out (Prim) or add edges cheapest first, skipping loops (Kruskal).</span><span class="th">ขยายต้นไม้ด้วยเส้นออกที่ถูกที่สุด (Prim) หรือเพิ่มเส้นจากถูกไปแพง ข้ามเส้นที่ทำให้เกิดวง (Kruskal)</span></p><div class="cnt">4 <span class="en">problems</span><span class="th">ข้อ</span> · <code>ex06e1_cable a60a_q3_xor_road da68_f_internet_provider …</code></div></a></div>
+<h2 class="famh"><span class="en">By course chapter</span><span class="th">ตามบทของคอร์ส</span></h2>
+<div class="chgrid"><a href="ch08.html"><span class="pid">08</span><span class="en">Binary search &amp; prefix sums</span><span class="th">Binary search และผลรวมสะสม</span></a><a href="ch09.html"><span class="pid">09</span><span class="en">Sorting, hashing &amp; counting</span><span class="th">การเรียง แฮช และการนับ</span></a><a href="ch10.html"><span class="pid">10</span><span class="en">Sweep, two pointers &amp; Kadane</span><span class="th">Sweep line, two pointers และ Kadane</span></a><a href="ch11.html"><span class="pid">11</span><span class="en">Recursion &amp; backtracking</span><span class="th">Recursion และ Backtracking</span></a><a href="ch12.html"><span class="pid">12</span><span class="en">Divide &amp; conquer</span><span class="th">แบ่งแยกและเอาชนะ (Divide &amp; Conquer)</span></a><a href="ch13.html"><span class="pid">13</span><span class="en">Greedy</span><span class="th">อัลกอริทึมละโมบ (Greedy)</span></a><a href="ch14.html"><span class="pid">14</span><span class="en">Dynamic programming I</span><span class="th">กำหนดการพลวัต (DP) ภาค 1</span></a><a href="ch15.html"><span class="pid">15</span><span class="en">Dynamic programming II: states</span><span class="th">DP ภาค 2: การออกแบบสถานะ</span></a><a href="ch16.html"><span class="pid">16</span><span class="en">Graphs: BFS &amp; DFS</span><span class="th">กราฟ: BFS และ DFS</span></a><a href="ch17.html"><span class="pid">17</span><span class="en">Shortest paths</span><span class="th">เส้นทางสั้นที่สุด</span></a><a href="ch18.html"><span class="pid">18</span><span class="en">Minimum spanning tree &amp; DSU</span><span class="th">ต้นไม้แผ่ทั่วน้อยสุด (MST) และ DSU</span></a><a href="ch19.html"><span class="pid">19</span><span class="en">Mock exam 69</span><span class="th">ข้อสอบเสมือนจริง 69</span></a></div>
+<div class="md en"><h2 id="en-s1"><span class="sn">1</span>How to use this site</h2>
 <ol>
-<li><strong>Technique</strong>: the general method, explained once, independent of the problem.</li>
-<li><strong>How it maps onto this problem</strong>: step by step, which part of the problem becomes which part of the technique, with diagrams and a step-by-step visualizer you can run on your own input ("Try your own input").</li>
-<li><strong>Traps</strong>: the mistakes that cost points on the grader.</li>
-<li><strong>Solution</strong>: optimal C++ with fast input/output (no <code>printf</code>/<code>scanf</code>), clear names, and a comment on every loop saying what it runs over, in which direction, and why. Every solution was compiled and tested against the PDF samples, against a brute force or another independent check on random inputs, and on the largest inputs the limits allow.</li>
+<li><strong>Pick an algorithm</strong> in the sidebar or the cards above. Its page explains <strong>how</strong> it works (with a small diagram) and <strong>why</strong> it is correct.</li>
+<li><strong>Learn the pattern.</strong> Every algorithm has a short code template whose parts are numbered <span class="slot z1">1</span> <span class="slot z2">2</span> <span class="slot z3">3</span> … The numbers mean the same thing on every problem of that algorithm.</li>
+<li><strong>Follow the ladder.</strong> The problems are listed easiest first. Each one says what is <strong>new</strong> compared with the previous one, then shows the full solution with the lines of each numbered part tinted, so you can see the pattern inside real code.</li>
+<li><strong>Open the problem page</strong> for the full write-up: the technique, how it maps onto the problem, the step-by-step visualizer ("Try your own input"), the traps and the tested solution.</li>
 </ol>
-<p>The problem statements are not repeated: open the PDF next to the page.</p></div><div class="md th"><h2 id="th-s1"><span class="sn">1</span>แต่ละหน้าจัดอย่างไร</h2>
+<p>Every solution uses fast input/output (no <code>printf</code>/<code>scanf</code>), clear names, and a comment on every loop saying what it runs over, in which direction, and why. Each was compiled and tested against the PDF samples, a brute force or another independent check, and the largest inputs. The problem statements are not repeated: open the PDF next to the page.</p></div><div class="md th"><h2 id="th-s1"><span class="sn">1</span>วิธีใช้เว็บนี้</h2>
 <ol>
-<li><strong>เทคนิค</strong>: วิธีการทั่วไป อธิบายครั้งเดียว ไม่ผูกกับโจทย์</li>
-<li><strong>นำมาใช้กับโจทย์นี้อย่างไร</strong>: ทีละขั้น ส่วนไหนของโจทย์กลายเป็นส่วนไหนของเทคนิค พร้อมแผนภาพ และภาพจำลองทีละขั้นที่ลองกับข้อมูลของตัวเองได้ ("Try your own input")</li>
-<li><strong>กับดัก</strong>: ความผิดพลาดที่ทำให้เสียคะแนนใน grader</li>
-<li><strong>โค้ดเฉลย</strong>: C++ ที่เหมาะสมที่สุด ใช้ fast I/O (ไม่มี <code>printf</code>/<code>scanf</code>) ชื่อตัวแปรชัดเจน และมีคอมเมนต์ทุกลูปบอกว่าวนอะไร ทิศไหน และเพราะอะไร ทุกเฉลยคอมไพล์และทดสอบกับตัวอย่างใน PDF กับ brute force หรือการตรวจอิสระอื่นบนข้อมูลสุ่ม และกับข้อมูลใหญ่ที่สุดตามขอบเขต</li>
+<li><strong>เลือกอัลกอริทึม</strong> จากแถบด้านข้างหรือการ์ดด้านบน หน้าของมันอธิบายว่าทำงาน<strong>อย่างไร</strong> (พร้อมแผนภาพเล็ก ๆ) และ<strong>ทำไม</strong>ถึงถูก</li>
+<li><strong>เรียนรูปแบบโค้ด</strong> ทุกอัลกอริทึมมีโค้ดแม่แบบสั้น ๆ ที่แบ่งเป็นส่วนมีหมายเลข <span class="slot z1">1</span> <span class="slot z2">2</span> <span class="slot z3">3</span> … หมายเลขเดียวกันมีความหมายเดียวกันในทุกโจทย์ของอัลกอริทึมนั้น</li>
+<li><strong>ไต่บันได</strong> โจทย์เรียงจากง่ายไปยาก แต่ละข้อบอกว่ามีอะไร<strong>ใหม่</strong>เทียบกับข้อก่อน แล้วแสดงโค้ดเฉลยเต็มโดยระบายสีบรรทัดของแต่ละส่วน จึงเห็นรูปแบบในโค้ดจริง</li>
+<li><strong>เปิดหน้าโจทย์</strong> เพื่อดูคำอธิบายเต็ม: เทคนิค การนำมาใช้กับโจทย์ ภาพจำลองทีละขั้น ("Try your own input") กับดัก และโค้ดเฉลยที่ทดสอบแล้ว</li>
 </ol>
-<p>ไม่ได้เขียนโจทย์ซ้ำ: เปิด PDF ไว้ข้าง ๆ หน้าเว็บ</p></div>
+<p>ทุกเฉลยใช้ fast I/O (ไม่มี <code>printf</code>/<code>scanf</code>) ชื่อตัวแปรชัดเจน และมีคอมเมนต์ทุกลูปบอกว่าวนอะไร ทิศไหน และเพราะอะไร ทุกข้อคอมไพล์และทดสอบกับตัวอย่างใน PDF กับ brute force หรือการตรวจอิสระอื่น และกับข้อมูลใหญ่ที่สุด ไม่ได้เขียนโจทย์ซ้ำ: เปิด PDF ไว้ข้าง ๆ หน้าเว็บ</p></div>
 
 </div></main>
 </div>

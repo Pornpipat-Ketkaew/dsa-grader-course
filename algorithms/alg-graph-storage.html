@@ -1,0 +1,720 @@
+<!DOCTYPE html>
+<html lang="en" data-lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Storing a graph · Algorithm Patterns · How &amp; Solution</title>
+<link rel="stylesheet" href="assets/site.css">
+<script>(function(){try{var l=localStorage.getItem('alg-lang'),t=localStorage.getItem('alg-theme');var h=document.documentElement;if(l)h.dataset.lang=l;h.dataset.theme=t||'light';}catch(e){}})();</script>
+<style>:root{--chc:#c2185b}</style>
+</head>
+<body>
+<header class="top">
+  <button id="menuBtn" aria-label="menu">☰</button>
+  <a class="brand" href="index.html"><span class="logo">A</span><span><span class="en">Algorithm Patterns · How &amp; Solution</span><span class="th">รูปแบบอัลกอริทึม · วิธีคิดและโค้ดเฉลย</span></span></a>
+  <span class="sp"></span>
+  <a class="btn" href="../index.html"><span class="en">Course home</span><span class="th">หน้าหลักคอร์ส</span></a>
+  <span class="seg"><button data-setlang="en">EN</button><button data-setlang="th">ไทย</button></span>
+  <button id="themeBtn" title="dark / light">◐</button>
+</header>
+<div class="wrap">
+<nav class="side"><input id="search" class="search" placeholder="Search problems… / ค้นหา…">
+<ul><li><a href="index.html" class=""><span class="en">🏠 Home: all algorithms</span><span class="th">🏠 หน้าแรก: อัลกอริทึมทั้งหมด</span></a></li></ul>
+<div class="fam"><span class="en">Searching</span><span class="th">การค้นหา</span></div>
+<details class="alg" style="--chc:#c2185b"><summary><span class="num">01</span><a href="alg-binary-search.html" class=""><span class="en">Binary search</span><span class="th">การค้นหาแบบทวิภาค (Binary search)</span></a></summary><ul>
+<li><a class="" href="ex01e3.html"><span class="k">1</span><span class="pid">ex01e3</span></a></li>
+<li><a class="" href="ex02e3_bs.html"><span class="k">2</span><span class="pid">ex02e3_bs</span></a></li>
+<li><a class="" href="d61_q1_ordered_set.html"><span class="k">3</span><span class="pid">d61_q1_ordered_set</span></a></li>
+<li><a class="" href="d63_q1b_interval_count.html"><span class="k">4</span><span class="pid">d63_q1b_interval_count</span></a></li>
+<li><a class="" href="d63_q1a_hiatus.html"><span class="k">5</span><span class="pid">d63_q1a_hiatus</span></a></li>
+<li><a class="" href="da68_m_count_value.html"><span class="k">6</span><span class="pid">da68_m_count_value</span></a></li>
+<li><a class="" href="da67_m_chocolate_truffle.html"><span class="k">7</span><span class="pid">da67_m_chocolate_truffle</span></a></li>
+<li><a class="" href="ex01m3.html"><span class="k">8</span><span class="pid">ex01m3</span></a></li>
+</ul></details>
+<details class="alg" style="--chc:#1d4ed8"><summary><span class="num">02</span><a href="alg-prefix-sums.html" class=""><span class="en">Prefix sums</span><span class="th">ผลรวมสะสม (Prefix sums)</span></a></summary><ul>
+<li><a class="" href="a64_q1_lawn_mowing.html"><span class="k">1</span><span class="pid">a64_q1_lawn_mowing</span></a></li>
+<li><a class="" href="d65_q1c_ice_cream.html"><span class="k">2</span><span class="pid">d65_q1c_ice_cream</span></a></li>
+<li><a class="" href="a65_q2a_huge_array.html"><span class="k">3</span><span class="pid">a65_q2a_huge_array</span></a></li>
+</ul></details>
+<div class="fam"><span class="en">Counting &amp; scanning</span><span class="th">การนับและการกวาด</span></div>
+<details class="alg" style="--chc:#c2185b"><summary><span class="num">03</span><a href="alg-counting.html" class=""><span class="en">Counting, hashing &amp; sorting</span><span class="th">การนับ แฮช และการเรียง</span></a></summary><ul>
+<li><a class="" href="ex00e3.html"><span class="k">1</span><span class="pid">ex00e3</span></a></li>
+<li><a class="" href="d62_q1a_vote.html"><span class="k">2</span><span class="pid">d62_q1a_vote</span></a></li>
+<li><a class="" href="d62_q1b_grandfather.html"><span class="k">3</span><span class="pid">d62_q1b_grandfather</span></a></li>
+<li><a class="" href="ex04m1_sort.html"><span class="k">4</span><span class="pid">ex04m1_sort</span></a></li>
+<li><a class="" href="a66_q2a_insertion_count.html"><span class="k">5</span><span class="pid">a66_q2a_insertion_count</span></a></li>
+</ul></details>
+<details class="alg" style="--chc:#1d4ed8"><summary><span class="num">04</span><a href="alg-one-pass.html" class=""><span class="en">One-pass scans: two pointers, sweep &amp; Kadane</span><span class="th">กวาดรอบเดียว: two pointers, sweep และ Kadane</span></a></summary><ul>
+<li><a class="" href="d57_q3_zuma.html"><span class="k">1</span><span class="pid">d57_q3_zuma</span></a></li>
+<li><a class="" href="a60b_q1_diagsum.html"><span class="k">2</span><span class="pid">a60b_q1_diagsum</span></a></li>
+<li><a class="" href="da68_m2_interesting_events.html"><span class="k">3</span><span class="pid">da68_m2_interesting_events</span></a></li>
+<li><a class="" href="da66_m1_line_monopoly.html"><span class="k">4</span><span class="pid">da66_m1_line_monopoly</span></a></li>
+</ul></details>
+<div class="fam"><span class="en">Backtracking</span><span class="th">การย้อนรอย (Backtracking)</span></div>
+<details class="alg" style="--chc:#c2185b"><summary><span class="num">05</span><a href="alg-backtracking-generate.html" class=""><span class="en">Backtracking I: generating sequences</span><span class="th">Backtracking ภาค 1: สร้างลำดับทุกแบบ</span></a></summary><ul>
+<li><a class="" href="ex00e5.html"><span class="k">1</span><span class="pid">ex00e5</span></a></li>
+<li><a class="" href="ex00e4.html"><span class="k">2</span><span class="pid">ex00e4</span></a></li>
+<li><a class="" href="da67_f_abc_permutation.html"><span class="k">3</span><span class="pid">da67_f_abc_permutation</span></a></li>
+<li><a class="" href="da68_f_abcd_permutation.html"><span class="k">4</span><span class="pid">da68_f_abcd_permutation</span></a></li>
+<li><a class="" href="69_AG1.html"><span class="k">5</span><span class="pid">69_AG1</span></a></li>
+<li><a class="" href="a64_q1_permu_before.html"><span class="k">6</span><span class="pid">a64_q1_permu_before</span></a></li>
+<li><a class="" href="ex07e1_nqueen.html"><span class="k">7</span><span class="pid">ex07e1_nqueen</span></a></li>
+</ul></details>
+<details class="alg" style="--chc:#1d4ed8"><summary><span class="num">06</span><a href="alg-branch-and-bound.html" class=""><span class="en">Backtracking II: search with pruning</span><span class="th">Backtracking ภาค 2: ค้นหาพร้อมตัดกิ่ง</span></a></summary><ul>
+<li><a class="" href="da66_f1_map_walk.html"><span class="k">1</span><span class="pid">da66_f1_map_walk</span></a></li>
+<li><a class="" href="a64_q4_path_sum.html"><span class="k">2</span><span class="pid">a64_q4_path_sum</span></a></li>
+<li><a class="" href="a66_q1a_day_cover.html"><span class="k">3</span><span class="pid">a66_q1a_day_cover</span></a></li>
+<li><a class="" href="a65_q1_tower_defense.html"><span class="k">4</span><span class="pid">a65_q1_tower_defense</span></a></li>
+<li><a class="" href="ex07e3_coloring.html"><span class="k">5</span><span class="pid">ex07e3_coloring</span></a></li>
+</ul></details>
+<div class="fam"><span class="en">Divide &amp; conquer</span><span class="th">แบ่งแยกและเอาชนะ</span></div>
+<details class="alg" style="--chc:#c2185b"><summary><span class="num">07</span><a href="alg-divide-and-conquer.html" class=""><span class="en">Divide &amp; conquer</span><span class="th">แบ่งแยกและเอาชนะ (Divide &amp; conquer)</span></a></summary><ul>
+<li><a class="" href="a62_q1a_recur.html"><span class="k">1</span><span class="pid">a62_q1a_recur</span></a></li>
+<li><a class="" href="a60_q1_matmod.html"><span class="k">2</span><span class="pid">a60_q1_matmod</span></a></li>
+<li><a class="" href="a62_q1b_virus.html"><span class="k">3</span><span class="pid">a62_q1b_virus</span></a></li>
+<li><a class="" href="a63_q1b_virus2.html"><span class="k">4</span><span class="pid">a63_q1b_virus2</span></a></li>
+<li><a class="" href="da68_f2_remaining_merge.html"><span class="k">5</span><span class="pid">da68_f2_remaining_merge</span></a></li>
+</ul></details>
+<div class="fam"><span class="en">Greedy</span><span class="th">อัลกอริทึมละโมบ</span></div>
+<details class="alg" style="--chc:#1d4ed8"><summary><span class="num">08</span><a href="alg-greedy.html" class=""><span class="en">Greedy</span><span class="th">อัลกอริทึมละโมบ (Greedy)</span></a></summary><ul>
+<li><a class="" href="ex04e1_interval.html"><span class="k">1</span><span class="pid">ex04e1_interval</span></a></li>
+<li><a class="" href="a58_m_p4.html"><span class="k">2</span><span class="pid">a58_m_p4</span></a></li>
+<li><a class="" href="ex04e2_fknapsack.html"><span class="k">3</span><span class="pid">ex04e2_fknapsack</span></a></li>
+<li><a class="" href="a60b_mid_p1_buffet.html"><span class="k">4</span><span class="pid">a60b_mid_p1_buffet</span></a></li>
+<li><a class="" href="da67_m2_dungeon.html"><span class="k">5</span><span class="pid">da67_m2_dungeon</span></a></li>
+<li><a class="" href="da68_f_game_of_trades.html"><span class="k">6</span><span class="pid">da68_f_game_of_trades</span></a></li>
+</ul></details>
+<div class="fam"><span class="en">Dynamic programming</span><span class="th">กำหนดการพลวัต (DP)</span></div>
+<details class="alg" style="--chc:#c2185b"><summary><span class="num">09</span><a href="alg-dp-1d.html" class=""><span class="en">DP I: one-dimensional recurrences</span><span class="th">DP ภาค 1: ความสัมพันธ์เวียนเกิดมิติเดียว</span></a></summary><ul>
+<li><a class="" href="ex02e1_fibo.html"><span class="k">1</span><span class="pid">ex02e1_fibo</span></a></li>
+<li><a class="" href="da66_f1_linear_recurrence.html"><span class="k">2</span><span class="pid">da66_f1_linear_recurrence</span></a></li>
+<li><a class="" href="a62_q1b_chocolate.html"><span class="k">3</span><span class="pid">a62_q1b_chocolate</span></a></li>
+</ul></details>
+<details class="alg" style="--chc:#1d4ed8"><summary><span class="num">10</span><a href="alg-dp-2d.html" class=""><span class="en">DP II: two-dimensional tables</span><span class="th">DP ภาค 2: ตารางสองมิติ</span></a></summary><ul>
+<li><a class="" href="ex02e2_cnk.html"><span class="k">1</span><span class="pid">ex02e2_cnk</span></a></li>
+<li><a class="" href="ex02m1_triangle.html"><span class="k">2</span><span class="pid">ex02m1_triangle</span></a></li>
+<li><a class="" href="ex03e1_lcs.html"><span class="k">3</span><span class="pid">ex03e1_lcs</span></a></li>
+<li><a class="" href="da68_f_hidden_palindrome.html"><span class="k">4</span><span class="pid">da68_f_hidden_palindrome</span></a></li>
+</ul></details>
+<details class="alg" style="--chc:#c2185b"><summary><span class="num">11</span><a href="alg-knapsack.html" class=""><span class="en">DP III: knapsack &amp; subset sums</span><span class="th">DP ภาค 3: knapsack และผลรวมย่อย</span></a></summary><ul>
+<li><a class="" href="da68_f2_zero_one_subset_sum.html"><span class="k">1</span><span class="pid">da68_f2_zero_one_subset_sum</span></a></li>
+<li><a class="" href="da68_f2_sackknap.html"><span class="k">2</span><span class="pid">da68_f2_sackknap</span></a></li>
+<li><a class="" href="ex07e2_iss.html"><span class="k">3</span><span class="pid">ex07e2_iss</span></a></li>
+</ul></details>
+<details class="alg" style="--chc:#1d4ed8"><summary><span class="num">12</span><a href="alg-dp-states.html" class=""><span class="en">DP IV: designing the state</span><span class="th">DP ภาค 4: การออกแบบสถานะ</span></a></summary><ul>
+<li><a class="" href="a64_q2_table_no_11.html"><span class="k">1</span><span class="pid">a64_q2_table_no_11</span></a></li>
+<li><a class="" href="da67_f_one_two_apart.html"><span class="k">2</span><span class="pid">da67_f_one_two_apart</span></a></li>
+<li><a class="" href="69_AG2.html"><span class="k">3</span><span class="pid">69_AG2</span></a></li>
+<li><a class="" href="da66_f2_new_game_plus.html"><span class="k">4</span><span class="pid">da66_f2_new_game_plus</span></a></li>
+<li><a class="" href="da67_f_travelling_tourist.html"><span class="k">5</span><span class="pid">da67_f_travelling_tourist</span></a></li>
+</ul></details>
+<div class="fam"><span class="en">Graphs</span><span class="th">กราฟ</span></div>
+<details class="alg" style="--chc:#c2185b" open><summary><span class="num">13</span><a href="alg-graph-storage.html" class="on"><span class="en">Storing a graph</span><span class="th">การเก็บกราฟ</span></a></summary><ul>
+<li><a class="" href="d57_q1_dense.html"><span class="k">1</span><span class="pid">d57_q1_dense</span></a></li>
+<li><a class="" href="d57_q1_sparse.html"><span class="k">2</span><span class="pid">d57_q1_sparse</span></a></li>
+<li><a class="" href="a65_q0_degrees.html"><span class="k">3</span><span class="pid">a65_q0_degrees</span></a></li>
+</ul></details>
+<details class="alg" style="--chc:#1d4ed8"><summary><span class="num">14</span><a href="alg-bfs.html" class=""><span class="en">Breadth-first search (BFS)</span><span class="th">การค้นหาตามแนวกว้าง (BFS)</span></a></summary><ul>
+<li><a class="" href="ex05m2_connection.html"><span class="k">1</span><span class="pid">ex05m2_connection</span></a></li>
+<li><a class="" href="da68_f_k_connected_city.html"><span class="k">2</span><span class="pid">da68_f_k_connected_city</span></a></li>
+<li><a class="" href="ex05m1_cycle.html"><span class="k">3</span><span class="pid">ex05m1_cycle</span></a></li>
+<li><a class="" href="a62_q2a_pandemic.html"><span class="k">4</span><span class="pid">a62_q2a_pandemic</span></a></li>
+<li><a class="" href="da67_f_border_extend.html"><span class="k">5</span><span class="pid">da67_f_border_extend</span></a></li>
+<li><a class="" href="da66_f1_sea_bridge.html"><span class="k">6</span><span class="pid">da66_f1_sea_bridge</span></a></li>
+</ul></details>
+<details class="alg" style="--chc:#c2185b"><summary><span class="num">15</span><a href="alg-dfs-components.html" class=""><span class="en">DFS &amp; connected components</span><span class="th">DFS และส่วนประกอบเชื่อมโยง</span></a></summary><ul>
+<li><a class="" href="a60a_q3_component.html"><span class="k">1</span><span class="pid">a60a_q3_component</span></a></li>
+<li><a class="" href="69_AGWARM.html"><span class="k">2</span><span class="pid">69_AGWARM</span></a></li>
+<li><a class="" href="a62_q2a_line_graph.html"><span class="k">3</span><span class="pid">a62_q2a_line_graph</span></a></li>
+<li><a class="" href="da66_f2_grid_loop.html"><span class="k">4</span><span class="pid">da66_f2_grid_loop</span></a></li>
+<li><a class="" href="a59_q3_cycle.html"><span class="k">5</span><span class="pid">a59_q3_cycle</span></a></li>
+</ul></details>
+<details class="alg" style="--chc:#1d4ed8"><summary><span class="num">16</span><a href="alg-dijkstra.html" class=""><span class="en">Dijkstra&#x27;s shortest paths</span><span class="th">เส้นทางสั้นที่สุดแบบ Dijkstra</span></a></summary><ul>
+<li><a class="" href="a61_q2_farthest.html"><span class="k">1</span><span class="pid">a61_q2_farthest</span></a></li>
+<li><a class="" href="da66_f1_buffet_flight.html"><span class="k">2</span><span class="pid">da66_f1_buffet_flight</span></a></li>
+<li><a class="" href="ex06e3_columbia.html"><span class="k">3</span><span class="pid">ex06e3_columbia</span></a></li>
+<li><a class="" href="a58_q3_p3a_hacking.html"><span class="k">4</span><span class="pid">a58_q3_p3a_hacking</span></a></li>
+<li><a class="" href="da68_f2_closed_city.html"><span class="k">5</span><span class="pid">da68_f2_closed_city</span></a></li>
+<li><a class="" href="69_AG4.html"><span class="k">6</span><span class="pid">69_AG4</span></a></li>
+</ul></details>
+<details class="alg" style="--chc:#c2185b"><summary><span class="num">17</span><a href="alg-bellman-floyd.html" class=""><span class="en">Bellman–Ford &amp; Floyd–Warshall</span><span class="th">Bellman–Ford และ Floyd–Warshall</span></a></summary><ul>
+<li><a class="" href="ex06e2_shortest.html"><span class="k">1</span><span class="pid">ex06e2_shortest</span></a></li>
+<li><a class="" href="a64_q3_shortest_start.html"><span class="k">2</span><span class="pid">a64_q3_shortest_start</span></a></li>
+<li><a class="" href="ex06m2_exchange.html"><span class="k">3</span><span class="pid">ex06m2_exchange</span></a></li>
+<li><a class="" href="a65_q3a_expressway.html"><span class="k">4</span><span class="pid">a65_q3a_expressway</span></a></li>
+</ul></details>
+<details class="alg" style="--chc:#1d4ed8"><summary><span class="num">18</span><a href="alg-mst.html" class=""><span class="en">Minimum spanning tree: Prim &amp; Kruskal</span><span class="th">ต้นไม้แผ่ทั่วน้อยสุด: Prim และ Kruskal</span></a></summary><ul>
+<li><a class="" href="ex06e1_cable.html"><span class="k">1</span><span class="pid">ex06e1_cable</span></a></li>
+<li><a class="" href="a60a_q3_xor_road.html"><span class="k">2</span><span class="pid">a60a_q3_xor_road</span></a></li>
+<li><a class="" href="da68_f_internet_provider.html"><span class="k">3</span><span class="pid">da68_f_internet_provider</span></a></li>
+<li><a class="" href="69_AG3.html"><span class="k">4</span><span class="pid">69_AG3</span></a></li>
+</ul></details>
+<div class="fam"><span class="en">By course chapter</span><span class="th">ตามบทของคอร์ส</span></div><ul class="chs">
+<li><a class="" href="ch08.html"><span class="pid">08</span><span class="en">Binary search &amp; prefix sums</span><span class="th">Binary search และผลรวมสะสม</span></a></li>
+<li><a class="" href="ch09.html"><span class="pid">09</span><span class="en">Sorting, hashing &amp; counting</span><span class="th">การเรียง แฮช และการนับ</span></a></li>
+<li><a class="" href="ch10.html"><span class="pid">10</span><span class="en">Sweep, two pointers &amp; Kadane</span><span class="th">Sweep line, two pointers และ Kadane</span></a></li>
+<li><a class="" href="ch11.html"><span class="pid">11</span><span class="en">Recursion &amp; backtracking</span><span class="th">Recursion และ Backtracking</span></a></li>
+<li><a class="" href="ch12.html"><span class="pid">12</span><span class="en">Divide &amp; conquer</span><span class="th">แบ่งแยกและเอาชนะ (Divide &amp; Conquer)</span></a></li>
+<li><a class="" href="ch13.html"><span class="pid">13</span><span class="en">Greedy</span><span class="th">อัลกอริทึมละโมบ (Greedy)</span></a></li>
+<li><a class="" href="ch14.html"><span class="pid">14</span><span class="en">Dynamic programming I</span><span class="th">กำหนดการพลวัต (DP) ภาค 1</span></a></li>
+<li><a class="" href="ch15.html"><span class="pid">15</span><span class="en">Dynamic programming II: states</span><span class="th">DP ภาค 2: การออกแบบสถานะ</span></a></li>
+<li><a class="" href="ch16.html"><span class="pid">16</span><span class="en">Graphs: BFS &amp; DFS</span><span class="th">กราฟ: BFS และ DFS</span></a></li>
+<li><a class="" href="ch17.html"><span class="pid">17</span><span class="en">Shortest paths</span><span class="th">เส้นทางสั้นที่สุด</span></a></li>
+<li><a class="" href="ch18.html"><span class="pid">18</span><span class="en">Minimum spanning tree &amp; DSU</span><span class="th">ต้นไม้แผ่ทั่วน้อยสุด (MST) และ DSU</span></a></li>
+<li><a class="" href="ch19.html"><span class="pid">19</span><span class="en">Mock exam 69</span><span class="th">ข้อสอบเสมือนจริง 69</span></a></li>
+</ul></nav>
+<main><div class="page">
+
+<div class="crumb"><a href="index.html"><span class="en">Home</span><span class="th">หน้าแรก</span></a> › <span class="en">Graphs</span><span class="th">กราฟ</span></div>
+<div class="phead">
+<div class="pidbig"><span class="en">Algorithm</span><span class="th">อัลกอริทึม</span> 13</div>
+<h1><span class="en">Storing a graph</span><span class="th">การเก็บกราฟ</span></h1>
+<div class="lead"><p class="en">Matrix, lists or sets: pick the structure that makes the question cheap.</p><p class="th">เมทริกซ์ รายการ หรือเซต: เลือกโครงสร้างที่ทำให้คำถามถูกที่สุด</p></div>
+<div class="chips"><span class="chip t">3 <span class="en">problems</span><span class="th">ข้อ</span></span><span class="chip cx">matrix O(n²) memory and O(1) edge test; lists / sets O(n + m) memory</span></div>
+<h4 class="lh"><span class="en">The ladder: problems in the order they are mapped below</span><span class="th">บันได: โจทย์เรียงตามลำดับที่จะไล่ด้านล่าง</span></h4>
+<div class="ladder en"><a href="#en-d57_q1_dense"><span class="stepn">1</span><span class="lt"><code>d57_q1_dense</code><span>Dense Graph</span></span></a><a href="#en-d57_q1_sparse"><span class="stepn">2</span><span class="lt"><code>d57_q1_sparse</code><span>Sparse Graph</span></span></a><a href="#en-a65_q0_degrees"><span class="stepn">3</span><span class="lt"><code>a65_q0_degrees</code><span>Degrees</span></span></a></div><div class="ladder th"><a href="#th-d57_q1_dense"><span class="stepn">1</span><span class="lt"><code>d57_q1_dense</code><span>Dense Graph (กราฟแบบเมทริกซ์)</span></span></a><a href="#th-d57_q1_sparse"><span class="stepn">2</span><span class="lt"><code>d57_q1_sparse</code><span>Sparse Graph (กราฟแบบรายการประชิด)</span></span></a><a href="#th-a65_q0_degrees"><span class="stepn">3</span><span class="lt"><code>a65_q0_degrees</code><span>Degrees (นับปมตาม degree)</span></span></a></div>
+<div class="toc en"><a href="#en-s1">1. How it works</a><a href="#en-s2">2. Why the choice matters</a><a href="#en-s3">3. The pattern</a><a href="#en-s4">4. The map</a><a href="#en-s5">5. Problem by problem</a><a href="#en-s6">6. Traps</a></div><div class="toc th"><a href="#th-s1">1. ทำงานอย่างไร</a><a href="#th-s2">2. ทำไมการเลือกถึงสำคัญ</a><a href="#th-s3">3. รูปแบบโค้ด</a><a href="#th-s4">4. แผนที่</a><a href="#th-s5">5. ไล่ทีละข้อ</a><a href="#th-s6">6. กับดัก</a></div>
+</div>
+<div class="md en"><h2 id="en-s1"><span class="sn">1</span>How it works</h2>
+<p>Every graph algorithm starts by <strong>storing the graph</strong>. Three structures cover almost everything:</p>
+<pre class="diagram">edges: 0-1, 0-2, 1-2, 2-3
+
+adjacency matrix              adjacency lists            adjacency sets
+     0 1 2 3                  0: 1 2                     0: {1, 2}
+  0  . 1 1 .                  1: 0 2                     1: {0, 2}
+  1  1 . 1 .                  2: 0 1 3                   2: {0, 1, 3}
+  2  1 1 . 1                  3: 2                       3: {2}
+  3  . . 1 .
+row i = neighbours of i       only the edges that exist  sorted, no duplicates</pre>
+<table>
+<thead>
+<tr>
+<th>structure</th>
+<th>"is a–b an edge?"</th>
+<th>list the neighbours of a</th>
+<th>add / remove</th>
+<th>memory</th>
+<th>use when</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>matrix <code>vector&lt;vector&lt;bool&gt;&gt;</code></td>
+<td>O(1)</td>
+<td>O(n)</td>
+<td>O(1)</td>
+<td>O(n²)</td>
+<td>n up to a few thousand, many edges</td>
+</tr>
+<tr>
+<td>lists <code>vector&lt;vector&lt;int&gt;&gt;</code></td>
+<td>O(degree)</td>
+<td>O(degree)</td>
+<td>add O(1)</td>
+<td>O(n + m)</td>
+<td>BFS / DFS / Dijkstra (the default)</td>
+</tr>
+<tr>
+<td>sets <code>vector&lt;set&lt;int&gt;&gt;</code></td>
+<td>O(log degree)</td>
+<td>O(degree)</td>
+<td>O(log degree)</td>
+<td>O(n + m)</td>
+<td>edges are added <strong>and</strong> removed, n large</td>
+</tr>
+</tbody>
+</table>
+<p>Undirected edges are stored <strong>twice</strong> (a → b and b → a). A grid is a graph you never store: the neighbours of a cell are computed.</p>
+<h2 id="en-s2"><span class="sn">2</span>Why the choice matters</h2>
+<div class="box key">
+<div class="bt">Pick by the operation you repeat</div>
+<p>The structure decides the cost of the operation the problem repeats most. With n = 100 000, a matrix needs 10¹⁰ cells: impossible, so lists or sets. With n = 5 000 and a matrix given as input, the degree of a node is simply the number of 1s in its row, and you never need to store anything.</p>
+</div>
+<h2 id="en-s3"><span class="sn">3</span>The pattern</h2>
+<pre class="snip hl"><span class="c1">// <span class="slot z1">1</span> choose the container by the operation you repeat</span>
+<span class="n">vector</span><span class="o">&lt;</span><span class="n">vector</span><span class="o">&lt;</span><span class="kt">int</span><span class="o">&gt;</span><span class="o">&gt;</span><span class="w"> </span><span class="n">neighbors</span><span class="p">(</span><span class="n">n</span><span class="p">)</span><span class="p">;</span>
+<span class="c1">// <span class="slot z2">2</span> store every edge (both directions when undirected)</span>
+<span class="k">for</span><span class="w"> </span><span class="p">(</span><span class="kt">int</span><span class="w"> </span><span class="n">edge</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mi">0</span><span class="p">;</span><span class="w"> </span><span class="n">edge</span><span class="w"> </span><span class="o">&lt;</span><span class="w"> </span><span class="n">m</span><span class="p">;</span><span class="w"> </span><span class="n">edge</span><span class="o">+</span><span class="o">+</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
+<span class="w">    </span><span class="kt">int</span><span class="w"> </span><span class="n">a</span><span class="p">,</span><span class="w"> </span><span class="n">b</span><span class="p">;</span>
+<span class="w">    </span><span class="n">cin</span><span class="w"> </span><span class="o">&gt;</span><span class="o">&gt;</span><span class="w"> </span><span class="n">a</span><span class="w"> </span><span class="o">&gt;</span><span class="o">&gt;</span><span class="w"> </span><span class="n">b</span><span class="p">;</span>
+<span class="w">    </span><span class="n">neighbors</span><span class="p">[</span><span class="n">a</span><span class="p">]</span><span class="p">.</span><span class="n">push_back</span><span class="p">(</span><span class="n">b</span><span class="p">)</span><span class="p">;</span>
+<span class="w">    </span><span class="n">neighbors</span><span class="p">[</span><span class="n">b</span><span class="p">]</span><span class="p">.</span><span class="n">push_back</span><span class="p">(</span><span class="n">a</span><span class="p">)</span><span class="p">;</span>
+<span class="p">}</span>
+<span class="c1">// <span class="slot z3">3</span> the questions: does a-b exist, list neighbours, degree = neighbors[a].size()</span>
+<span class="c1">// <span class="slot z4">4</span> whole-graph operations: transpose, count degrees, traverse (BFS / DFS)</span></pre>
+<h2 id="en-s4"><span class="sn">4</span>The map</h2>
+<table>
+<thead>
+<tr>
+<th>step</th>
+<th>problem</th>
+<th><span class="slot z1">1</span> container</th>
+<th><span class="slot z2">2</span> update</th>
+<th><span class="slot z3">3</span> query</th>
+<th><span class="slot z4">4</span> whole graph</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>d57_q1_dense</td>
+<td><code>vector&lt;vector&lt;bool&gt;&gt; hasEdge</code></td>
+<td>set / clear one cell</td>
+<td>read one cell</td>
+<td>transpose = mirror the matrix</td>
+</tr>
+<tr>
+<td>2</td>
+<td>d57_q1_sparse</td>
+<td><code>vector&lt;set&lt;int&gt;&gt; outgoing</code></td>
+<td><code>insert</code> / <code>erase</code></td>
+<td><code>count</code></td>
+<td>walk every stored edge once</td>
+</tr>
+<tr>
+<td>3</td>
+<td>a65_q0_degrees</td>
+<td>none: the matrix is read row by row</td>
+<td></td>
+<td>degree = number of <code>'1'</code> in the row</td>
+<td>count nodes per degree</td>
+</tr>
+</tbody>
+</table>
+<h2 id="en-s5"><span class="sn">5</span>Problem by problem</h2>
+<div class="probhead" id="en-d57_q1_dense"><span class="stepn">1</span><div class="pbody"><div class="pidline"><code>d57_q1_dense</code> <span class="stars">★☆☆</span></div><h3>Dense Graph</h3><div class="pkey">With up to n² edges, store the graph as an n × n table of booleans. Each edge is one cell, so add, remove and query are single reads or writes, duplicates are impossible, and the transpose is the mirrored matrix.</div><a class="full" href="d57_q1_dense.html">Full page: how + step-by-step visualizer →</a></div></div>
+<p><strong>The matrix.</strong> Every possible edge has its own cell, so add, remove and query are one write or read, and duplicates cannot happen. The transpose mirrors the matrix: the edge from → to becomes to → from.</p>
+<ul>
+<li><span class="slot z1">1</span> <code>hasEdge[a][b]</code></li>
+<li><span class="slot z2">2</span> <code>AddEdge</code> / <code>RemoveEdge</code>: one assignment</li>
+<li><span class="slot z3">3</span> <code>DoesEdgeExist</code>: one read</li>
+<li><span class="slot z4">4</span> <code>Transpose</code>: every cell once, O(n²)</li>
+</ul>
+<div class="codebox"><div class="cbar"><span>d57_q1_dense / densegraph.h</span><span class="sp"></span><a href="code/d57_q1_dense__densegraph.h" download>⬇ .cpp</a><button data-copy="code203">Copy</button></div><pre class="hl"><code id="code203" hidden>#ifndef __DENSE_GRAPH_H__
+#define __DENSE_GRAPH_H__
+
+#include &lt;vector&gt;
+using namespace std;
+
+// Adjacency matrix: hasEdge[a][b] is true when the edge a -&gt; b exists.
+// Every query and update is O(1); the matrix costs n * n bits.
+class DenseGraph {
+public:
+    DenseGraph() : DenseGraph(3) {}
+
+    DenseGraph(int n_in) : n(n_in), hasEdge(n_in, vector&lt;bool&gt;(n_in, false)) {}
+
+    DenseGraph(const DenseGraph&amp; G) : n(G.n), hasEdge(G.hasEdge) {}
+
+    void AddEdge(int a, int b) {
+        hasEdge[a][b] = true;     // adding an existing edge changes nothing
+    }
+
+    void RemoveEdge(int a, int b) {
+        hasEdge[a][b] = false;    // removing a missing edge changes nothing
+    }
+
+    bool DoesEdgeExist(int a, int b) const {
+        return hasEdge[a][b];
+    }
+
+    DenseGraph Transpose() const {
+        DenseGraph transposed(n);
+        // from = 0..n-1, to = 0..n-1 (both upward): visit every cell once,
+        // the edge from -&gt; to becomes to -&gt; from (the matrix is mirrored)
+        for (int from = 0; from &lt; n; from++)
+            for (int to = 0; to &lt; n; to++)
+                if (hasEdge[from][to]) transposed.hasEdge[to][from] = true;
+        return transposed;
+    }
+
+protected:
+    int n;
+    vector&lt;vector&lt;bool&gt;&gt; hasEdge;
+};
+#endif // __DENSE_GRAPH_H__
+</code><span class="ln"><span class="cp">#</span><span class="cp">ifndef __DENSE_GRAPH_H__</span></span><span class="ln"><span class="cp">#</span><span class="cp">define __DENSE_GRAPH_H__</span></span><span class="ln"></span><span class="ln"><span class="cp">#</span><span class="cp">include</span><span class="w"> </span><span class="cpf">&lt;vector&gt;</span></span><span class="ln"><span class="k">using</span><span class="w"> </span><span class="k">namespace</span><span class="w"> </span><span class="nn">std</span><span class="p">;</span></span><span class="ln"></span><span class="ln sl z1"><span class="c1">// Adjacency matrix: hasEdge[a][b] is true when the edge a -&gt; b exists.</span><span class="sbadge z1">1</span></span><span class="ln sl z1"><span class="c1">// Every query and update is O(1); the matrix costs n * n bits.</span></span><span class="ln sl z1"><span class="k">class</span><span class="w"> </span><span class="nc">DenseGraph</span><span class="w"> </span><span class="p">{</span></span><span class="ln"><span class="k">public</span><span class="o">:</span></span><span class="ln"><span class="w">    </span><span class="n">DenseGraph</span><span class="p">(</span><span class="p">)</span><span class="w"> </span><span class="o">:</span><span class="w"> </span><span class="n">DenseGraph</span><span class="p">(</span><span class="mi">3</span><span class="p">)</span><span class="w"> </span><span class="p">{</span><span class="p">}</span></span><span class="ln"></span><span class="ln sl z1"><span class="w">    </span><span class="n">DenseGraph</span><span class="p">(</span><span class="kt">int</span><span class="w"> </span><span class="n">n_in</span><span class="p">)</span><span class="w"> </span><span class="o">:</span><span class="w"> </span><span class="n">n</span><span class="p">(</span><span class="n">n_in</span><span class="p">)</span><span class="p">,</span><span class="w"> </span><span class="n">hasEdge</span><span class="p">(</span><span class="n">n_in</span><span class="p">,</span><span class="w"> </span><span class="n">vector</span><span class="o">&lt;</span><span class="kt">bool</span><span class="o">&gt;</span><span class="p">(</span><span class="n">n_in</span><span class="p">,</span><span class="w"> </span><span class="nb">false</span><span class="p">)</span><span class="p">)</span><span class="w"> </span><span class="p">{</span><span class="p">}</span><span class="sbadge z1">1</span></span><span class="ln"></span><span class="ln"><span class="w">    </span><span class="n">DenseGraph</span><span class="p">(</span><span class="k">const</span><span class="w"> </span><span class="n">DenseGraph</span><span class="o">&amp;</span><span class="w"> </span><span class="n">G</span><span class="p">)</span><span class="w"> </span><span class="o">:</span><span class="w"> </span><span class="n">n</span><span class="p">(</span><span class="n">G</span><span class="p">.</span><span class="n">n</span><span class="p">)</span><span class="p">,</span><span class="w"> </span><span class="n">hasEdge</span><span class="p">(</span><span class="n">G</span><span class="p">.</span><span class="n">hasEdge</span><span class="p">)</span><span class="w"> </span><span class="p">{</span><span class="p">}</span></span><span class="ln"></span><span class="ln sl z2"><span class="w">    </span><span class="kt">void</span><span class="w"> </span><span class="n">AddEdge</span><span class="p">(</span><span class="kt">int</span><span class="w"> </span><span class="n">a</span><span class="p">,</span><span class="w"> </span><span class="kt">int</span><span class="w"> </span><span class="n">b</span><span class="p">)</span><span class="w"> </span><span class="p">{</span><span class="sbadge z2">2</span></span><span class="ln sl z2"><span class="w">        </span><span class="n">hasEdge</span><span class="p">[</span><span class="n">a</span><span class="p">]</span><span class="p">[</span><span class="n">b</span><span class="p">]</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="nb">true</span><span class="p">;</span><span class="w">     </span><span class="c1">// adding an existing edge changes nothing</span></span><span class="ln sl z2"><span class="w">    </span><span class="p">}</span></span><span class="ln sl z2"></span><span class="ln sl z2"><span class="w">    </span><span class="kt">void</span><span class="w"> </span><span class="n">RemoveEdge</span><span class="p">(</span><span class="kt">int</span><span class="w"> </span><span class="n">a</span><span class="p">,</span><span class="w"> </span><span class="kt">int</span><span class="w"> </span><span class="n">b</span><span class="p">)</span><span class="w"> </span><span class="p">{</span></span><span class="ln sl z2"><span class="w">        </span><span class="n">hasEdge</span><span class="p">[</span><span class="n">a</span><span class="p">]</span><span class="p">[</span><span class="n">b</span><span class="p">]</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="nb">false</span><span class="p">;</span><span class="w">    </span><span class="c1">// removing a missing edge changes nothing</span></span><span class="ln sl z2"><span class="w">    </span><span class="p">}</span></span><span class="ln"></span><span class="ln sl z3"><span class="w">    </span><span class="kt">bool</span><span class="w"> </span><span class="n">DoesEdgeExist</span><span class="p">(</span><span class="kt">int</span><span class="w"> </span><span class="n">a</span><span class="p">,</span><span class="w"> </span><span class="kt">int</span><span class="w"> </span><span class="n">b</span><span class="p">)</span><span class="w"> </span><span class="k">const</span><span class="w"> </span><span class="p">{</span><span class="sbadge z3">3</span></span><span class="ln sl z3"><span class="w">        </span><span class="k">return</span><span class="w"> </span><span class="n">hasEdge</span><span class="p">[</span><span class="n">a</span><span class="p">]</span><span class="p">[</span><span class="n">b</span><span class="p">]</span><span class="p">;</span></span><span class="ln sl z3"><span class="w">    </span><span class="p">}</span></span><span class="ln"></span><span class="ln sl z4"><span class="w">    </span><span class="n">DenseGraph</span><span class="w"> </span><span class="n">Transpose</span><span class="p">(</span><span class="p">)</span><span class="w"> </span><span class="k">const</span><span class="w"> </span><span class="p">{</span><span class="sbadge z4">4</span></span><span class="ln sl z4"><span class="w">        </span><span class="n">DenseGraph</span><span class="w"> </span><span class="nf">transposed</span><span class="p">(</span><span class="n">n</span><span class="p">)</span><span class="p">;</span></span><span class="ln sl z4"><span class="w">        </span><span class="c1">// from = 0..n-1, to = 0..n-1 (both upward): visit every cell once,</span></span><span class="ln sl z4"><span class="w">        </span><span class="c1">// the edge from -&gt; to becomes to -&gt; from (the matrix is mirrored)</span></span><span class="ln sl z4"><span class="w">        </span><span class="k">for</span><span class="w"> </span><span class="p">(</span><span class="kt">int</span><span class="w"> </span><span class="n">from</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mi">0</span><span class="p">;</span><span class="w"> </span><span class="n">from</span><span class="w"> </span><span class="o">&lt;</span><span class="w"> </span><span class="n">n</span><span class="p">;</span><span class="w"> </span><span class="n">from</span><span class="o">+</span><span class="o">+</span><span class="p">)</span></span><span class="ln sl z4"><span class="w">            </span><span class="k">for</span><span class="w"> </span><span class="p">(</span><span class="kt">int</span><span class="w"> </span><span class="n">to</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mi">0</span><span class="p">;</span><span class="w"> </span><span class="n">to</span><span class="w"> </span><span class="o">&lt;</span><span class="w"> </span><span class="n">n</span><span class="p">;</span><span class="w"> </span><span class="n">to</span><span class="o">+</span><span class="o">+</span><span class="p">)</span></span><span class="ln sl z4"><span class="w">                </span><span class="k">if</span><span class="w"> </span><span class="p">(</span><span class="n">hasEdge</span><span class="p">[</span><span class="n">from</span><span class="p">]</span><span class="p">[</span><span class="n">to</span><span class="p">]</span><span class="p">)</span><span class="w"> </span><span class="n">transposed</span><span class="p">.</span><span class="n">hasEdge</span><span class="p">[</span><span class="n">to</span><span class="p">]</span><span class="p">[</span><span class="n">from</span><span class="p">]</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="nb">true</span><span class="p">;</span></span><span class="ln sl z4"><span class="w">        </span><span class="k">return</span><span class="w"> </span><span class="n">transposed</span><span class="p">;</span></span><span class="ln sl z4"><span class="w">    </span><span class="p">}</span></span><span class="ln"></span><span class="ln sl z1"><span class="k">protected</span><span class="o">:</span><span class="sbadge z1">1</span></span><span class="ln sl z1"><span class="w">    </span><span class="kt">int</span><span class="w"> </span><span class="n">n</span><span class="p">;</span></span><span class="ln sl z1"><span class="w">    </span><span class="n">vector</span><span class="o">&lt;</span><span class="n">vector</span><span class="o">&lt;</span><span class="kt">bool</span><span class="o">&gt;</span><span class="o">&gt;</span><span class="w"> </span><span class="n">hasEdge</span><span class="p">;</span></span><span class="ln"><span class="p">}</span><span class="p">;</span></span><span class="ln"><span class="cp">#</span><span class="cp">endif </span><span class="c1">// __DENSE_GRAPH_H__</span></span></pre></div>
+<div class="probhead" id="en-d57_q1_sparse"><span class="stepn">2</span><div class="pbody"><div class="pidline"><code>d57_q1_sparse</code> <span class="stars">★★☆</span></div><h3>Sparse Graph</h3><div class="pkey">n can be 100 000, so an n × n matrix is impossible; store only the edges that exist. One set of out-neighbours per vertex keeps memory at O(n + |E|), rejects duplicates by itself, and answers &quot;does a → b exist&quot; in O(log degree).</div><a class="full" href="d57_q1_sparse.html">Full page: how + step-by-step visualizer →</a></div></div>
+<p><strong>New: store only the edges that exist.</strong> With n up to 100 000 a matrix is impossible. One <code>set</code> of out-neighbours per vertex uses O(n + m) memory, ignores duplicates by itself and answers a query in O(log degree). In <code>Transpose</code>, <code>from</code> only grows, so inserting at <code>end()</code> is amortised O(1).</p>
+<ul>
+<li><span class="slot z1">1</span> <code>vector&lt;set&lt;int&gt;&gt; outgoing</code></li>
+<li><span class="slot z2">2</span> <code>insert</code> / <code>erase</code> (both do nothing when not needed)</li>
+<li><span class="slot z3">3</span> <code>count(b) &gt; 0</code></li>
+<li><span class="slot z4">4</span> every stored edge once, reversed, with the <code>end()</code> hint</li>
+</ul>
+<div class="codebox"><div class="cbar"><span>d57_q1_sparse / sparsegraph.h</span><span class="sp"></span><a href="code/d57_q1_sparse__sparsegraph.h" download>⬇ .cpp</a><button data-copy="code204">Copy</button></div><pre class="hl"><code id="code204" hidden>#ifndef __SPARSE_GRAPH_H__
+#define __SPARSE_GRAPH_H__
+
+#include &lt;vector&gt;
+#include &lt;set&gt;
+using namespace std;
+
+// Adjacency &quot;lists&quot; kept as sets: outgoing[a] holds every b with an edge a -&gt; b.
+// Memory is O(n + |E|); a set gives O(log degree) add / remove / lookup
+// and ignores duplicates for free.
+class SparseGraph {
+public:
+    SparseGraph() : SparseGraph(3) {}
+
+    SparseGraph(int n_in) : n(n_in), outgoing(n_in) {}
+
+    SparseGraph(const SparseGraph&amp; G) : n(G.n), outgoing(G.outgoing) {}
+
+    void AddEdge(int a, int b) {
+        outgoing[a].insert(b);    // already there -&gt; insert does nothing
+    }
+
+    void RemoveEdge(int a, int b) {
+        outgoing[a].erase(b);     // not there -&gt; erase does nothing
+    }
+
+    bool DoesEdgeExist(int a, int b) const {
+        return outgoing[a].count(b) &gt; 0;
+    }
+
+    SparseGraph Transpose() const {
+        SparseGraph transposed(n);
+        // from = 0..n-1 (upward), then each stored neighbour: every edge is
+        // visited exactly once and stored reversed. Because &quot;from&quot; only grows,
+        // it is always the largest value in transposed.outgoing[to], so the
+        // hint end() makes each insert amortized O(1): O(n + |E|) in total.
+        for (int from = 0; from &lt; n; from++)
+            for (int to : outgoing[from])
+                transposed.outgoing[to].insert(transposed.outgoing[to].end(), from);
+        return transposed;
+    }
+
+protected:
+    int n;
+    vector&lt;set&lt;int&gt;&gt; outgoing;
+};
+#endif // __SPARSE_GRAPH_H__
+</code><span class="ln"><span class="cp">#</span><span class="cp">ifndef __SPARSE_GRAPH_H__</span></span><span class="ln"><span class="cp">#</span><span class="cp">define __SPARSE_GRAPH_H__</span></span><span class="ln"></span><span class="ln"><span class="cp">#</span><span class="cp">include</span><span class="w"> </span><span class="cpf">&lt;vector&gt;</span></span><span class="ln"><span class="cp">#</span><span class="cp">include</span><span class="w"> </span><span class="cpf">&lt;set&gt;</span></span><span class="ln"><span class="k">using</span><span class="w"> </span><span class="k">namespace</span><span class="w"> </span><span class="nn">std</span><span class="p">;</span></span><span class="ln"></span><span class="ln sl z1"><span class="c1">// Adjacency &quot;lists&quot; kept as sets: outgoing[a] holds every b with an edge a -&gt; b.</span><span class="sbadge z1">1</span></span><span class="ln sl z1"><span class="c1">// Memory is O(n + |E|); a set gives O(log degree) add / remove / lookup</span></span><span class="ln sl z1"><span class="c1">// and ignores duplicates for free.</span></span><span class="ln sl z1"><span class="k">class</span><span class="w"> </span><span class="nc">SparseGraph</span><span class="w"> </span><span class="p">{</span></span><span class="ln"><span class="k">public</span><span class="o">:</span></span><span class="ln"><span class="w">    </span><span class="n">SparseGraph</span><span class="p">(</span><span class="p">)</span><span class="w"> </span><span class="o">:</span><span class="w"> </span><span class="n">SparseGraph</span><span class="p">(</span><span class="mi">3</span><span class="p">)</span><span class="w"> </span><span class="p">{</span><span class="p">}</span></span><span class="ln"></span><span class="ln sl z1"><span class="w">    </span><span class="n">SparseGraph</span><span class="p">(</span><span class="kt">int</span><span class="w"> </span><span class="n">n_in</span><span class="p">)</span><span class="w"> </span><span class="o">:</span><span class="w"> </span><span class="n">n</span><span class="p">(</span><span class="n">n_in</span><span class="p">)</span><span class="p">,</span><span class="w"> </span><span class="n">outgoing</span><span class="p">(</span><span class="n">n_in</span><span class="p">)</span><span class="w"> </span><span class="p">{</span><span class="p">}</span><span class="sbadge z1">1</span></span><span class="ln"></span><span class="ln"><span class="w">    </span><span class="n">SparseGraph</span><span class="p">(</span><span class="k">const</span><span class="w"> </span><span class="n">SparseGraph</span><span class="o">&amp;</span><span class="w"> </span><span class="n">G</span><span class="p">)</span><span class="w"> </span><span class="o">:</span><span class="w"> </span><span class="n">n</span><span class="p">(</span><span class="n">G</span><span class="p">.</span><span class="n">n</span><span class="p">)</span><span class="p">,</span><span class="w"> </span><span class="n">outgoing</span><span class="p">(</span><span class="n">G</span><span class="p">.</span><span class="n">outgoing</span><span class="p">)</span><span class="w"> </span><span class="p">{</span><span class="p">}</span></span><span class="ln"></span><span class="ln sl z2"><span class="w">    </span><span class="kt">void</span><span class="w"> </span><span class="n">AddEdge</span><span class="p">(</span><span class="kt">int</span><span class="w"> </span><span class="n">a</span><span class="p">,</span><span class="w"> </span><span class="kt">int</span><span class="w"> </span><span class="n">b</span><span class="p">)</span><span class="w"> </span><span class="p">{</span><span class="sbadge z2">2</span></span><span class="ln sl z2"><span class="w">        </span><span class="n">outgoing</span><span class="p">[</span><span class="n">a</span><span class="p">]</span><span class="p">.</span><span class="n">insert</span><span class="p">(</span><span class="n">b</span><span class="p">)</span><span class="p">;</span><span class="w">    </span><span class="c1">// already there -&gt; insert does nothing</span></span><span class="ln sl z2"><span class="w">    </span><span class="p">}</span></span><span class="ln sl z2"></span><span class="ln sl z2"><span class="w">    </span><span class="kt">void</span><span class="w"> </span><span class="n">RemoveEdge</span><span class="p">(</span><span class="kt">int</span><span class="w"> </span><span class="n">a</span><span class="p">,</span><span class="w"> </span><span class="kt">int</span><span class="w"> </span><span class="n">b</span><span class="p">)</span><span class="w"> </span><span class="p">{</span></span><span class="ln sl z2"><span class="w">        </span><span class="n">outgoing</span><span class="p">[</span><span class="n">a</span><span class="p">]</span><span class="p">.</span><span class="n">erase</span><span class="p">(</span><span class="n">b</span><span class="p">)</span><span class="p">;</span><span class="w">     </span><span class="c1">// not there -&gt; erase does nothing</span></span><span class="ln sl z2"><span class="w">    </span><span class="p">}</span></span><span class="ln"></span><span class="ln sl z3"><span class="w">    </span><span class="kt">bool</span><span class="w"> </span><span class="n">DoesEdgeExist</span><span class="p">(</span><span class="kt">int</span><span class="w"> </span><span class="n">a</span><span class="p">,</span><span class="w"> </span><span class="kt">int</span><span class="w"> </span><span class="n">b</span><span class="p">)</span><span class="w"> </span><span class="k">const</span><span class="w"> </span><span class="p">{</span><span class="sbadge z3">3</span></span><span class="ln sl z3"><span class="w">        </span><span class="k">return</span><span class="w"> </span><span class="n">outgoing</span><span class="p">[</span><span class="n">a</span><span class="p">]</span><span class="p">.</span><span class="n">count</span><span class="p">(</span><span class="n">b</span><span class="p">)</span><span class="w"> </span><span class="o">&gt;</span><span class="w"> </span><span class="mi">0</span><span class="p">;</span></span><span class="ln sl z3"><span class="w">    </span><span class="p">}</span></span><span class="ln"></span><span class="ln sl z4"><span class="w">    </span><span class="n">SparseGraph</span><span class="w"> </span><span class="n">Transpose</span><span class="p">(</span><span class="p">)</span><span class="w"> </span><span class="k">const</span><span class="w"> </span><span class="p">{</span><span class="sbadge z4">4</span></span><span class="ln sl z4"><span class="w">        </span><span class="n">SparseGraph</span><span class="w"> </span><span class="nf">transposed</span><span class="p">(</span><span class="n">n</span><span class="p">)</span><span class="p">;</span></span><span class="ln sl z4"><span class="w">        </span><span class="c1">// from = 0..n-1 (upward), then each stored neighbour: every edge is</span></span><span class="ln sl z4"><span class="w">        </span><span class="c1">// visited exactly once and stored reversed. Because &quot;from&quot; only grows,</span></span><span class="ln sl z4"><span class="w">        </span><span class="c1">// it is always the largest value in transposed.outgoing[to], so the</span></span><span class="ln sl z4"><span class="w">        </span><span class="c1">// hint end() makes each insert amortized O(1): O(n + |E|) in total.</span></span><span class="ln sl z4"><span class="w">        </span><span class="k">for</span><span class="w"> </span><span class="p">(</span><span class="kt">int</span><span class="w"> </span><span class="n">from</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mi">0</span><span class="p">;</span><span class="w"> </span><span class="n">from</span><span class="w"> </span><span class="o">&lt;</span><span class="w"> </span><span class="n">n</span><span class="p">;</span><span class="w"> </span><span class="n">from</span><span class="o">+</span><span class="o">+</span><span class="p">)</span></span><span class="ln sl z4"><span class="w">            </span><span class="k">for</span><span class="w"> </span><span class="p">(</span><span class="kt">int</span><span class="w"> </span><span class="n">to</span><span class="w"> </span><span class="o">:</span><span class="w"> </span><span class="n">outgoing</span><span class="p">[</span><span class="n">from</span><span class="p">]</span><span class="p">)</span></span><span class="ln sl z4"><span class="w">                </span><span class="n">transposed</span><span class="p">.</span><span class="n">outgoing</span><span class="p">[</span><span class="n">to</span><span class="p">]</span><span class="p">.</span><span class="n">insert</span><span class="p">(</span><span class="n">transposed</span><span class="p">.</span><span class="n">outgoing</span><span class="p">[</span><span class="n">to</span><span class="p">]</span><span class="p">.</span><span class="n">end</span><span class="p">(</span><span class="p">)</span><span class="p">,</span><span class="w"> </span><span class="n">from</span><span class="p">)</span><span class="p">;</span></span><span class="ln sl z4"><span class="w">        </span><span class="k">return</span><span class="w"> </span><span class="n">transposed</span><span class="p">;</span></span><span class="ln sl z4"><span class="w">    </span><span class="p">}</span></span><span class="ln"></span><span class="ln sl z1"><span class="k">protected</span><span class="o">:</span><span class="sbadge z1">1</span></span><span class="ln sl z1"><span class="w">    </span><span class="kt">int</span><span class="w"> </span><span class="n">n</span><span class="p">;</span></span><span class="ln sl z1"><span class="w">    </span><span class="n">vector</span><span class="o">&lt;</span><span class="n">set</span><span class="o">&lt;</span><span class="kt">int</span><span class="o">&gt;</span><span class="o">&gt;</span><span class="w"> </span><span class="n">outgoing</span><span class="p">;</span></span><span class="ln"><span class="p">}</span><span class="p">;</span></span><span class="ln"><span class="cp">#</span><span class="cp">endif </span><span class="c1">// __SPARSE_GRAPH_H__</span></span></pre></div>
+<div class="probhead" id="en-a65_q0_degrees"><span class="stepn">3</span><div class="pbody"><div class="pidline"><code>a65_q0_degrees</code> <span class="stars">★☆☆</span></div><h3>Degrees</h3><div class="pkey">In an undirected adjacency matrix, row i lists the neighbours of node i, so degree(i) is the number of 1s in row i. Then count how many nodes have each degree 0..k. The matrix itself is never stored; with n = 5 000 the real cost is reading 25 million cells, so count the &#x27;1&#x27; characters of each line.</div><a class="full" href="a65_q0_degrees.html">Full page: how + step-by-step visualizer →</a></div></div>
+<p><strong>New: you do not always need to store the graph.</strong> The input already <strong>is</strong> an adjacency matrix, and in an undirected matrix, row i lists the neighbours of i. So the degree is the number of <code>'1'</code> characters in row i: count while reading, store only n degrees, then count how many nodes have each degree.</p>
+<ul>
+<li><span class="slot z1">1</span> <code>degree[node]</code> (the matrix itself is never kept)</li>
+<li><span class="slot z3">3</span> <code>degree[row] = count(line, '1')</code>, reading each row with <code>getline</code></li>
+<li><span class="slot z4">4</span> <code>nodesWithDegree[d]</code>, printed for d = 0..max</li>
+</ul>
+<div class="codebox"><div class="cbar"><span>a65_q0_degrees / main.cpp</span><span class="sp"></span><a href="code/a65_q0_degrees__main.cpp" download>⬇ .cpp</a><button data-copy="code205">Copy</button></div><pre class="hl"><code id="code205" hidden>#include &lt;iostream&gt;
+#include &lt;string&gt;
+#include &lt;vector&gt;
+#include &lt;algorithm&gt;
+using namespace std;
+
+int main() {
+    ios::sync_with_stdio(false);
+    cin.tie(nullptr);
+
+    int n;
+    cin &gt;&gt; n;
+    string line;
+    getline(cin, line);                    // finish the line that held n
+
+    vector&lt;int&gt; degree(n);
+    int maxDegree = 0;
+    // row = 0..n-1 (top to bottom): row &quot;row&quot; of the matrix lists the
+    // neighbours of node &quot;row&quot;, so its degree is the number of 1s on that line.
+    // Every cell is a single character, so counting &#x27;1&#x27; characters is enough:
+    // no need to parse 25 000 000 integers one by one.
+    for (int row = 0; row &lt; n; row++) {
+        // skip a blank line if the file has one (a matrix row always has digits)
+        do getline(cin, line); while (line.find_first_of(&quot;01&quot;) == string::npos);
+        degree[row] = count(line.begin(), line.end(), &#x27;1&#x27;);
+        maxDegree = max(maxDegree, degree[row]);
+    }
+
+    vector&lt;int&gt; nodesWithDegree(maxDegree + 1, 0);
+    // node = 0..n-1: drop every node into the bucket of its degree
+    for (int node = 0; node &lt; n; node++) nodesWithDegree[degree[node]]++;
+
+    // d = 0..maxDegree (upward): the answer lists the buckets in degree order
+    for (int d = 0; d &lt;= maxDegree; d++) cout &lt;&lt; nodesWithDegree[d] &lt;&lt; (d &lt; maxDegree ? &#x27; &#x27; : &#x27;\n&#x27;);
+}
+</code><span class="ln"><span class="cp">#</span><span class="cp">include</span><span class="w"> </span><span class="cpf">&lt;iostream&gt;</span></span><span class="ln"><span class="cp">#</span><span class="cp">include</span><span class="w"> </span><span class="cpf">&lt;string&gt;</span></span><span class="ln"><span class="cp">#</span><span class="cp">include</span><span class="w"> </span><span class="cpf">&lt;vector&gt;</span></span><span class="ln"><span class="cp">#</span><span class="cp">include</span><span class="w"> </span><span class="cpf">&lt;algorithm&gt;</span></span><span class="ln"><span class="k">using</span><span class="w"> </span><span class="k">namespace</span><span class="w"> </span><span class="nn">std</span><span class="p">;</span></span><span class="ln"></span><span class="ln"><span class="kt">int</span><span class="w"> </span><span class="nf">main</span><span class="p">(</span><span class="p">)</span><span class="w"> </span><span class="p">{</span></span><span class="ln"><span class="w">    </span><span class="n">ios</span><span class="o">:</span><span class="o">:</span><span class="n">sync_with_stdio</span><span class="p">(</span><span class="nb">false</span><span class="p">)</span><span class="p">;</span></span><span class="ln"><span class="w">    </span><span class="n">cin</span><span class="p">.</span><span class="n">tie</span><span class="p">(</span><span class="nb">nullptr</span><span class="p">)</span><span class="p">;</span></span><span class="ln"></span><span class="ln"><span class="w">    </span><span class="kt">int</span><span class="w"> </span><span class="n">n</span><span class="p">;</span></span><span class="ln"><span class="w">    </span><span class="n">cin</span><span class="w"> </span><span class="o">&gt;</span><span class="o">&gt;</span><span class="w"> </span><span class="n">n</span><span class="p">;</span></span><span class="ln"><span class="w">    </span><span class="n">string</span><span class="w"> </span><span class="n">line</span><span class="p">;</span></span><span class="ln"><span class="w">    </span><span class="n">getline</span><span class="p">(</span><span class="n">cin</span><span class="p">,</span><span class="w"> </span><span class="n">line</span><span class="p">)</span><span class="p">;</span><span class="w">                    </span><span class="c1">// finish the line that held n</span></span><span class="ln"></span><span class="ln sl z1"><span class="w">    </span><span class="n">vector</span><span class="o">&lt;</span><span class="kt">int</span><span class="o">&gt;</span><span class="w"> </span><span class="n">degree</span><span class="p">(</span><span class="n">n</span><span class="p">)</span><span class="p">;</span><span class="sbadge z1">1</span></span><span class="ln sl z1"><span class="w">    </span><span class="kt">int</span><span class="w"> </span><span class="n">maxDegree</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mi">0</span><span class="p">;</span></span><span class="ln sl z1"><span class="w">    </span><span class="c1">// row = 0..n-1 (top to bottom): row &quot;row&quot; of the matrix lists the</span></span><span class="ln sl z1"><span class="w">    </span><span class="c1">// neighbours of node &quot;row&quot;, so its degree is the number of 1s on that line.</span></span><span class="ln sl z1"><span class="w">    </span><span class="c1">// Every cell is a single character, so counting &#x27;1&#x27; characters is enough:</span></span><span class="ln sl z1"><span class="w">    </span><span class="c1">// no need to parse 25 000 000 integers one by one.</span></span><span class="ln sl z3"><span class="w">    </span><span class="k">for</span><span class="w"> </span><span class="p">(</span><span class="kt">int</span><span class="w"> </span><span class="n">row</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mi">0</span><span class="p">;</span><span class="w"> </span><span class="n">row</span><span class="w"> </span><span class="o">&lt;</span><span class="w"> </span><span class="n">n</span><span class="p">;</span><span class="w"> </span><span class="n">row</span><span class="o">+</span><span class="o">+</span><span class="p">)</span><span class="w"> </span><span class="p">{</span><span class="sbadge z3">3</span></span><span class="ln sl z3"><span class="w">        </span><span class="c1">// skip a blank line if the file has one (a matrix row always has digits)</span></span><span class="ln sl z3"><span class="w">        </span><span class="k">do</span><span class="w"> </span><span class="n">getline</span><span class="p">(</span><span class="n">cin</span><span class="p">,</span><span class="w"> </span><span class="n">line</span><span class="p">)</span><span class="p">;</span><span class="w"> </span><span class="k">while</span><span class="w"> </span><span class="p">(</span><span class="n">line</span><span class="p">.</span><span class="n">find_first_of</span><span class="p">(</span><span class="s">&quot;</span><span class="s">01</span><span class="s">&quot;</span><span class="p">)</span><span class="w"> </span><span class="o">=</span><span class="o">=</span><span class="w"> </span><span class="n">string</span><span class="o">:</span><span class="o">:</span><span class="n">npos</span><span class="p">)</span><span class="p">;</span></span><span class="ln sl z3"><span class="w">        </span><span class="n">degree</span><span class="p">[</span><span class="n">row</span><span class="p">]</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">count</span><span class="p">(</span><span class="n">line</span><span class="p">.</span><span class="n">begin</span><span class="p">(</span><span class="p">)</span><span class="p">,</span><span class="w"> </span><span class="n">line</span><span class="p">.</span><span class="n">end</span><span class="p">(</span><span class="p">)</span><span class="p">,</span><span class="w"> </span><span class="sc">&#x27;</span><span class="sc">1</span><span class="sc">&#x27;</span><span class="p">)</span><span class="p">;</span></span><span class="ln sl z3"><span class="w">        </span><span class="n">maxDegree</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">max</span><span class="p">(</span><span class="n">maxDegree</span><span class="p">,</span><span class="w"> </span><span class="n">degree</span><span class="p">[</span><span class="n">row</span><span class="p">]</span><span class="p">)</span><span class="p">;</span></span><span class="ln sl z3"><span class="w">    </span><span class="p">}</span></span><span class="ln"></span><span class="ln sl z4"><span class="w">    </span><span class="n">vector</span><span class="o">&lt;</span><span class="kt">int</span><span class="o">&gt;</span><span class="w"> </span><span class="n">nodesWithDegree</span><span class="p">(</span><span class="n">maxDegree</span><span class="w"> </span><span class="o">+</span><span class="w"> </span><span class="mi">1</span><span class="p">,</span><span class="w"> </span><span class="mi">0</span><span class="p">)</span><span class="p">;</span><span class="sbadge z4">4</span></span><span class="ln sl z4"><span class="w">    </span><span class="c1">// node = 0..n-1: drop every node into the bucket of its degree</span></span><span class="ln sl z4"><span class="w">    </span><span class="k">for</span><span class="w"> </span><span class="p">(</span><span class="kt">int</span><span class="w"> </span><span class="n">node</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mi">0</span><span class="p">;</span><span class="w"> </span><span class="n">node</span><span class="w"> </span><span class="o">&lt;</span><span class="w"> </span><span class="n">n</span><span class="p">;</span><span class="w"> </span><span class="n">node</span><span class="o">+</span><span class="o">+</span><span class="p">)</span><span class="w"> </span><span class="n">nodesWithDegree</span><span class="p">[</span><span class="n">degree</span><span class="p">[</span><span class="n">node</span><span class="p">]</span><span class="p">]</span><span class="o">+</span><span class="o">+</span><span class="p">;</span></span><span class="ln sl z4"></span><span class="ln sl z4"><span class="w">    </span><span class="c1">// d = 0..maxDegree (upward): the answer lists the buckets in degree order</span></span><span class="ln sl z4"><span class="w">    </span><span class="k">for</span><span class="w"> </span><span class="p">(</span><span class="kt">int</span><span class="w"> </span><span class="n">d</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mi">0</span><span class="p">;</span><span class="w"> </span><span class="n">d</span><span class="w"> </span><span class="o">&lt;</span><span class="o">=</span><span class="w"> </span><span class="n">maxDegree</span><span class="p">;</span><span class="w"> </span><span class="n">d</span><span class="o">+</span><span class="o">+</span><span class="p">)</span><span class="w"> </span><span class="n">cout</span><span class="w"> </span><span class="o">&lt;</span><span class="o">&lt;</span><span class="w"> </span><span class="n">nodesWithDegree</span><span class="p">[</span><span class="n">d</span><span class="p">]</span><span class="w"> </span><span class="o">&lt;</span><span class="o">&lt;</span><span class="w"> </span><span class="p">(</span><span class="n">d</span><span class="w"> </span><span class="o">&lt;</span><span class="w"> </span><span class="n">maxDegree</span><span class="w"> </span><span class="o">?</span><span class="w"> </span><span class="sc">&#x27;</span><span class="sc"> </span><span class="sc">&#x27;</span><span class="w"> </span><span class="o">:</span><span class="w"> </span><span class="sc">&#x27;</span><span class="sc">\n</span><span class="sc">&#x27;</span><span class="p">)</span><span class="p">;</span></span><span class="ln"><span class="p">}</span></span></pre></div>
+<h2 id="en-s6"><span class="sn">6</span>Traps</h2>
+<div class="box warn">
+<div class="bt">Mistakes that cost points</div>
+<ul>
+<li><strong>A matrix for a large n.</strong> 10⁵ × 10⁵ booleans is over 1 GB.</li>
+<li><strong>Storing an undirected edge once.</strong> Then a traversal can go a → b but not back.</li>
+<li><strong><code>vector&lt;bool&gt;</code> vs <code>vector&lt;char&gt;</code>.</strong> <code>vector&lt;bool&gt;</code> saves memory (bits) but is slower to access; either is fine at these sizes.</li>
+<li><strong>Reading 25 million numbers with <code>cin &gt;&gt; int</code>.</strong> For a 0/1 matrix, read whole lines and count characters.</li>
+</ul>
+</div></div>
+<div class="md th"><h2 id="th-s1"><span class="sn">1</span>ทำงานอย่างไร</h2>
+<p>อัลกอริทึมกราฟทุกตัวเริ่มจาก<strong>การเก็บกราฟ</strong> โครงสร้างสามแบบครอบคลุมเกือบทุกกรณี</p>
+<pre class="diagram">edges: 0-1, 0-2, 1-2, 2-3
+
+adjacency matrix              adjacency lists            adjacency sets
+     0 1 2 3                  0: 1 2                     0: {1, 2}
+  0  . 1 1 .                  1: 0 2                     1: {0, 2}
+  1  1 . 1 .                  2: 0 1 3                   2: {0, 1, 3}
+  2  1 1 . 1                  3: 2                       3: {2}
+  3  . . 1 .
+row i = neighbours of i       only the edges that exist  sorted, no duplicates</pre>
+<table>
+<thead>
+<tr>
+<th>โครงสร้าง</th>
+<th>"a–b เป็นเส้นไหม"</th>
+<th>ไล่เพื่อนบ้านของ a</th>
+<th>เพิ่ม / ลบ</th>
+<th>หน่วยความจำ</th>
+<th>ใช้เมื่อ</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>เมทริกซ์ <code>vector&lt;vector&lt;bool&gt;&gt;</code></td>
+<td>O(1)</td>
+<td>O(n)</td>
+<td>O(1)</td>
+<td>O(n²)</td>
+<td>n ไม่เกินหลักพัน เส้นเยอะ</td>
+</tr>
+<tr>
+<td>รายการ <code>vector&lt;vector&lt;int&gt;&gt;</code></td>
+<td>O(degree)</td>
+<td>O(degree)</td>
+<td>เพิ่ม O(1)</td>
+<td>O(n + m)</td>
+<td>BFS / DFS / Dijkstra (ค่าเริ่มต้น)</td>
+</tr>
+<tr>
+<td>เซต <code>vector&lt;set&lt;int&gt;&gt;</code></td>
+<td>O(log degree)</td>
+<td>O(degree)</td>
+<td>O(log degree)</td>
+<td>O(n + m)</td>
+<td>มีทั้งการเพิ่ม<strong>และ</strong>ลบเส้น n ใหญ่</td>
+</tr>
+</tbody>
+</table>
+<p>เส้นไม่มีทิศถูกเก็บ<strong>สองครั้ง</strong> (a → b และ b → a) ตารางช่องคือกราฟที่ไม่ต้องเก็บเลย: เพื่อนบ้านของช่องคำนวณเอา</p>
+<h2 id="th-s2"><span class="sn">2</span>ทำไมการเลือกถึงสำคัญ</h2>
+<div class="box key">
+<div class="bt">เลือกตามการดำเนินการที่ทำซ้ำ</div>
+<p>โครงสร้างกำหนดราคาของการดำเนินการที่โจทย์ทำซ้ำมากที่สุด ถ้า n = 100 000 เมทริกซ์ต้องใช้ 10¹⁰ ช่อง: เป็นไปไม่ได้ จึงใช้รายการหรือเซต ถ้า n = 5 000 และให้เมทริกซ์มาเป็นข้อมูลเข้า degree ของโหนดก็แค่จำนวน 1 ในแถวของมัน และไม่ต้องเก็บอะไรเลย</p>
+</div>
+<h2 id="th-s3"><span class="sn">3</span>รูปแบบโค้ด</h2>
+<pre class="snip hl"><span class="c1">// <span class="slot z1">1</span> choose the container by the operation you repeat</span>
+<span class="n">vector</span><span class="o">&lt;</span><span class="n">vector</span><span class="o">&lt;</span><span class="kt">int</span><span class="o">&gt;</span><span class="o">&gt;</span><span class="w"> </span><span class="n">neighbors</span><span class="p">(</span><span class="n">n</span><span class="p">)</span><span class="p">;</span>
+<span class="c1">// <span class="slot z2">2</span> store every edge (both directions when undirected)</span>
+<span class="k">for</span><span class="w"> </span><span class="p">(</span><span class="kt">int</span><span class="w"> </span><span class="n">edge</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mi">0</span><span class="p">;</span><span class="w"> </span><span class="n">edge</span><span class="w"> </span><span class="o">&lt;</span><span class="w"> </span><span class="n">m</span><span class="p">;</span><span class="w"> </span><span class="n">edge</span><span class="o">+</span><span class="o">+</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
+<span class="w">    </span><span class="kt">int</span><span class="w"> </span><span class="n">a</span><span class="p">,</span><span class="w"> </span><span class="n">b</span><span class="p">;</span>
+<span class="w">    </span><span class="n">cin</span><span class="w"> </span><span class="o">&gt;</span><span class="o">&gt;</span><span class="w"> </span><span class="n">a</span><span class="w"> </span><span class="o">&gt;</span><span class="o">&gt;</span><span class="w"> </span><span class="n">b</span><span class="p">;</span>
+<span class="w">    </span><span class="n">neighbors</span><span class="p">[</span><span class="n">a</span><span class="p">]</span><span class="p">.</span><span class="n">push_back</span><span class="p">(</span><span class="n">b</span><span class="p">)</span><span class="p">;</span>
+<span class="w">    </span><span class="n">neighbors</span><span class="p">[</span><span class="n">b</span><span class="p">]</span><span class="p">.</span><span class="n">push_back</span><span class="p">(</span><span class="n">a</span><span class="p">)</span><span class="p">;</span>
+<span class="p">}</span>
+<span class="c1">// <span class="slot z3">3</span> the questions: does a-b exist, list neighbours, degree = neighbors[a].size()</span>
+<span class="c1">// <span class="slot z4">4</span> whole-graph operations: transpose, count degrees, traverse (BFS / DFS)</span></pre>
+<h2 id="th-s4"><span class="sn">4</span>แผนที่</h2>
+<table>
+<thead>
+<tr>
+<th>ขั้น</th>
+<th>โจทย์</th>
+<th><span class="slot z1">1</span> ภาชนะ</th>
+<th><span class="slot z2">2</span> อัปเดต</th>
+<th><span class="slot z3">3</span> คำถาม</th>
+<th><span class="slot z4">4</span> ทั้งกราฟ</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>d57_q1_dense</td>
+<td><code>vector&lt;vector&lt;bool&gt;&gt; hasEdge</code></td>
+<td>ตั้ง / ล้างหนึ่งช่อง</td>
+<td>อ่านหนึ่งช่อง</td>
+<td>transpose = สะท้อนเมทริกซ์</td>
+</tr>
+<tr>
+<td>2</td>
+<td>d57_q1_sparse</td>
+<td><code>vector&lt;set&lt;int&gt;&gt; outgoing</code></td>
+<td><code>insert</code> / <code>erase</code></td>
+<td><code>count</code></td>
+<td>เดินผ่านทุกเส้นที่เก็บครั้งเดียว</td>
+</tr>
+<tr>
+<td>3</td>
+<td>a65_q0_degrees</td>
+<td>ไม่มี: อ่านเมทริกซ์ทีละแถว</td>
+<td></td>
+<td>degree = จำนวน <code>'1'</code> ในแถว</td>
+<td>นับโหนดตาม degree</td>
+</tr>
+</tbody>
+</table>
+<h2 id="th-s5"><span class="sn">5</span>ไล่ทีละข้อ</h2>
+<div class="probhead" id="th-d57_q1_dense"><span class="stepn">1</span><div class="pbody"><div class="pidline"><code>d57_q1_dense</code> <span class="stars">★☆☆</span></div><h3>Dense Graph (กราฟแบบเมทริกซ์)</h3><div class="pkey">เมื่อมีเส้นได้ถึง n² เส้น ให้เก็บกราฟเป็นตาราง boolean ขนาด n × n เส้นหนึ่งเส้นคือช่องหนึ่งช่อง การเพิ่ม ลบ และถามจึงเป็นการอ่านหรือเขียนครั้งเดียว เส้นซ้ำเกิดไม่ได้ และ transpose คือเมทริกซ์ที่สะท้อนตามแนวทแยง</div><a class="full" href="d57_q1_dense.html">หน้าเต็ม: วิธีคิด + ภาพจำลองทีละขั้น →</a></div></div>
+<p><strong>เมทริกซ์</strong> ทุกเส้นที่เป็นไปได้มีช่องของตัวเอง การเพิ่ม ลบ และถามจึงเป็นการเขียนหรืออ่านครั้งเดียว และไม่มีทางซ้ำ transpose คือการสะท้อนเมทริกซ์: เส้น from → to กลายเป็น to → from</p>
+<ul>
+<li><span class="slot z1">1</span> <code>hasEdge[a][b]</code></li>
+<li><span class="slot z2">2</span> <code>AddEdge</code> / <code>RemoveEdge</code>: กำหนดค่าครั้งเดียว</li>
+<li><span class="slot z3">3</span> <code>DoesEdgeExist</code>: อ่านครั้งเดียว</li>
+<li><span class="slot z4">4</span> <code>Transpose</code>: ทุกช่องครั้งเดียว O(n²)</li>
+</ul>
+<div class="codebox"><div class="cbar"><span>d57_q1_dense / densegraph.h</span><span class="sp"></span><a href="code/d57_q1_dense__densegraph.h" download>⬇ .cpp</a><button data-copy="code206">Copy</button></div><pre class="hl"><code id="code206" hidden>#ifndef __DENSE_GRAPH_H__
+#define __DENSE_GRAPH_H__
+
+#include &lt;vector&gt;
+using namespace std;
+
+// Adjacency matrix: hasEdge[a][b] is true when the edge a -&gt; b exists.
+// Every query and update is O(1); the matrix costs n * n bits.
+class DenseGraph {
+public:
+    DenseGraph() : DenseGraph(3) {}
+
+    DenseGraph(int n_in) : n(n_in), hasEdge(n_in, vector&lt;bool&gt;(n_in, false)) {}
+
+    DenseGraph(const DenseGraph&amp; G) : n(G.n), hasEdge(G.hasEdge) {}
+
+    void AddEdge(int a, int b) {
+        hasEdge[a][b] = true;     // adding an existing edge changes nothing
+    }
+
+    void RemoveEdge(int a, int b) {
+        hasEdge[a][b] = false;    // removing a missing edge changes nothing
+    }
+
+    bool DoesEdgeExist(int a, int b) const {
+        return hasEdge[a][b];
+    }
+
+    DenseGraph Transpose() const {
+        DenseGraph transposed(n);
+        // from = 0..n-1, to = 0..n-1 (both upward): visit every cell once,
+        // the edge from -&gt; to becomes to -&gt; from (the matrix is mirrored)
+        for (int from = 0; from &lt; n; from++)
+            for (int to = 0; to &lt; n; to++)
+                if (hasEdge[from][to]) transposed.hasEdge[to][from] = true;
+        return transposed;
+    }
+
+protected:
+    int n;
+    vector&lt;vector&lt;bool&gt;&gt; hasEdge;
+};
+#endif // __DENSE_GRAPH_H__
+</code><span class="ln"><span class="cp">#</span><span class="cp">ifndef __DENSE_GRAPH_H__</span></span><span class="ln"><span class="cp">#</span><span class="cp">define __DENSE_GRAPH_H__</span></span><span class="ln"></span><span class="ln"><span class="cp">#</span><span class="cp">include</span><span class="w"> </span><span class="cpf">&lt;vector&gt;</span></span><span class="ln"><span class="k">using</span><span class="w"> </span><span class="k">namespace</span><span class="w"> </span><span class="nn">std</span><span class="p">;</span></span><span class="ln"></span><span class="ln sl z1"><span class="c1">// Adjacency matrix: hasEdge[a][b] is true when the edge a -&gt; b exists.</span><span class="sbadge z1">1</span></span><span class="ln sl z1"><span class="c1">// Every query and update is O(1); the matrix costs n * n bits.</span></span><span class="ln sl z1"><span class="k">class</span><span class="w"> </span><span class="nc">DenseGraph</span><span class="w"> </span><span class="p">{</span></span><span class="ln"><span class="k">public</span><span class="o">:</span></span><span class="ln"><span class="w">    </span><span class="n">DenseGraph</span><span class="p">(</span><span class="p">)</span><span class="w"> </span><span class="o">:</span><span class="w"> </span><span class="n">DenseGraph</span><span class="p">(</span><span class="mi">3</span><span class="p">)</span><span class="w"> </span><span class="p">{</span><span class="p">}</span></span><span class="ln"></span><span class="ln sl z1"><span class="w">    </span><span class="n">DenseGraph</span><span class="p">(</span><span class="kt">int</span><span class="w"> </span><span class="n">n_in</span><span class="p">)</span><span class="w"> </span><span class="o">:</span><span class="w"> </span><span class="n">n</span><span class="p">(</span><span class="n">n_in</span><span class="p">)</span><span class="p">,</span><span class="w"> </span><span class="n">hasEdge</span><span class="p">(</span><span class="n">n_in</span><span class="p">,</span><span class="w"> </span><span class="n">vector</span><span class="o">&lt;</span><span class="kt">bool</span><span class="o">&gt;</span><span class="p">(</span><span class="n">n_in</span><span class="p">,</span><span class="w"> </span><span class="nb">false</span><span class="p">)</span><span class="p">)</span><span class="w"> </span><span class="p">{</span><span class="p">}</span><span class="sbadge z1">1</span></span><span class="ln"></span><span class="ln"><span class="w">    </span><span class="n">DenseGraph</span><span class="p">(</span><span class="k">const</span><span class="w"> </span><span class="n">DenseGraph</span><span class="o">&amp;</span><span class="w"> </span><span class="n">G</span><span class="p">)</span><span class="w"> </span><span class="o">:</span><span class="w"> </span><span class="n">n</span><span class="p">(</span><span class="n">G</span><span class="p">.</span><span class="n">n</span><span class="p">)</span><span class="p">,</span><span class="w"> </span><span class="n">hasEdge</span><span class="p">(</span><span class="n">G</span><span class="p">.</span><span class="n">hasEdge</span><span class="p">)</span><span class="w"> </span><span class="p">{</span><span class="p">}</span></span><span class="ln"></span><span class="ln sl z2"><span class="w">    </span><span class="kt">void</span><span class="w"> </span><span class="n">AddEdge</span><span class="p">(</span><span class="kt">int</span><span class="w"> </span><span class="n">a</span><span class="p">,</span><span class="w"> </span><span class="kt">int</span><span class="w"> </span><span class="n">b</span><span class="p">)</span><span class="w"> </span><span class="p">{</span><span class="sbadge z2">2</span></span><span class="ln sl z2"><span class="w">        </span><span class="n">hasEdge</span><span class="p">[</span><span class="n">a</span><span class="p">]</span><span class="p">[</span><span class="n">b</span><span class="p">]</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="nb">true</span><span class="p">;</span><span class="w">     </span><span class="c1">// adding an existing edge changes nothing</span></span><span class="ln sl z2"><span class="w">    </span><span class="p">}</span></span><span class="ln sl z2"></span><span class="ln sl z2"><span class="w">    </span><span class="kt">void</span><span class="w"> </span><span class="n">RemoveEdge</span><span class="p">(</span><span class="kt">int</span><span class="w"> </span><span class="n">a</span><span class="p">,</span><span class="w"> </span><span class="kt">int</span><span class="w"> </span><span class="n">b</span><span class="p">)</span><span class="w"> </span><span class="p">{</span></span><span class="ln sl z2"><span class="w">        </span><span class="n">hasEdge</span><span class="p">[</span><span class="n">a</span><span class="p">]</span><span class="p">[</span><span class="n">b</span><span class="p">]</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="nb">false</span><span class="p">;</span><span class="w">    </span><span class="c1">// removing a missing edge changes nothing</span></span><span class="ln sl z2"><span class="w">    </span><span class="p">}</span></span><span class="ln"></span><span class="ln sl z3"><span class="w">    </span><span class="kt">bool</span><span class="w"> </span><span class="n">DoesEdgeExist</span><span class="p">(</span><span class="kt">int</span><span class="w"> </span><span class="n">a</span><span class="p">,</span><span class="w"> </span><span class="kt">int</span><span class="w"> </span><span class="n">b</span><span class="p">)</span><span class="w"> </span><span class="k">const</span><span class="w"> </span><span class="p">{</span><span class="sbadge z3">3</span></span><span class="ln sl z3"><span class="w">        </span><span class="k">return</span><span class="w"> </span><span class="n">hasEdge</span><span class="p">[</span><span class="n">a</span><span class="p">]</span><span class="p">[</span><span class="n">b</span><span class="p">]</span><span class="p">;</span></span><span class="ln sl z3"><span class="w">    </span><span class="p">}</span></span><span class="ln"></span><span class="ln sl z4"><span class="w">    </span><span class="n">DenseGraph</span><span class="w"> </span><span class="n">Transpose</span><span class="p">(</span><span class="p">)</span><span class="w"> </span><span class="k">const</span><span class="w"> </span><span class="p">{</span><span class="sbadge z4">4</span></span><span class="ln sl z4"><span class="w">        </span><span class="n">DenseGraph</span><span class="w"> </span><span class="nf">transposed</span><span class="p">(</span><span class="n">n</span><span class="p">)</span><span class="p">;</span></span><span class="ln sl z4"><span class="w">        </span><span class="c1">// from = 0..n-1, to = 0..n-1 (both upward): visit every cell once,</span></span><span class="ln sl z4"><span class="w">        </span><span class="c1">// the edge from -&gt; to becomes to -&gt; from (the matrix is mirrored)</span></span><span class="ln sl z4"><span class="w">        </span><span class="k">for</span><span class="w"> </span><span class="p">(</span><span class="kt">int</span><span class="w"> </span><span class="n">from</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mi">0</span><span class="p">;</span><span class="w"> </span><span class="n">from</span><span class="w"> </span><span class="o">&lt;</span><span class="w"> </span><span class="n">n</span><span class="p">;</span><span class="w"> </span><span class="n">from</span><span class="o">+</span><span class="o">+</span><span class="p">)</span></span><span class="ln sl z4"><span class="w">            </span><span class="k">for</span><span class="w"> </span><span class="p">(</span><span class="kt">int</span><span class="w"> </span><span class="n">to</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mi">0</span><span class="p">;</span><span class="w"> </span><span class="n">to</span><span class="w"> </span><span class="o">&lt;</span><span class="w"> </span><span class="n">n</span><span class="p">;</span><span class="w"> </span><span class="n">to</span><span class="o">+</span><span class="o">+</span><span class="p">)</span></span><span class="ln sl z4"><span class="w">                </span><span class="k">if</span><span class="w"> </span><span class="p">(</span><span class="n">hasEdge</span><span class="p">[</span><span class="n">from</span><span class="p">]</span><span class="p">[</span><span class="n">to</span><span class="p">]</span><span class="p">)</span><span class="w"> </span><span class="n">transposed</span><span class="p">.</span><span class="n">hasEdge</span><span class="p">[</span><span class="n">to</span><span class="p">]</span><span class="p">[</span><span class="n">from</span><span class="p">]</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="nb">true</span><span class="p">;</span></span><span class="ln sl z4"><span class="w">        </span><span class="k">return</span><span class="w"> </span><span class="n">transposed</span><span class="p">;</span></span><span class="ln sl z4"><span class="w">    </span><span class="p">}</span></span><span class="ln"></span><span class="ln sl z1"><span class="k">protected</span><span class="o">:</span><span class="sbadge z1">1</span></span><span class="ln sl z1"><span class="w">    </span><span class="kt">int</span><span class="w"> </span><span class="n">n</span><span class="p">;</span></span><span class="ln sl z1"><span class="w">    </span><span class="n">vector</span><span class="o">&lt;</span><span class="n">vector</span><span class="o">&lt;</span><span class="kt">bool</span><span class="o">&gt;</span><span class="o">&gt;</span><span class="w"> </span><span class="n">hasEdge</span><span class="p">;</span></span><span class="ln"><span class="p">}</span><span class="p">;</span></span><span class="ln"><span class="cp">#</span><span class="cp">endif </span><span class="c1">// __DENSE_GRAPH_H__</span></span></pre></div>
+<div class="probhead" id="th-d57_q1_sparse"><span class="stepn">2</span><div class="pbody"><div class="pidline"><code>d57_q1_sparse</code> <span class="stars">★★☆</span></div><h3>Sparse Graph (กราฟแบบรายการประชิด)</h3><div class="pkey">n มีได้ถึง 100 000 เมทริกซ์ n × n จึงเป็นไปไม่ได้ ให้เก็บแค่เส้นที่มีอยู่จริง เซตของเพื่อนบ้านขาออกหนึ่งเซตต่อหนึ่งจุดใช้หน่วยความจำ O(n + |E|) กันเส้นซ้ำได้เอง และตอบ &quot;มี a → b ไหม&quot; ใน O(log degree)</div><a class="full" href="d57_q1_sparse.html">หน้าเต็ม: วิธีคิด + ภาพจำลองทีละขั้น →</a></div></div>
+<p><strong>ใหม่: เก็บเฉพาะเส้นที่มีจริง</strong> เมื่อ n ถึง 100 000 เมทริกซ์เป็นไปไม่ได้ <code>set</code> ของเพื่อนบ้านขาออกหนึ่งชุดต่อจุดใช้หน่วยความจำ O(n + m) ไม่รับค่าซ้ำเอง และตอบคำถามใน O(log degree) ใน <code>Transpose</code> ค่า <code>from</code> โตขึ้นอย่างเดียว การแทรกที่ <code>end()</code> จึงเฉลี่ย O(1)</p>
+<ul>
+<li><span class="slot z1">1</span> <code>vector&lt;set&lt;int&gt;&gt; outgoing</code></li>
+<li><span class="slot z2">2</span> <code>insert</code> / <code>erase</code> (ไม่ทำอะไรเมื่อไม่จำเป็น)</li>
+<li><span class="slot z3">3</span> <code>count(b) &gt; 0</code></li>
+<li><span class="slot z4">4</span> ทุกเส้นที่เก็บครั้งเดียว กลับทิศ พร้อม hint <code>end()</code></li>
+</ul>
+<div class="codebox"><div class="cbar"><span>d57_q1_sparse / sparsegraph.h</span><span class="sp"></span><a href="code/d57_q1_sparse__sparsegraph.h" download>⬇ .cpp</a><button data-copy="code207">Copy</button></div><pre class="hl"><code id="code207" hidden>#ifndef __SPARSE_GRAPH_H__
+#define __SPARSE_GRAPH_H__
+
+#include &lt;vector&gt;
+#include &lt;set&gt;
+using namespace std;
+
+// Adjacency &quot;lists&quot; kept as sets: outgoing[a] holds every b with an edge a -&gt; b.
+// Memory is O(n + |E|); a set gives O(log degree) add / remove / lookup
+// and ignores duplicates for free.
+class SparseGraph {
+public:
+    SparseGraph() : SparseGraph(3) {}
+
+    SparseGraph(int n_in) : n(n_in), outgoing(n_in) {}
+
+    SparseGraph(const SparseGraph&amp; G) : n(G.n), outgoing(G.outgoing) {}
+
+    void AddEdge(int a, int b) {
+        outgoing[a].insert(b);    // already there -&gt; insert does nothing
+    }
+
+    void RemoveEdge(int a, int b) {
+        outgoing[a].erase(b);     // not there -&gt; erase does nothing
+    }
+
+    bool DoesEdgeExist(int a, int b) const {
+        return outgoing[a].count(b) &gt; 0;
+    }
+
+    SparseGraph Transpose() const {
+        SparseGraph transposed(n);
+        // from = 0..n-1 (upward), then each stored neighbour: every edge is
+        // visited exactly once and stored reversed. Because &quot;from&quot; only grows,
+        // it is always the largest value in transposed.outgoing[to], so the
+        // hint end() makes each insert amortized O(1): O(n + |E|) in total.
+        for (int from = 0; from &lt; n; from++)
+            for (int to : outgoing[from])
+                transposed.outgoing[to].insert(transposed.outgoing[to].end(), from);
+        return transposed;
+    }
+
+protected:
+    int n;
+    vector&lt;set&lt;int&gt;&gt; outgoing;
+};
+#endif // __SPARSE_GRAPH_H__
+</code><span class="ln"><span class="cp">#</span><span class="cp">ifndef __SPARSE_GRAPH_H__</span></span><span class="ln"><span class="cp">#</span><span class="cp">define __SPARSE_GRAPH_H__</span></span><span class="ln"></span><span class="ln"><span class="cp">#</span><span class="cp">include</span><span class="w"> </span><span class="cpf">&lt;vector&gt;</span></span><span class="ln"><span class="cp">#</span><span class="cp">include</span><span class="w"> </span><span class="cpf">&lt;set&gt;</span></span><span class="ln"><span class="k">using</span><span class="w"> </span><span class="k">namespace</span><span class="w"> </span><span class="nn">std</span><span class="p">;</span></span><span class="ln"></span><span class="ln sl z1"><span class="c1">// Adjacency &quot;lists&quot; kept as sets: outgoing[a] holds every b with an edge a -&gt; b.</span><span class="sbadge z1">1</span></span><span class="ln sl z1"><span class="c1">// Memory is O(n + |E|); a set gives O(log degree) add / remove / lookup</span></span><span class="ln sl z1"><span class="c1">// and ignores duplicates for free.</span></span><span class="ln sl z1"><span class="k">class</span><span class="w"> </span><span class="nc">SparseGraph</span><span class="w"> </span><span class="p">{</span></span><span class="ln"><span class="k">public</span><span class="o">:</span></span><span class="ln"><span class="w">    </span><span class="n">SparseGraph</span><span class="p">(</span><span class="p">)</span><span class="w"> </span><span class="o">:</span><span class="w"> </span><span class="n">SparseGraph</span><span class="p">(</span><span class="mi">3</span><span class="p">)</span><span class="w"> </span><span class="p">{</span><span class="p">}</span></span><span class="ln"></span><span class="ln sl z1"><span class="w">    </span><span class="n">SparseGraph</span><span class="p">(</span><span class="kt">int</span><span class="w"> </span><span class="n">n_in</span><span class="p">)</span><span class="w"> </span><span class="o">:</span><span class="w"> </span><span class="n">n</span><span class="p">(</span><span class="n">n_in</span><span class="p">)</span><span class="p">,</span><span class="w"> </span><span class="n">outgoing</span><span class="p">(</span><span class="n">n_in</span><span class="p">)</span><span class="w"> </span><span class="p">{</span><span class="p">}</span><span class="sbadge z1">1</span></span><span class="ln"></span><span class="ln"><span class="w">    </span><span class="n">SparseGraph</span><span class="p">(</span><span class="k">const</span><span class="w"> </span><span class="n">SparseGraph</span><span class="o">&amp;</span><span class="w"> </span><span class="n">G</span><span class="p">)</span><span class="w"> </span><span class="o">:</span><span class="w"> </span><span class="n">n</span><span class="p">(</span><span class="n">G</span><span class="p">.</span><span class="n">n</span><span class="p">)</span><span class="p">,</span><span class="w"> </span><span class="n">outgoing</span><span class="p">(</span><span class="n">G</span><span class="p">.</span><span class="n">outgoing</span><span class="p">)</span><span class="w"> </span><span class="p">{</span><span class="p">}</span></span><span class="ln"></span><span class="ln sl z2"><span class="w">    </span><span class="kt">void</span><span class="w"> </span><span class="n">AddEdge</span><span class="p">(</span><span class="kt">int</span><span class="w"> </span><span class="n">a</span><span class="p">,</span><span class="w"> </span><span class="kt">int</span><span class="w"> </span><span class="n">b</span><span class="p">)</span><span class="w"> </span><span class="p">{</span><span class="sbadge z2">2</span></span><span class="ln sl z2"><span class="w">        </span><span class="n">outgoing</span><span class="p">[</span><span class="n">a</span><span class="p">]</span><span class="p">.</span><span class="n">insert</span><span class="p">(</span><span class="n">b</span><span class="p">)</span><span class="p">;</span><span class="w">    </span><span class="c1">// already there -&gt; insert does nothing</span></span><span class="ln sl z2"><span class="w">    </span><span class="p">}</span></span><span class="ln sl z2"></span><span class="ln sl z2"><span class="w">    </span><span class="kt">void</span><span class="w"> </span><span class="n">RemoveEdge</span><span class="p">(</span><span class="kt">int</span><span class="w"> </span><span class="n">a</span><span class="p">,</span><span class="w"> </span><span class="kt">int</span><span class="w"> </span><span class="n">b</span><span class="p">)</span><span class="w"> </span><span class="p">{</span></span><span class="ln sl z2"><span class="w">        </span><span class="n">outgoing</span><span class="p">[</span><span class="n">a</span><span class="p">]</span><span class="p">.</span><span class="n">erase</span><span class="p">(</span><span class="n">b</span><span class="p">)</span><span class="p">;</span><span class="w">     </span><span class="c1">// not there -&gt; erase does nothing</span></span><span class="ln sl z2"><span class="w">    </span><span class="p">}</span></span><span class="ln"></span><span class="ln sl z3"><span class="w">    </span><span class="kt">bool</span><span class="w"> </span><span class="n">DoesEdgeExist</span><span class="p">(</span><span class="kt">int</span><span class="w"> </span><span class="n">a</span><span class="p">,</span><span class="w"> </span><span class="kt">int</span><span class="w"> </span><span class="n">b</span><span class="p">)</span><span class="w"> </span><span class="k">const</span><span class="w"> </span><span class="p">{</span><span class="sbadge z3">3</span></span><span class="ln sl z3"><span class="w">        </span><span class="k">return</span><span class="w"> </span><span class="n">outgoing</span><span class="p">[</span><span class="n">a</span><span class="p">]</span><span class="p">.</span><span class="n">count</span><span class="p">(</span><span class="n">b</span><span class="p">)</span><span class="w"> </span><span class="o">&gt;</span><span class="w"> </span><span class="mi">0</span><span class="p">;</span></span><span class="ln sl z3"><span class="w">    </span><span class="p">}</span></span><span class="ln"></span><span class="ln sl z4"><span class="w">    </span><span class="n">SparseGraph</span><span class="w"> </span><span class="n">Transpose</span><span class="p">(</span><span class="p">)</span><span class="w"> </span><span class="k">const</span><span class="w"> </span><span class="p">{</span><span class="sbadge z4">4</span></span><span class="ln sl z4"><span class="w">        </span><span class="n">SparseGraph</span><span class="w"> </span><span class="nf">transposed</span><span class="p">(</span><span class="n">n</span><span class="p">)</span><span class="p">;</span></span><span class="ln sl z4"><span class="w">        </span><span class="c1">// from = 0..n-1 (upward), then each stored neighbour: every edge is</span></span><span class="ln sl z4"><span class="w">        </span><span class="c1">// visited exactly once and stored reversed. Because &quot;from&quot; only grows,</span></span><span class="ln sl z4"><span class="w">        </span><span class="c1">// it is always the largest value in transposed.outgoing[to], so the</span></span><span class="ln sl z4"><span class="w">        </span><span class="c1">// hint end() makes each insert amortized O(1): O(n + |E|) in total.</span></span><span class="ln sl z4"><span class="w">        </span><span class="k">for</span><span class="w"> </span><span class="p">(</span><span class="kt">int</span><span class="w"> </span><span class="n">from</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mi">0</span><span class="p">;</span><span class="w"> </span><span class="n">from</span><span class="w"> </span><span class="o">&lt;</span><span class="w"> </span><span class="n">n</span><span class="p">;</span><span class="w"> </span><span class="n">from</span><span class="o">+</span><span class="o">+</span><span class="p">)</span></span><span class="ln sl z4"><span class="w">            </span><span class="k">for</span><span class="w"> </span><span class="p">(</span><span class="kt">int</span><span class="w"> </span><span class="n">to</span><span class="w"> </span><span class="o">:</span><span class="w"> </span><span class="n">outgoing</span><span class="p">[</span><span class="n">from</span><span class="p">]</span><span class="p">)</span></span><span class="ln sl z4"><span class="w">                </span><span class="n">transposed</span><span class="p">.</span><span class="n">outgoing</span><span class="p">[</span><span class="n">to</span><span class="p">]</span><span class="p">.</span><span class="n">insert</span><span class="p">(</span><span class="n">transposed</span><span class="p">.</span><span class="n">outgoing</span><span class="p">[</span><span class="n">to</span><span class="p">]</span><span class="p">.</span><span class="n">end</span><span class="p">(</span><span class="p">)</span><span class="p">,</span><span class="w"> </span><span class="n">from</span><span class="p">)</span><span class="p">;</span></span><span class="ln sl z4"><span class="w">        </span><span class="k">return</span><span class="w"> </span><span class="n">transposed</span><span class="p">;</span></span><span class="ln sl z4"><span class="w">    </span><span class="p">}</span></span><span class="ln"></span><span class="ln sl z1"><span class="k">protected</span><span class="o">:</span><span class="sbadge z1">1</span></span><span class="ln sl z1"><span class="w">    </span><span class="kt">int</span><span class="w"> </span><span class="n">n</span><span class="p">;</span></span><span class="ln sl z1"><span class="w">    </span><span class="n">vector</span><span class="o">&lt;</span><span class="n">set</span><span class="o">&lt;</span><span class="kt">int</span><span class="o">&gt;</span><span class="o">&gt;</span><span class="w"> </span><span class="n">outgoing</span><span class="p">;</span></span><span class="ln"><span class="p">}</span><span class="p">;</span></span><span class="ln"><span class="cp">#</span><span class="cp">endif </span><span class="c1">// __SPARSE_GRAPH_H__</span></span></pre></div>
+<div class="probhead" id="th-a65_q0_degrees"><span class="stepn">3</span><div class="pbody"><div class="pidline"><code>a65_q0_degrees</code> <span class="stars">★☆☆</span></div><h3>Degrees (นับปมตาม degree)</h3><div class="pkey">ในเมทริกซ์ประชิดของกราฟไม่มีทิศทาง แถว i คือรายชื่อเพื่อนบ้านของปม i degree(i) จึงเป็นจำนวนเลข 1 ในแถว i จากนั้นนับว่ามีกี่ปมที่มี degree แต่ละค่า 0..k ไม่ต้องเก็บเมทริกซ์ไว้เลย เมื่อ n = 5 000 ต้นทุนจริงคือการอ่าน 25 ล้านช่อง จึงนับตัวอักษร &#x27;1&#x27; ของแต่ละบรรทัด</div><a class="full" href="a65_q0_degrees.html">หน้าเต็ม: วิธีคิด + ภาพจำลองทีละขั้น →</a></div></div>
+<p><strong>ใหม่: ไม่จำเป็นต้องเก็บกราฟเสมอไป</strong> ข้อมูลเข้า<strong>คือ</strong>เมทริกซ์ประชิดอยู่แล้ว และในเมทริกซ์ไม่มีทิศ แถว i คือรายชื่อเพื่อนบ้านของ i degree จึงคือจำนวนตัวอักษร <code>'1'</code> ในแถว i: นับระหว่างอ่าน เก็บแค่ degree n ค่า แล้วนับว่าแต่ละ degree มีกี่โหนด</p>
+<ul>
+<li><span class="slot z1">1</span> <code>degree[node]</code> (ไม่เก็บตัวเมทริกซ์)</li>
+<li><span class="slot z3">3</span> <code>degree[row] = count(line, '1')</code> อ่านแต่ละแถวด้วย <code>getline</code></li>
+<li><span class="slot z4">4</span> <code>nodesWithDegree[d]</code> พิมพ์ d = 0..max</li>
+</ul>
+<div class="codebox"><div class="cbar"><span>a65_q0_degrees / main.cpp</span><span class="sp"></span><a href="code/a65_q0_degrees__main.cpp" download>⬇ .cpp</a><button data-copy="code208">Copy</button></div><pre class="hl"><code id="code208" hidden>#include &lt;iostream&gt;
+#include &lt;string&gt;
+#include &lt;vector&gt;
+#include &lt;algorithm&gt;
+using namespace std;
+
+int main() {
+    ios::sync_with_stdio(false);
+    cin.tie(nullptr);
+
+    int n;
+    cin &gt;&gt; n;
+    string line;
+    getline(cin, line);                    // finish the line that held n
+
+    vector&lt;int&gt; degree(n);
+    int maxDegree = 0;
+    // row = 0..n-1 (top to bottom): row &quot;row&quot; of the matrix lists the
+    // neighbours of node &quot;row&quot;, so its degree is the number of 1s on that line.
+    // Every cell is a single character, so counting &#x27;1&#x27; characters is enough:
+    // no need to parse 25 000 000 integers one by one.
+    for (int row = 0; row &lt; n; row++) {
+        // skip a blank line if the file has one (a matrix row always has digits)
+        do getline(cin, line); while (line.find_first_of(&quot;01&quot;) == string::npos);
+        degree[row] = count(line.begin(), line.end(), &#x27;1&#x27;);
+        maxDegree = max(maxDegree, degree[row]);
+    }
+
+    vector&lt;int&gt; nodesWithDegree(maxDegree + 1, 0);
+    // node = 0..n-1: drop every node into the bucket of its degree
+    for (int node = 0; node &lt; n; node++) nodesWithDegree[degree[node]]++;
+
+    // d = 0..maxDegree (upward): the answer lists the buckets in degree order
+    for (int d = 0; d &lt;= maxDegree; d++) cout &lt;&lt; nodesWithDegree[d] &lt;&lt; (d &lt; maxDegree ? &#x27; &#x27; : &#x27;\n&#x27;);
+}
+</code><span class="ln"><span class="cp">#</span><span class="cp">include</span><span class="w"> </span><span class="cpf">&lt;iostream&gt;</span></span><span class="ln"><span class="cp">#</span><span class="cp">include</span><span class="w"> </span><span class="cpf">&lt;string&gt;</span></span><span class="ln"><span class="cp">#</span><span class="cp">include</span><span class="w"> </span><span class="cpf">&lt;vector&gt;</span></span><span class="ln"><span class="cp">#</span><span class="cp">include</span><span class="w"> </span><span class="cpf">&lt;algorithm&gt;</span></span><span class="ln"><span class="k">using</span><span class="w"> </span><span class="k">namespace</span><span class="w"> </span><span class="nn">std</span><span class="p">;</span></span><span class="ln"></span><span class="ln"><span class="kt">int</span><span class="w"> </span><span class="nf">main</span><span class="p">(</span><span class="p">)</span><span class="w"> </span><span class="p">{</span></span><span class="ln"><span class="w">    </span><span class="n">ios</span><span class="o">:</span><span class="o">:</span><span class="n">sync_with_stdio</span><span class="p">(</span><span class="nb">false</span><span class="p">)</span><span class="p">;</span></span><span class="ln"><span class="w">    </span><span class="n">cin</span><span class="p">.</span><span class="n">tie</span><span class="p">(</span><span class="nb">nullptr</span><span class="p">)</span><span class="p">;</span></span><span class="ln"></span><span class="ln"><span class="w">    </span><span class="kt">int</span><span class="w"> </span><span class="n">n</span><span class="p">;</span></span><span class="ln"><span class="w">    </span><span class="n">cin</span><span class="w"> </span><span class="o">&gt;</span><span class="o">&gt;</span><span class="w"> </span><span class="n">n</span><span class="p">;</span></span><span class="ln"><span class="w">    </span><span class="n">string</span><span class="w"> </span><span class="n">line</span><span class="p">;</span></span><span class="ln"><span class="w">    </span><span class="n">getline</span><span class="p">(</span><span class="n">cin</span><span class="p">,</span><span class="w"> </span><span class="n">line</span><span class="p">)</span><span class="p">;</span><span class="w">                    </span><span class="c1">// finish the line that held n</span></span><span class="ln"></span><span class="ln sl z1"><span class="w">    </span><span class="n">vector</span><span class="o">&lt;</span><span class="kt">int</span><span class="o">&gt;</span><span class="w"> </span><span class="n">degree</span><span class="p">(</span><span class="n">n</span><span class="p">)</span><span class="p">;</span><span class="sbadge z1">1</span></span><span class="ln sl z1"><span class="w">    </span><span class="kt">int</span><span class="w"> </span><span class="n">maxDegree</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mi">0</span><span class="p">;</span></span><span class="ln sl z1"><span class="w">    </span><span class="c1">// row = 0..n-1 (top to bottom): row &quot;row&quot; of the matrix lists the</span></span><span class="ln sl z1"><span class="w">    </span><span class="c1">// neighbours of node &quot;row&quot;, so its degree is the number of 1s on that line.</span></span><span class="ln sl z1"><span class="w">    </span><span class="c1">// Every cell is a single character, so counting &#x27;1&#x27; characters is enough:</span></span><span class="ln sl z1"><span class="w">    </span><span class="c1">// no need to parse 25 000 000 integers one by one.</span></span><span class="ln sl z3"><span class="w">    </span><span class="k">for</span><span class="w"> </span><span class="p">(</span><span class="kt">int</span><span class="w"> </span><span class="n">row</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mi">0</span><span class="p">;</span><span class="w"> </span><span class="n">row</span><span class="w"> </span><span class="o">&lt;</span><span class="w"> </span><span class="n">n</span><span class="p">;</span><span class="w"> </span><span class="n">row</span><span class="o">+</span><span class="o">+</span><span class="p">)</span><span class="w"> </span><span class="p">{</span><span class="sbadge z3">3</span></span><span class="ln sl z3"><span class="w">        </span><span class="c1">// skip a blank line if the file has one (a matrix row always has digits)</span></span><span class="ln sl z3"><span class="w">        </span><span class="k">do</span><span class="w"> </span><span class="n">getline</span><span class="p">(</span><span class="n">cin</span><span class="p">,</span><span class="w"> </span><span class="n">line</span><span class="p">)</span><span class="p">;</span><span class="w"> </span><span class="k">while</span><span class="w"> </span><span class="p">(</span><span class="n">line</span><span class="p">.</span><span class="n">find_first_of</span><span class="p">(</span><span class="s">&quot;</span><span class="s">01</span><span class="s">&quot;</span><span class="p">)</span><span class="w"> </span><span class="o">=</span><span class="o">=</span><span class="w"> </span><span class="n">string</span><span class="o">:</span><span class="o">:</span><span class="n">npos</span><span class="p">)</span><span class="p">;</span></span><span class="ln sl z3"><span class="w">        </span><span class="n">degree</span><span class="p">[</span><span class="n">row</span><span class="p">]</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">count</span><span class="p">(</span><span class="n">line</span><span class="p">.</span><span class="n">begin</span><span class="p">(</span><span class="p">)</span><span class="p">,</span><span class="w"> </span><span class="n">line</span><span class="p">.</span><span class="n">end</span><span class="p">(</span><span class="p">)</span><span class="p">,</span><span class="w"> </span><span class="sc">&#x27;</span><span class="sc">1</span><span class="sc">&#x27;</span><span class="p">)</span><span class="p">;</span></span><span class="ln sl z3"><span class="w">        </span><span class="n">maxDegree</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">max</span><span class="p">(</span><span class="n">maxDegree</span><span class="p">,</span><span class="w"> </span><span class="n">degree</span><span class="p">[</span><span class="n">row</span><span class="p">]</span><span class="p">)</span><span class="p">;</span></span><span class="ln sl z3"><span class="w">    </span><span class="p">}</span></span><span class="ln"></span><span class="ln sl z4"><span class="w">    </span><span class="n">vector</span><span class="o">&lt;</span><span class="kt">int</span><span class="o">&gt;</span><span class="w"> </span><span class="n">nodesWithDegree</span><span class="p">(</span><span class="n">maxDegree</span><span class="w"> </span><span class="o">+</span><span class="w"> </span><span class="mi">1</span><span class="p">,</span><span class="w"> </span><span class="mi">0</span><span class="p">)</span><span class="p">;</span><span class="sbadge z4">4</span></span><span class="ln sl z4"><span class="w">    </span><span class="c1">// node = 0..n-1: drop every node into the bucket of its degree</span></span><span class="ln sl z4"><span class="w">    </span><span class="k">for</span><span class="w"> </span><span class="p">(</span><span class="kt">int</span><span class="w"> </span><span class="n">node</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mi">0</span><span class="p">;</span><span class="w"> </span><span class="n">node</span><span class="w"> </span><span class="o">&lt;</span><span class="w"> </span><span class="n">n</span><span class="p">;</span><span class="w"> </span><span class="n">node</span><span class="o">+</span><span class="o">+</span><span class="p">)</span><span class="w"> </span><span class="n">nodesWithDegree</span><span class="p">[</span><span class="n">degree</span><span class="p">[</span><span class="n">node</span><span class="p">]</span><span class="p">]</span><span class="o">+</span><span class="o">+</span><span class="p">;</span></span><span class="ln sl z4"></span><span class="ln sl z4"><span class="w">    </span><span class="c1">// d = 0..maxDegree (upward): the answer lists the buckets in degree order</span></span><span class="ln sl z4"><span class="w">    </span><span class="k">for</span><span class="w"> </span><span class="p">(</span><span class="kt">int</span><span class="w"> </span><span class="n">d</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mi">0</span><span class="p">;</span><span class="w"> </span><span class="n">d</span><span class="w"> </span><span class="o">&lt;</span><span class="o">=</span><span class="w"> </span><span class="n">maxDegree</span><span class="p">;</span><span class="w"> </span><span class="n">d</span><span class="o">+</span><span class="o">+</span><span class="p">)</span><span class="w"> </span><span class="n">cout</span><span class="w"> </span><span class="o">&lt;</span><span class="o">&lt;</span><span class="w"> </span><span class="n">nodesWithDegree</span><span class="p">[</span><span class="n">d</span><span class="p">]</span><span class="w"> </span><span class="o">&lt;</span><span class="o">&lt;</span><span class="w"> </span><span class="p">(</span><span class="n">d</span><span class="w"> </span><span class="o">&lt;</span><span class="w"> </span><span class="n">maxDegree</span><span class="w"> </span><span class="o">?</span><span class="w"> </span><span class="sc">&#x27;</span><span class="sc"> </span><span class="sc">&#x27;</span><span class="w"> </span><span class="o">:</span><span class="w"> </span><span class="sc">&#x27;</span><span class="sc">\n</span><span class="sc">&#x27;</span><span class="p">)</span><span class="p">;</span></span><span class="ln"><span class="p">}</span></span></pre></div>
+<h2 id="th-s6"><span class="sn">6</span>กับดัก</h2>
+<div class="box warn">
+<div class="bt">ความผิดพลาดที่ทำให้เสียคะแนน</div>
+<ul>
+<li><strong>ใช้เมทริกซ์เมื่อ n ใหญ่</strong> boolean 10⁵ × 10⁵ เกิน 1 GB</li>
+<li><strong>เก็บเส้นไม่มีทิศครั้งเดียว</strong> การท่องกราฟจะไป a → b ได้แต่กลับไม่ได้</li>
+<li><strong><code>vector&lt;bool&gt;</code> กับ <code>vector&lt;char&gt;</code></strong> <code>vector&lt;bool&gt;</code> ประหยัดหน่วยความจำ (เป็นบิต) แต่เข้าถึงช้ากว่า ขนาดในโจทย์เหล่านี้ใช้ได้ทั้งคู่</li>
+<li><strong>อ่านตัวเลข 25 ล้านตัวด้วย <code>cin &gt;&gt; int</code></strong> สำหรับเมทริกซ์ 0/1 ให้อ่านทั้งบรรทัดแล้วนับตัวอักษร</li>
+</ul>
+</div></div>
+<div class="pn"><a class="pv" href="alg-dp-states.html"><small><span class="en">← previous algorithm</span><span class="th">← อัลกอริทึมก่อนหน้า</span></small><span class="en">DP IV: designing the state</span><span class="th">DP ภาค 4: การออกแบบสถานะ</span></a><a class="nx" href="alg-bfs.html"><small><span class="en">next algorithm →</span><span class="th">อัลกอริทึมถัดไป →</span></small><span class="en">Breadth-first search (BFS)</span><span class="th">การค้นหาตามแนวกว้าง (BFS)</span></a></div>
+
+</div></main>
+</div>
+<script src="assets/site.js"></script>
+</body>
+</html>

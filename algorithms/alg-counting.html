@@ -1,0 +1,908 @@
+<!DOCTYPE html>
+<html lang="en" data-lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Counting, hashing &amp; sorting · Algorithm Patterns · How &amp; Solution</title>
+<link rel="stylesheet" href="assets/site.css">
+<script>(function(){try{var l=localStorage.getItem('alg-lang'),t=localStorage.getItem('alg-theme');var h=document.documentElement;if(l)h.dataset.lang=l;h.dataset.theme=t||'light';}catch(e){}})();</script>
+<style>:root{--chc:#c2185b}</style>
+</head>
+<body>
+<header class="top">
+  <button id="menuBtn" aria-label="menu">☰</button>
+  <a class="brand" href="index.html"><span class="logo">A</span><span><span class="en">Algorithm Patterns · How &amp; Solution</span><span class="th">รูปแบบอัลกอริทึม · วิธีคิดและโค้ดเฉลย</span></span></a>
+  <span class="sp"></span>
+  <a class="btn" href="../index.html"><span class="en">Course home</span><span class="th">หน้าหลักคอร์ส</span></a>
+  <span class="seg"><button data-setlang="en">EN</button><button data-setlang="th">ไทย</button></span>
+  <button id="themeBtn" title="dark / light">◐</button>
+</header>
+<div class="wrap">
+<nav class="side"><input id="search" class="search" placeholder="Search problems… / ค้นหา…">
+<ul><li><a href="index.html" class=""><span class="en">🏠 Home: all algorithms</span><span class="th">🏠 หน้าแรก: อัลกอริทึมทั้งหมด</span></a></li></ul>
+<div class="fam"><span class="en">Searching</span><span class="th">การค้นหา</span></div>
+<details class="alg" style="--chc:#c2185b"><summary><span class="num">01</span><a href="alg-binary-search.html" class=""><span class="en">Binary search</span><span class="th">การค้นหาแบบทวิภาค (Binary search)</span></a></summary><ul>
+<li><a class="" href="ex01e3.html"><span class="k">1</span><span class="pid">ex01e3</span></a></li>
+<li><a class="" href="ex02e3_bs.html"><span class="k">2</span><span class="pid">ex02e3_bs</span></a></li>
+<li><a class="" href="d61_q1_ordered_set.html"><span class="k">3</span><span class="pid">d61_q1_ordered_set</span></a></li>
+<li><a class="" href="d63_q1b_interval_count.html"><span class="k">4</span><span class="pid">d63_q1b_interval_count</span></a></li>
+<li><a class="" href="d63_q1a_hiatus.html"><span class="k">5</span><span class="pid">d63_q1a_hiatus</span></a></li>
+<li><a class="" href="da68_m_count_value.html"><span class="k">6</span><span class="pid">da68_m_count_value</span></a></li>
+<li><a class="" href="da67_m_chocolate_truffle.html"><span class="k">7</span><span class="pid">da67_m_chocolate_truffle</span></a></li>
+<li><a class="" href="ex01m3.html"><span class="k">8</span><span class="pid">ex01m3</span></a></li>
+</ul></details>
+<details class="alg" style="--chc:#1d4ed8"><summary><span class="num">02</span><a href="alg-prefix-sums.html" class=""><span class="en">Prefix sums</span><span class="th">ผลรวมสะสม (Prefix sums)</span></a></summary><ul>
+<li><a class="" href="a64_q1_lawn_mowing.html"><span class="k">1</span><span class="pid">a64_q1_lawn_mowing</span></a></li>
+<li><a class="" href="d65_q1c_ice_cream.html"><span class="k">2</span><span class="pid">d65_q1c_ice_cream</span></a></li>
+<li><a class="" href="a65_q2a_huge_array.html"><span class="k">3</span><span class="pid">a65_q2a_huge_array</span></a></li>
+</ul></details>
+<div class="fam"><span class="en">Counting &amp; scanning</span><span class="th">การนับและการกวาด</span></div>
+<details class="alg" style="--chc:#c2185b" open><summary><span class="num">03</span><a href="alg-counting.html" class="on"><span class="en">Counting, hashing &amp; sorting</span><span class="th">การนับ แฮช และการเรียง</span></a></summary><ul>
+<li><a class="" href="ex00e3.html"><span class="k">1</span><span class="pid">ex00e3</span></a></li>
+<li><a class="" href="d62_q1a_vote.html"><span class="k">2</span><span class="pid">d62_q1a_vote</span></a></li>
+<li><a class="" href="d62_q1b_grandfather.html"><span class="k">3</span><span class="pid">d62_q1b_grandfather</span></a></li>
+<li><a class="" href="ex04m1_sort.html"><span class="k">4</span><span class="pid">ex04m1_sort</span></a></li>
+<li><a class="" href="a66_q2a_insertion_count.html"><span class="k">5</span><span class="pid">a66_q2a_insertion_count</span></a></li>
+</ul></details>
+<details class="alg" style="--chc:#1d4ed8"><summary><span class="num">04</span><a href="alg-one-pass.html" class=""><span class="en">One-pass scans: two pointers, sweep &amp; Kadane</span><span class="th">กวาดรอบเดียว: two pointers, sweep และ Kadane</span></a></summary><ul>
+<li><a class="" href="d57_q3_zuma.html"><span class="k">1</span><span class="pid">d57_q3_zuma</span></a></li>
+<li><a class="" href="a60b_q1_diagsum.html"><span class="k">2</span><span class="pid">a60b_q1_diagsum</span></a></li>
+<li><a class="" href="da68_m2_interesting_events.html"><span class="k">3</span><span class="pid">da68_m2_interesting_events</span></a></li>
+<li><a class="" href="da66_m1_line_monopoly.html"><span class="k">4</span><span class="pid">da66_m1_line_monopoly</span></a></li>
+</ul></details>
+<div class="fam"><span class="en">Backtracking</span><span class="th">การย้อนรอย (Backtracking)</span></div>
+<details class="alg" style="--chc:#c2185b"><summary><span class="num">05</span><a href="alg-backtracking-generate.html" class=""><span class="en">Backtracking I: generating sequences</span><span class="th">Backtracking ภาค 1: สร้างลำดับทุกแบบ</span></a></summary><ul>
+<li><a class="" href="ex00e5.html"><span class="k">1</span><span class="pid">ex00e5</span></a></li>
+<li><a class="" href="ex00e4.html"><span class="k">2</span><span class="pid">ex00e4</span></a></li>
+<li><a class="" href="da67_f_abc_permutation.html"><span class="k">3</span><span class="pid">da67_f_abc_permutation</span></a></li>
+<li><a class="" href="da68_f_abcd_permutation.html"><span class="k">4</span><span class="pid">da68_f_abcd_permutation</span></a></li>
+<li><a class="" href="69_AG1.html"><span class="k">5</span><span class="pid">69_AG1</span></a></li>
+<li><a class="" href="a64_q1_permu_before.html"><span class="k">6</span><span class="pid">a64_q1_permu_before</span></a></li>
+<li><a class="" href="ex07e1_nqueen.html"><span class="k">7</span><span class="pid">ex07e1_nqueen</span></a></li>
+</ul></details>
+<details class="alg" style="--chc:#1d4ed8"><summary><span class="num">06</span><a href="alg-branch-and-bound.html" class=""><span class="en">Backtracking II: search with pruning</span><span class="th">Backtracking ภาค 2: ค้นหาพร้อมตัดกิ่ง</span></a></summary><ul>
+<li><a class="" href="da66_f1_map_walk.html"><span class="k">1</span><span class="pid">da66_f1_map_walk</span></a></li>
+<li><a class="" href="a64_q4_path_sum.html"><span class="k">2</span><span class="pid">a64_q4_path_sum</span></a></li>
+<li><a class="" href="a66_q1a_day_cover.html"><span class="k">3</span><span class="pid">a66_q1a_day_cover</span></a></li>
+<li><a class="" href="a65_q1_tower_defense.html"><span class="k">4</span><span class="pid">a65_q1_tower_defense</span></a></li>
+<li><a class="" href="ex07e3_coloring.html"><span class="k">5</span><span class="pid">ex07e3_coloring</span></a></li>
+</ul></details>
+<div class="fam"><span class="en">Divide &amp; conquer</span><span class="th">แบ่งแยกและเอาชนะ</span></div>
+<details class="alg" style="--chc:#c2185b"><summary><span class="num">07</span><a href="alg-divide-and-conquer.html" class=""><span class="en">Divide &amp; conquer</span><span class="th">แบ่งแยกและเอาชนะ (Divide &amp; conquer)</span></a></summary><ul>
+<li><a class="" href="a62_q1a_recur.html"><span class="k">1</span><span class="pid">a62_q1a_recur</span></a></li>
+<li><a class="" href="a60_q1_matmod.html"><span class="k">2</span><span class="pid">a60_q1_matmod</span></a></li>
+<li><a class="" href="a62_q1b_virus.html"><span class="k">3</span><span class="pid">a62_q1b_virus</span></a></li>
+<li><a class="" href="a63_q1b_virus2.html"><span class="k">4</span><span class="pid">a63_q1b_virus2</span></a></li>
+<li><a class="" href="da68_f2_remaining_merge.html"><span class="k">5</span><span class="pid">da68_f2_remaining_merge</span></a></li>
+</ul></details>
+<div class="fam"><span class="en">Greedy</span><span class="th">อัลกอริทึมละโมบ</span></div>
+<details class="alg" style="--chc:#1d4ed8"><summary><span class="num">08</span><a href="alg-greedy.html" class=""><span class="en">Greedy</span><span class="th">อัลกอริทึมละโมบ (Greedy)</span></a></summary><ul>
+<li><a class="" href="ex04e1_interval.html"><span class="k">1</span><span class="pid">ex04e1_interval</span></a></li>
+<li><a class="" href="a58_m_p4.html"><span class="k">2</span><span class="pid">a58_m_p4</span></a></li>
+<li><a class="" href="ex04e2_fknapsack.html"><span class="k">3</span><span class="pid">ex04e2_fknapsack</span></a></li>
+<li><a class="" href="a60b_mid_p1_buffet.html"><span class="k">4</span><span class="pid">a60b_mid_p1_buffet</span></a></li>
+<li><a class="" href="da67_m2_dungeon.html"><span class="k">5</span><span class="pid">da67_m2_dungeon</span></a></li>
+<li><a class="" href="da68_f_game_of_trades.html"><span class="k">6</span><span class="pid">da68_f_game_of_trades</span></a></li>
+</ul></details>
+<div class="fam"><span class="en">Dynamic programming</span><span class="th">กำหนดการพลวัต (DP)</span></div>
+<details class="alg" style="--chc:#c2185b"><summary><span class="num">09</span><a href="alg-dp-1d.html" class=""><span class="en">DP I: one-dimensional recurrences</span><span class="th">DP ภาค 1: ความสัมพันธ์เวียนเกิดมิติเดียว</span></a></summary><ul>
+<li><a class="" href="ex02e1_fibo.html"><span class="k">1</span><span class="pid">ex02e1_fibo</span></a></li>
+<li><a class="" href="da66_f1_linear_recurrence.html"><span class="k">2</span><span class="pid">da66_f1_linear_recurrence</span></a></li>
+<li><a class="" href="a62_q1b_chocolate.html"><span class="k">3</span><span class="pid">a62_q1b_chocolate</span></a></li>
+</ul></details>
+<details class="alg" style="--chc:#1d4ed8"><summary><span class="num">10</span><a href="alg-dp-2d.html" class=""><span class="en">DP II: two-dimensional tables</span><span class="th">DP ภาค 2: ตารางสองมิติ</span></a></summary><ul>
+<li><a class="" href="ex02e2_cnk.html"><span class="k">1</span><span class="pid">ex02e2_cnk</span></a></li>
+<li><a class="" href="ex02m1_triangle.html"><span class="k">2</span><span class="pid">ex02m1_triangle</span></a></li>
+<li><a class="" href="ex03e1_lcs.html"><span class="k">3</span><span class="pid">ex03e1_lcs</span></a></li>
+<li><a class="" href="da68_f_hidden_palindrome.html"><span class="k">4</span><span class="pid">da68_f_hidden_palindrome</span></a></li>
+</ul></details>
+<details class="alg" style="--chc:#c2185b"><summary><span class="num">11</span><a href="alg-knapsack.html" class=""><span class="en">DP III: knapsack &amp; subset sums</span><span class="th">DP ภาค 3: knapsack และผลรวมย่อย</span></a></summary><ul>
+<li><a class="" href="da68_f2_zero_one_subset_sum.html"><span class="k">1</span><span class="pid">da68_f2_zero_one_subset_sum</span></a></li>
+<li><a class="" href="da68_f2_sackknap.html"><span class="k">2</span><span class="pid">da68_f2_sackknap</span></a></li>
+<li><a class="" href="ex07e2_iss.html"><span class="k">3</span><span class="pid">ex07e2_iss</span></a></li>
+</ul></details>
+<details class="alg" style="--chc:#1d4ed8"><summary><span class="num">12</span><a href="alg-dp-states.html" class=""><span class="en">DP IV: designing the state</span><span class="th">DP ภาค 4: การออกแบบสถานะ</span></a></summary><ul>
+<li><a class="" href="a64_q2_table_no_11.html"><span class="k">1</span><span class="pid">a64_q2_table_no_11</span></a></li>
+<li><a class="" href="da67_f_one_two_apart.html"><span class="k">2</span><span class="pid">da67_f_one_two_apart</span></a></li>
+<li><a class="" href="69_AG2.html"><span class="k">3</span><span class="pid">69_AG2</span></a></li>
+<li><a class="" href="da66_f2_new_game_plus.html"><span class="k">4</span><span class="pid">da66_f2_new_game_plus</span></a></li>
+<li><a class="" href="da67_f_travelling_tourist.html"><span class="k">5</span><span class="pid">da67_f_travelling_tourist</span></a></li>
+</ul></details>
+<div class="fam"><span class="en">Graphs</span><span class="th">กราฟ</span></div>
+<details class="alg" style="--chc:#c2185b"><summary><span class="num">13</span><a href="alg-graph-storage.html" class=""><span class="en">Storing a graph</span><span class="th">การเก็บกราฟ</span></a></summary><ul>
+<li><a class="" href="d57_q1_dense.html"><span class="k">1</span><span class="pid">d57_q1_dense</span></a></li>
+<li><a class="" href="d57_q1_sparse.html"><span class="k">2</span><span class="pid">d57_q1_sparse</span></a></li>
+<li><a class="" href="a65_q0_degrees.html"><span class="k">3</span><span class="pid">a65_q0_degrees</span></a></li>
+</ul></details>
+<details class="alg" style="--chc:#1d4ed8"><summary><span class="num">14</span><a href="alg-bfs.html" class=""><span class="en">Breadth-first search (BFS)</span><span class="th">การค้นหาตามแนวกว้าง (BFS)</span></a></summary><ul>
+<li><a class="" href="ex05m2_connection.html"><span class="k">1</span><span class="pid">ex05m2_connection</span></a></li>
+<li><a class="" href="da68_f_k_connected_city.html"><span class="k">2</span><span class="pid">da68_f_k_connected_city</span></a></li>
+<li><a class="" href="ex05m1_cycle.html"><span class="k">3</span><span class="pid">ex05m1_cycle</span></a></li>
+<li><a class="" href="a62_q2a_pandemic.html"><span class="k">4</span><span class="pid">a62_q2a_pandemic</span></a></li>
+<li><a class="" href="da67_f_border_extend.html"><span class="k">5</span><span class="pid">da67_f_border_extend</span></a></li>
+<li><a class="" href="da66_f1_sea_bridge.html"><span class="k">6</span><span class="pid">da66_f1_sea_bridge</span></a></li>
+</ul></details>
+<details class="alg" style="--chc:#c2185b"><summary><span class="num">15</span><a href="alg-dfs-components.html" class=""><span class="en">DFS &amp; connected components</span><span class="th">DFS และส่วนประกอบเชื่อมโยง</span></a></summary><ul>
+<li><a class="" href="a60a_q3_component.html"><span class="k">1</span><span class="pid">a60a_q3_component</span></a></li>
+<li><a class="" href="69_AGWARM.html"><span class="k">2</span><span class="pid">69_AGWARM</span></a></li>
+<li><a class="" href="a62_q2a_line_graph.html"><span class="k">3</span><span class="pid">a62_q2a_line_graph</span></a></li>
+<li><a class="" href="da66_f2_grid_loop.html"><span class="k">4</span><span class="pid">da66_f2_grid_loop</span></a></li>
+<li><a class="" href="a59_q3_cycle.html"><span class="k">5</span><span class="pid">a59_q3_cycle</span></a></li>
+</ul></details>
+<details class="alg" style="--chc:#1d4ed8"><summary><span class="num">16</span><a href="alg-dijkstra.html" class=""><span class="en">Dijkstra&#x27;s shortest paths</span><span class="th">เส้นทางสั้นที่สุดแบบ Dijkstra</span></a></summary><ul>
+<li><a class="" href="a61_q2_farthest.html"><span class="k">1</span><span class="pid">a61_q2_farthest</span></a></li>
+<li><a class="" href="da66_f1_buffet_flight.html"><span class="k">2</span><span class="pid">da66_f1_buffet_flight</span></a></li>
+<li><a class="" href="ex06e3_columbia.html"><span class="k">3</span><span class="pid">ex06e3_columbia</span></a></li>
+<li><a class="" href="a58_q3_p3a_hacking.html"><span class="k">4</span><span class="pid">a58_q3_p3a_hacking</span></a></li>
+<li><a class="" href="da68_f2_closed_city.html"><span class="k">5</span><span class="pid">da68_f2_closed_city</span></a></li>
+<li><a class="" href="69_AG4.html"><span class="k">6</span><span class="pid">69_AG4</span></a></li>
+</ul></details>
+<details class="alg" style="--chc:#c2185b"><summary><span class="num">17</span><a href="alg-bellman-floyd.html" class=""><span class="en">Bellman–Ford &amp; Floyd–Warshall</span><span class="th">Bellman–Ford และ Floyd–Warshall</span></a></summary><ul>
+<li><a class="" href="ex06e2_shortest.html"><span class="k">1</span><span class="pid">ex06e2_shortest</span></a></li>
+<li><a class="" href="a64_q3_shortest_start.html"><span class="k">2</span><span class="pid">a64_q3_shortest_start</span></a></li>
+<li><a class="" href="ex06m2_exchange.html"><span class="k">3</span><span class="pid">ex06m2_exchange</span></a></li>
+<li><a class="" href="a65_q3a_expressway.html"><span class="k">4</span><span class="pid">a65_q3a_expressway</span></a></li>
+</ul></details>
+<details class="alg" style="--chc:#1d4ed8"><summary><span class="num">18</span><a href="alg-mst.html" class=""><span class="en">Minimum spanning tree: Prim &amp; Kruskal</span><span class="th">ต้นไม้แผ่ทั่วน้อยสุด: Prim และ Kruskal</span></a></summary><ul>
+<li><a class="" href="ex06e1_cable.html"><span class="k">1</span><span class="pid">ex06e1_cable</span></a></li>
+<li><a class="" href="a60a_q3_xor_road.html"><span class="k">2</span><span class="pid">a60a_q3_xor_road</span></a></li>
+<li><a class="" href="da68_f_internet_provider.html"><span class="k">3</span><span class="pid">da68_f_internet_provider</span></a></li>
+<li><a class="" href="69_AG3.html"><span class="k">4</span><span class="pid">69_AG3</span></a></li>
+</ul></details>
+<div class="fam"><span class="en">By course chapter</span><span class="th">ตามบทของคอร์ส</span></div><ul class="chs">
+<li><a class="" href="ch08.html"><span class="pid">08</span><span class="en">Binary search &amp; prefix sums</span><span class="th">Binary search และผลรวมสะสม</span></a></li>
+<li><a class="" href="ch09.html"><span class="pid">09</span><span class="en">Sorting, hashing &amp; counting</span><span class="th">การเรียง แฮช และการนับ</span></a></li>
+<li><a class="" href="ch10.html"><span class="pid">10</span><span class="en">Sweep, two pointers &amp; Kadane</span><span class="th">Sweep line, two pointers และ Kadane</span></a></li>
+<li><a class="" href="ch11.html"><span class="pid">11</span><span class="en">Recursion &amp; backtracking</span><span class="th">Recursion และ Backtracking</span></a></li>
+<li><a class="" href="ch12.html"><span class="pid">12</span><span class="en">Divide &amp; conquer</span><span class="th">แบ่งแยกและเอาชนะ (Divide &amp; Conquer)</span></a></li>
+<li><a class="" href="ch13.html"><span class="pid">13</span><span class="en">Greedy</span><span class="th">อัลกอริทึมละโมบ (Greedy)</span></a></li>
+<li><a class="" href="ch14.html"><span class="pid">14</span><span class="en">Dynamic programming I</span><span class="th">กำหนดการพลวัต (DP) ภาค 1</span></a></li>
+<li><a class="" href="ch15.html"><span class="pid">15</span><span class="en">Dynamic programming II: states</span><span class="th">DP ภาค 2: การออกแบบสถานะ</span></a></li>
+<li><a class="" href="ch16.html"><span class="pid">16</span><span class="en">Graphs: BFS &amp; DFS</span><span class="th">กราฟ: BFS และ DFS</span></a></li>
+<li><a class="" href="ch17.html"><span class="pid">17</span><span class="en">Shortest paths</span><span class="th">เส้นทางสั้นที่สุด</span></a></li>
+<li><a class="" href="ch18.html"><span class="pid">18</span><span class="en">Minimum spanning tree &amp; DSU</span><span class="th">ต้นไม้แผ่ทั่วน้อยสุด (MST) และ DSU</span></a></li>
+<li><a class="" href="ch19.html"><span class="pid">19</span><span class="en">Mock exam 69</span><span class="th">ข้อสอบเสมือนจริง 69</span></a></li>
+</ul></nav>
+<main><div class="page">
+
+<div class="crumb"><a href="index.html"><span class="en">Home</span><span class="th">หน้าแรก</span></a> › <span class="en">Counting &amp; scanning</span><span class="th">การนับและการกวาด</span></div>
+<div class="phead">
+<div class="pidbig"><span class="en">Algorithm</span><span class="th">อัลกอริทึม</span> 03</div>
+<h1><span class="en">Counting, hashing &amp; sorting</span><span class="th">การนับ แฮช และการเรียง</span></h1>
+<div class="lead"><p class="en">Turn the data into counts (array, hash map or tree) and the question becomes a lookup.</p><p class="th">แปลงข้อมูลให้เป็นจำนวนนับ (อาร์เรย์ แฮชแมป หรือต้นไม้) แล้วคำถามจะเหลือแค่การเปิดดู</p></div>
+<div class="chips"><span class="chip t">5 <span class="en">problems</span><span class="th">ข้อ</span></span><span class="chip cx">O(n) with an array or hash map, O(n log n) with a tree</span></div>
+<h4 class="lh"><span class="en">The ladder: problems in the order they are mapped below</span><span class="th">บันได: โจทย์เรียงตามลำดับที่จะไล่ด้านล่าง</span></h4>
+<div class="ladder en"><a href="#en-ex00e3"><span class="stepn">1</span><span class="lt"><code>ex00e3</code><span>Check Mapping</span></span></a><a href="#en-d62_q1a_vote"><span class="stepn">2</span><span class="lt"><code>d62_q1a_vote</code><span>Election Winner</span></span></a><a href="#en-d62_q1b_grandfather"><span class="stepn">3</span><span class="lt"><code>d62_q1b_grandfather</code><span>Grandfather</span></span></a><a href="#en-ex04m1_sort"><span class="stepn">4</span><span class="lt"><code>ex04m1_sort</code><span>3 Values Sort</span></span></a><a href="#en-a66_q2a_insertion_count"><span class="stepn">5</span><span class="lt"><code>a66_q2a_insertion_count</code><span>Insertion Sort Count</span></span></a></div><div class="ladder th"><a href="#th-ex00e3"><span class="stepn">1</span><span class="lt"><code>ex00e3</code><span>ตรวจสอบการส่ง (Check Mapping)</span></span></a><a href="#th-d62_q1a_vote"><span class="stepn">2</span><span class="lt"><code>d62_q1a_vote</code><span>หาผู้ชนะเลือกตั้ง</span></span></a><a href="#th-d62_q1b_grandfather"><span class="stepn">3</span><span class="lt"><code>d62_q1b_grandfather</code><span>ปู่ (Grandfather)</span></span></a><a href="#th-ex04m1_sort"><span class="stepn">4</span><span class="lt"><code>ex04m1_sort</code><span>เรียงสามค่าด้วยการสลับน้อยที่สุด</span></span></a><a href="#th-a66_q2a_insertion_count"><span class="stepn">5</span><span class="lt"><code>a66_q2a_insertion_count</code><span>นับการเลื่อนใน Insertion Sort</span></span></a></div>
+<div class="toc en"><a href="#en-s1">1. How it works</a><a href="#en-s2">2. Why it is correct</a><a href="#en-s3">3. The pattern</a><a href="#en-s4">4. The map</a><a href="#en-s5">5. Problem by problem</a><a href="#en-s6">6. Traps</a></div><div class="toc th"><a href="#th-s1">1. ทำงานอย่างไร</a><a href="#th-s2">2. ทำไมถึงถูก</a><a href="#th-s3">3. รูปแบบโค้ด</a><a href="#th-s4">4. แผนที่</a><a href="#th-s5">5. ไล่ทีละข้อ</a><a href="#th-s6">6. กับดัก</a></div>
+</div>
+<div class="md en"><h2 id="en-s1"><span class="sn">1</span>How it works</h2>
+<p>Many questions sound complicated but only need <strong>how many times each thing appears</strong>. Read the data once, keep a counter for every distinct thing, and answer from the counters.</p>
+<pre class="diagram">input        3  1  3  2  3  1
+              \  \  \  \  \  \
+count[v]     v = 1   2   3            one pass: count[value]++
+                 2   1   3
+question     &quot;is anything repeated?&quot;  -&gt; some count &gt; 1
+             &quot;most common value?&quot;     -&gt; largest count
+             &quot;where would 2 go if sorted?&quot; -&gt; count[1] = 2 cells before it</pre>
+<p>The only design choice is <strong>what the counter is indexed by</strong>, and that is decided by what the questions ask about:</p>
+<table>
+<thead>
+<tr>
+<th>the key</th>
+<th>counter</th>
+<th>cost per update / look-up</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>small integers 0..n</td>
+<td><code>vector&lt;int&gt; count(n + 1)</code> or <code>vector&lt;bool&gt;</code></td>
+<td>O(1)</td>
+</tr>
+<tr>
+<td>names, huge ids</td>
+<td><code>unordered_map&lt;key, int&gt;</code></td>
+<td>O(1) on average</td>
+</tr>
+<tr>
+<td>a pair of small things</td>
+<td>a 2-D array <code>count[a][b]</code></td>
+<td>O(1)</td>
+</tr>
+<tr>
+<td>"how many seen so far are ≤ v"</td>
+<td>a Fenwick tree over the values</td>
+<td>O(log n)</td>
+</tr>
+</tbody>
+</table>
+<h2 id="en-s2"><span class="sn">2</span>Why it is correct</h2>
+<div class="box proof">
+<div class="bt">Counting keeps everything the question needs</div>
+<p>Many questions do not depend on <strong>order</strong> at all, only on how many of each value there are (repeats, totals, majorities, rank of a total). For those, the counts are a complete summary: two inputs with the same counts have the same answer, so throwing the order away loses nothing. When the order <strong>does</strong> matter (Insertion Count), count during the left-to-right scan, so each count describes "what is to my left".</p>
+</div>
+<p><code>unordered_map</code> has a trap: <code>m[key]</code> <strong>inserts</strong> a zero when the key is missing. Use it to count, but use <code>m.find(key)</code> to look up.</p>
+<h2 id="en-s3"><span class="sn">3</span>The pattern</h2>
+<pre class="snip hl"><span class="c1">// <span class="slot z1">1</span> a counter indexed by what the questions are about</span>
+<span class="n">unordered_map</span><span class="o">&lt;</span><span class="n">string</span><span class="p">,</span><span class="w"> </span><span class="kt">int</span><span class="o">&gt;</span><span class="w"> </span><span class="n">countOf</span><span class="p">;</span><span class="w">          </span><span class="c1">// or vector&lt;int&gt; countOf(n + 1)</span>
+<span class="c1">// <span class="slot z2">2</span> one pass over the input: count</span>
+<span class="k">for</span><span class="w"> </span><span class="p">(</span><span class="kt">int</span><span class="w"> </span><span class="n">index</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mi">0</span><span class="p">;</span><span class="w"> </span><span class="n">index</span><span class="w"> </span><span class="o">&lt;</span><span class="w"> </span><span class="n">n</span><span class="p">;</span><span class="w"> </span><span class="n">index</span><span class="o">+</span><span class="o">+</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
+<span class="w">    </span><span class="n">string</span><span class="w"> </span><span class="n">key</span><span class="p">;</span>
+<span class="w">    </span><span class="n">cin</span><span class="w"> </span><span class="o">&gt;</span><span class="o">&gt;</span><span class="w"> </span><span class="n">key</span><span class="p">;</span>
+<span class="w">    </span><span class="n">countOf</span><span class="p">[</span><span class="n">key</span><span class="p">]</span><span class="o">+</span><span class="o">+</span><span class="p">;</span>
+<span class="p">}</span>
+<span class="c1">// <span class="slot z3">3</span> answer from the counts: look up, compare, select or combine</span></pre>
+<h2 id="en-s4"><span class="sn">4</span>The map</h2>
+<table>
+<thead>
+<tr>
+<th>step</th>
+<th>problem</th>
+<th><span class="slot z1">1</span> the counter</th>
+<th><span class="slot z2">2</span> the pass</th>
+<th><span class="slot z3">3</span> the answer</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>ex00e3</td>
+<td><code>seen[value]</code>, a boolean array</td>
+<td>stop at a value outside 1..n or seen twice</td>
+<td>YES / NO</td>
+</tr>
+<tr>
+<td>2</td>
+<td>d62_q1a_vote</td>
+<td><code>votesOf[name]</code>, a hash map</td>
+<td>one vote per ballot</td>
+<td>the K-th largest total (<code>nth_element</code>)</td>
+</tr>
+<tr>
+<td>3</td>
+<td>d62_q1b_grandfather</td>
+<td><code>fatherOf[child]</code>, a hash map</td>
+<td>store every father → son</td>
+<td>two look-ups per person, compare</td>
+</tr>
+<tr>
+<td>4</td>
+<td>ex04m1_sort</td>
+<td><code>countOf[value]</code>, then <code>misplaced[zone][value]</code></td>
+<td>count, then classify every position</td>
+<td>2-cycles + 3-cycles formula</td>
+</tr>
+<tr>
+<td>5</td>
+<td>a66_q2a_insertion_count</td>
+<td>a Fenwick tree over values</td>
+<td>left to right: count larger values on the left</td>
+<td>a table look-up per query</td>
+</tr>
+</tbody>
+</table>
+<h2 id="en-s5"><span class="sn">5</span>Problem by problem</h2>
+<div class="probhead" id="en-ex00e3"><span class="stepn">1</span><div class="pbody"><div class="pidline"><code>ex00e3</code> <span class="stars">★☆☆</span></div><h3>Check Mapping</h3><div class="pkey">A permutation of 1..n = every value lies in 1..n and no value repeats. One boolean array indexed by value checks both in a single pass.</div><a class="full" href="ex00e3.html">Full page: how + step-by-step visualizer →</a></div></div>
+<p><strong>The pattern at its smallest.</strong> A permutation of 1..n is n values, all in 1..n, none repeated. A boolean array indexed by value is the counter. When the n values pass, the pigeonhole principle says every value of 1..n was hit, so nothing else has to be checked.</p>
+<ul>
+<li><span class="slot z1">1</span> <code>vector&lt;bool&gt; seen(n + 1)</code></li>
+<li><span class="slot z2">2</span> read, test the range and <code>seen[value]</code>, then mark it</li>
+<li><span class="slot z3">3</span> YES if the pass never stopped</li>
+</ul>
+<div class="codebox"><div class="cbar"><span>ex00e3 / main.cpp</span><span class="sp"></span><a href="code/ex00e3__main.cpp" download>⬇ .cpp</a><button data-copy="code109">Copy</button></div><pre class="hl"><code id="code109" hidden>#include &lt;iostream&gt;
+#include &lt;vector&gt;
+using namespace std;
+
+int main() {
+    ios_base::sync_with_stdio(false);
+    cin.tie(nullptr);
+
+    int n;
+    cin &gt;&gt; n;
+
+    // seen[value] becomes true the first time `value` is read (values 1..n; index 0 unused)
+    vector&lt;bool&gt; seen(n + 1);
+    bool isPermutation = true;
+
+    // index = 1, 2, ..., n (left to right): read f(index) and test it immediately.
+    // Breaking early is safe because nothing else has to be read afterwards.
+    for (int index = 1; index &lt;= n; index++) {
+        long long value;                          // |value| can be 2e9: long long is safe
+        cin &gt;&gt; value;
+        if (value &lt; 1 || value &gt; n || seen[value]) {   // outside 1..n, or a repeat
+            isPermutation = false;
+            break;
+        }
+        seen[value] = true;
+    }
+
+    // n values, all inside 1..n, none repeated  =&gt;  every value of 1..n is hit (pigeonhole)
+    cout &lt;&lt; (isPermutation ? &quot;YES&quot; : &quot;NO&quot;) &lt;&lt; &#x27;\n&#x27;;
+}
+</code><span class="ln"><span class="cp">#</span><span class="cp">include</span><span class="w"> </span><span class="cpf">&lt;iostream&gt;</span></span><span class="ln"><span class="cp">#</span><span class="cp">include</span><span class="w"> </span><span class="cpf">&lt;vector&gt;</span></span><span class="ln"><span class="k">using</span><span class="w"> </span><span class="k">namespace</span><span class="w"> </span><span class="nn">std</span><span class="p">;</span></span><span class="ln"></span><span class="ln"><span class="kt">int</span><span class="w"> </span><span class="nf">main</span><span class="p">(</span><span class="p">)</span><span class="w"> </span><span class="p">{</span></span><span class="ln"><span class="w">    </span><span class="n">ios_base</span><span class="o">:</span><span class="o">:</span><span class="n">sync_with_stdio</span><span class="p">(</span><span class="nb">false</span><span class="p">)</span><span class="p">;</span></span><span class="ln"><span class="w">    </span><span class="n">cin</span><span class="p">.</span><span class="n">tie</span><span class="p">(</span><span class="nb">nullptr</span><span class="p">)</span><span class="p">;</span></span><span class="ln"></span><span class="ln"><span class="w">    </span><span class="kt">int</span><span class="w"> </span><span class="n">n</span><span class="p">;</span></span><span class="ln"><span class="w">    </span><span class="n">cin</span><span class="w"> </span><span class="o">&gt;</span><span class="o">&gt;</span><span class="w"> </span><span class="n">n</span><span class="p">;</span></span><span class="ln"></span><span class="ln sl z1"><span class="w">    </span><span class="c1">// seen[value] becomes true the first time `value` is read (values 1..n; index 0 unused)</span><span class="sbadge z1">1</span></span><span class="ln sl z1"><span class="w">    </span><span class="n">vector</span><span class="o">&lt;</span><span class="kt">bool</span><span class="o">&gt;</span><span class="w"> </span><span class="n">seen</span><span class="p">(</span><span class="n">n</span><span class="w"> </span><span class="o">+</span><span class="w"> </span><span class="mi">1</span><span class="p">)</span><span class="p">;</span></span><span class="ln sl z1"><span class="w">    </span><span class="kt">bool</span><span class="w"> </span><span class="n">isPermutation</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="nb">true</span><span class="p">;</span></span><span class="ln"></span><span class="ln sl z2"><span class="w">    </span><span class="c1">// index = 1, 2, ..., n (left to right): read f(index) and test it immediately.</span><span class="sbadge z2">2</span></span><span class="ln sl z2"><span class="w">    </span><span class="c1">// Breaking early is safe because nothing else has to be read afterwards.</span></span><span class="ln sl z2"><span class="w">    </span><span class="k">for</span><span class="w"> </span><span class="p">(</span><span class="kt">int</span><span class="w"> </span><span class="n">index</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mi">1</span><span class="p">;</span><span class="w"> </span><span class="n">index</span><span class="w"> </span><span class="o">&lt;</span><span class="o">=</span><span class="w"> </span><span class="n">n</span><span class="p">;</span><span class="w"> </span><span class="n">index</span><span class="o">+</span><span class="o">+</span><span class="p">)</span><span class="w"> </span><span class="p">{</span></span><span class="ln sl z2"><span class="w">        </span><span class="kt">long</span><span class="w"> </span><span class="kt">long</span><span class="w"> </span><span class="n">value</span><span class="p">;</span><span class="w">                          </span><span class="c1">// |value| can be 2e9: long long is safe</span></span><span class="ln sl z2"><span class="w">        </span><span class="n">cin</span><span class="w"> </span><span class="o">&gt;</span><span class="o">&gt;</span><span class="w"> </span><span class="n">value</span><span class="p">;</span></span><span class="ln sl z2"><span class="w">        </span><span class="k">if</span><span class="w"> </span><span class="p">(</span><span class="n">value</span><span class="w"> </span><span class="o">&lt;</span><span class="w"> </span><span class="mi">1</span><span class="w"> </span><span class="o">|</span><span class="o">|</span><span class="w"> </span><span class="n">value</span><span class="w"> </span><span class="o">&gt;</span><span class="w"> </span><span class="n">n</span><span class="w"> </span><span class="o">|</span><span class="o">|</span><span class="w"> </span><span class="n">seen</span><span class="p">[</span><span class="n">value</span><span class="p">]</span><span class="p">)</span><span class="w"> </span><span class="p">{</span><span class="w">   </span><span class="c1">// outside 1..n, or a repeat</span></span><span class="ln sl z2"><span class="w">            </span><span class="n">isPermutation</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="nb">false</span><span class="p">;</span></span><span class="ln sl z2"><span class="w">            </span><span class="k">break</span><span class="p">;</span></span><span class="ln sl z2"><span class="w">        </span><span class="p">}</span></span><span class="ln sl z2"><span class="w">        </span><span class="n">seen</span><span class="p">[</span><span class="n">value</span><span class="p">]</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="nb">true</span><span class="p">;</span></span><span class="ln sl z2"><span class="w">    </span><span class="p">}</span></span><span class="ln"></span><span class="ln sl z3"><span class="w">    </span><span class="c1">// n values, all inside 1..n, none repeated  =&gt;  every value of 1..n is hit (pigeonhole)</span><span class="sbadge z3">3</span></span><span class="ln sl z3"><span class="w">    </span><span class="n">cout</span><span class="w"> </span><span class="o">&lt;</span><span class="o">&lt;</span><span class="w"> </span><span class="p">(</span><span class="n">isPermutation</span><span class="w"> </span><span class="o">?</span><span class="w"> </span><span class="s">&quot;</span><span class="s">YES</span><span class="s">&quot;</span><span class="w"> </span><span class="o">:</span><span class="w"> </span><span class="s">&quot;</span><span class="s">NO</span><span class="s">&quot;</span><span class="p">)</span><span class="w"> </span><span class="o">&lt;</span><span class="o">&lt;</span><span class="w"> </span><span class="sc">&#x27;</span><span class="sc">\n</span><span class="sc">&#x27;</span><span class="p">;</span></span><span class="ln"><span class="p">}</span></span></pre></div>
+<div class="probhead" id="en-d62_q1a_vote"><span class="stepn">2</span><div class="pbody"><div class="pidline"><code>d62_q1a_vote</code> <span class="stars">★☆☆</span></div><h3>Election Winner</h3><div class="pkey">Count ballots per name in a hash map, keep only the totals, and select the K-th largest total. Ties never change that number.</div><a class="full" href="d62_q1a_vote.html">Full page: how + step-by-step visualizer →</a></div></div>
+<p><strong>New: the key is a string, so use a hash map.</strong> After counting, the names no longer matter: only the totals do. The K-th largest total is found with <code>nth_element</code> in O(m), cheaper than sorting. Candidates tied with the K-th place have the same total, so printing that total is correct either way.</p>
+<ul>
+<li><span class="slot z1">1</span> <code>unordered_map&lt;string, int&gt; votesOf</code></li>
+<li><span class="slot z2">2</span> <code>votesOf[name]++</code> for every ballot</li>
+<li><span class="slot z3">3</span> copy the totals, <code>nth_element</code> with <code>greater&lt;int&gt;()</code>, print position K − 1</li>
+</ul>
+<div class="codebox"><div class="cbar"><span>d62_q1a_vote / main.cpp</span><span class="sp"></span><a href="code/d62_q1a_vote__main.cpp" download>⬇ .cpp</a><button data-copy="code110">Copy</button></div><pre class="hl"><code id="code110" hidden>#include &lt;iostream&gt;
+#include &lt;string&gt;
+#include &lt;unordered_map&gt;
+#include &lt;vector&gt;
+#include &lt;algorithm&gt;
+#include &lt;functional&gt;
+using namespace std;
+
+int main() {
+    ios_base::sync_with_stdio(false);
+    cin.tie(nullptr);
+
+    int voterCount, seatCount;
+    cin &gt;&gt; voterCount &gt;&gt; seatCount;
+
+    // votesOf[name] = number of ballots carrying that name (hash table: O(1) per ballot)
+    unordered_map&lt;string, int&gt; votesOf;
+    // ballot = 0, 1, ..., voterCount-1: read every ballot once and add one vote
+    for (int ballot = 0; ballot &lt; voterCount; ballot++) {
+        string name;
+        cin &gt;&gt; name;
+        votesOf[name]++;                          // a new name starts at 0
+    }
+
+    // keep only the vote totals; the names are no longer needed
+    vector&lt;int&gt; totals;
+    totals.reserve(votesOf.size());
+    for (const auto&amp; entry : votesOf) totals.push_back(entry.second);
+
+    // fewer than seatCount candidates with votes -&gt; everybody is elected
+    int lastPlace = min(seatCount, (int)totals.size()) - 1;   // 0-based rank of the weakest winner
+
+    // put the (lastPlace+1)-th largest total at index lastPlace in O(m) on average
+    nth_element(totals.begin(), totals.begin() + lastPlace, totals.end(), greater&lt;int&gt;());
+
+    // ties with the K-th place are also elected, but they have the same total: print it
+    cout &lt;&lt; totals[lastPlace] &lt;&lt; &#x27;\n&#x27;;
+}
+</code><span class="ln"><span class="cp">#</span><span class="cp">include</span><span class="w"> </span><span class="cpf">&lt;iostream&gt;</span></span><span class="ln"><span class="cp">#</span><span class="cp">include</span><span class="w"> </span><span class="cpf">&lt;string&gt;</span></span><span class="ln"><span class="cp">#</span><span class="cp">include</span><span class="w"> </span><span class="cpf">&lt;unordered_map&gt;</span></span><span class="ln"><span class="cp">#</span><span class="cp">include</span><span class="w"> </span><span class="cpf">&lt;vector&gt;</span></span><span class="ln"><span class="cp">#</span><span class="cp">include</span><span class="w"> </span><span class="cpf">&lt;algorithm&gt;</span></span><span class="ln"><span class="cp">#</span><span class="cp">include</span><span class="w"> </span><span class="cpf">&lt;functional&gt;</span></span><span class="ln"><span class="k">using</span><span class="w"> </span><span class="k">namespace</span><span class="w"> </span><span class="nn">std</span><span class="p">;</span></span><span class="ln"></span><span class="ln"><span class="kt">int</span><span class="w"> </span><span class="nf">main</span><span class="p">(</span><span class="p">)</span><span class="w"> </span><span class="p">{</span></span><span class="ln"><span class="w">    </span><span class="n">ios_base</span><span class="o">:</span><span class="o">:</span><span class="n">sync_with_stdio</span><span class="p">(</span><span class="nb">false</span><span class="p">)</span><span class="p">;</span></span><span class="ln"><span class="w">    </span><span class="n">cin</span><span class="p">.</span><span class="n">tie</span><span class="p">(</span><span class="nb">nullptr</span><span class="p">)</span><span class="p">;</span></span><span class="ln"></span><span class="ln"><span class="w">    </span><span class="kt">int</span><span class="w"> </span><span class="n">voterCount</span><span class="p">,</span><span class="w"> </span><span class="n">seatCount</span><span class="p">;</span></span><span class="ln"><span class="w">    </span><span class="n">cin</span><span class="w"> </span><span class="o">&gt;</span><span class="o">&gt;</span><span class="w"> </span><span class="n">voterCount</span><span class="w"> </span><span class="o">&gt;</span><span class="o">&gt;</span><span class="w"> </span><span class="n">seatCount</span><span class="p">;</span></span><span class="ln"></span><span class="ln sl z1"><span class="w">    </span><span class="c1">// votesOf[name] = number of ballots carrying that name (hash table: O(1) per ballot)</span><span class="sbadge z1">1</span></span><span class="ln sl z1"><span class="w">    </span><span class="n">unordered_map</span><span class="o">&lt;</span><span class="n">string</span><span class="p">,</span><span class="w"> </span><span class="kt">int</span><span class="o">&gt;</span><span class="w"> </span><span class="n">votesOf</span><span class="p">;</span></span><span class="ln sl z2"><span class="w">    </span><span class="c1">// ballot = 0, 1, ..., voterCount-1: read every ballot once and add one vote</span><span class="sbadge z2">2</span></span><span class="ln sl z2"><span class="w">    </span><span class="k">for</span><span class="w"> </span><span class="p">(</span><span class="kt">int</span><span class="w"> </span><span class="n">ballot</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mi">0</span><span class="p">;</span><span class="w"> </span><span class="n">ballot</span><span class="w"> </span><span class="o">&lt;</span><span class="w"> </span><span class="n">voterCount</span><span class="p">;</span><span class="w"> </span><span class="n">ballot</span><span class="o">+</span><span class="o">+</span><span class="p">)</span><span class="w"> </span><span class="p">{</span></span><span class="ln sl z2"><span class="w">        </span><span class="n">string</span><span class="w"> </span><span class="n">name</span><span class="p">;</span></span><span class="ln sl z2"><span class="w">        </span><span class="n">cin</span><span class="w"> </span><span class="o">&gt;</span><span class="o">&gt;</span><span class="w"> </span><span class="n">name</span><span class="p">;</span></span><span class="ln sl z2"><span class="w">        </span><span class="n">votesOf</span><span class="p">[</span><span class="n">name</span><span class="p">]</span><span class="o">+</span><span class="o">+</span><span class="p">;</span><span class="w">                          </span><span class="c1">// a new name starts at 0</span></span><span class="ln sl z2"><span class="w">    </span><span class="p">}</span></span><span class="ln"></span><span class="ln sl z3"><span class="w">    </span><span class="c1">// keep only the vote totals; the names are no longer needed</span><span class="sbadge z3">3</span></span><span class="ln sl z3"><span class="w">    </span><span class="n">vector</span><span class="o">&lt;</span><span class="kt">int</span><span class="o">&gt;</span><span class="w"> </span><span class="n">totals</span><span class="p">;</span></span><span class="ln sl z3"><span class="w">    </span><span class="n">totals</span><span class="p">.</span><span class="n">reserve</span><span class="p">(</span><span class="n">votesOf</span><span class="p">.</span><span class="n">size</span><span class="p">(</span><span class="p">)</span><span class="p">)</span><span class="p">;</span></span><span class="ln sl z3"><span class="w">    </span><span class="k">for</span><span class="w"> </span><span class="p">(</span><span class="k">const</span><span class="w"> </span><span class="k">auto</span><span class="o">&amp;</span><span class="w"> </span><span class="n">entry</span><span class="w"> </span><span class="o">:</span><span class="w"> </span><span class="n">votesOf</span><span class="p">)</span><span class="w"> </span><span class="n">totals</span><span class="p">.</span><span class="n">push_back</span><span class="p">(</span><span class="n">entry</span><span class="p">.</span><span class="n">second</span><span class="p">)</span><span class="p">;</span></span><span class="ln sl z3"></span><span class="ln sl z3"><span class="w">    </span><span class="c1">// fewer than seatCount candidates with votes -&gt; everybody is elected</span></span><span class="ln sl z3"><span class="w">    </span><span class="kt">int</span><span class="w"> </span><span class="n">lastPlace</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">min</span><span class="p">(</span><span class="n">seatCount</span><span class="p">,</span><span class="w"> </span><span class="p">(</span><span class="kt">int</span><span class="p">)</span><span class="n">totals</span><span class="p">.</span><span class="n">size</span><span class="p">(</span><span class="p">)</span><span class="p">)</span><span class="w"> </span><span class="o">-</span><span class="w"> </span><span class="mi">1</span><span class="p">;</span><span class="w">   </span><span class="c1">// 0-based rank of the weakest winner</span></span><span class="ln sl z3"></span><span class="ln sl z3"><span class="w">    </span><span class="c1">// put the (lastPlace+1)-th largest total at index lastPlace in O(m) on average</span></span><span class="ln sl z3"><span class="w">    </span><span class="n">nth_element</span><span class="p">(</span><span class="n">totals</span><span class="p">.</span><span class="n">begin</span><span class="p">(</span><span class="p">)</span><span class="p">,</span><span class="w"> </span><span class="n">totals</span><span class="p">.</span><span class="n">begin</span><span class="p">(</span><span class="p">)</span><span class="w"> </span><span class="o">+</span><span class="w"> </span><span class="n">lastPlace</span><span class="p">,</span><span class="w"> </span><span class="n">totals</span><span class="p">.</span><span class="n">end</span><span class="p">(</span><span class="p">)</span><span class="p">,</span><span class="w"> </span><span class="n">greater</span><span class="o">&lt;</span><span class="kt">int</span><span class="o">&gt;</span><span class="p">(</span><span class="p">)</span><span class="p">)</span><span class="p">;</span></span><span class="ln sl z3"></span><span class="ln sl z3"><span class="w">    </span><span class="c1">// ties with the K-th place are also elected, but they have the same total: print it</span></span><span class="ln sl z3"><span class="w">    </span><span class="n">cout</span><span class="w"> </span><span class="o">&lt;</span><span class="o">&lt;</span><span class="w"> </span><span class="n">totals</span><span class="p">[</span><span class="n">lastPlace</span><span class="p">]</span><span class="w"> </span><span class="o">&lt;</span><span class="o">&lt;</span><span class="w"> </span><span class="sc">&#x27;</span><span class="sc">\n</span><span class="sc">&#x27;</span><span class="p">;</span></span><span class="ln"><span class="p">}</span></span></pre></div>
+<div class="probhead" id="en-d62_q1b_grandfather"><span class="stepn">3</span><div class="pbody"><div class="pidline"><code>d62_q1b_grandfather</code> <span class="stars">★★☆</span></div><h3>Grandfather</h3><div class="pkey">Store fatherOf[son] in a hash map keyed by the 13-digit id. A grandfather is two look-ups away; two people are cousins iff they differ and both grandfathers exist and are equal.</div><a class="full" href="d62_q1b_grandfather.html">Full page: how + step-by-step visualizer →</a></div></div>
+<p><strong>New: the map stores a link, not a count.</strong> The same container answers "who is the father of x?" in O(1). A grandfather is two look-ups. Here the <code>find</code> rule matters: <code>fatherOf[person]</code> on an unknown person would insert a fake father 0.</p>
+<ul>
+<li><span class="slot z1">1</span> <code>unordered_map&lt;long long, long long&gt; fatherOf</code></li>
+<li><span class="slot z2">2</span> <code>fatherOf[son] = father</code> for every relation</li>
+<li><span class="slot z3">3</span> <code>grandfatherOf</code> with two <code>find</code>s; cousins if different people with the same known grandfather</li>
+</ul>
+<div class="codebox"><div class="cbar"><span>d62_q1b_grandfather / main.cpp</span><span class="sp"></span><a href="code/d62_q1b_grandfather__main.cpp" download>⬇ .cpp</a><button data-copy="code111">Copy</button></div><pre class="hl"><code id="code111" hidden>#include &lt;iostream&gt;
+#include &lt;unordered_map&gt;
+using namespace std;
+
+const long long UNKNOWN = -1;
+
+unordered_map&lt;long long, long long&gt; fatherOf;   // fatherOf[child] = father (ids have 13 digits)
+
+// Two hash look-ups: child -&gt; father -&gt; grandfather. UNKNOWN if either link is missing.
+long long grandfatherOf(long long person) {
+    auto father = fatherOf.find(person);        // find(), never fatherOf[person]: [] would insert
+    if (father == fatherOf.end()) return UNKNOWN;
+    auto grandfather = fatherOf.find(father-&gt;second);
+    if (grandfather == fatherOf.end()) return UNKNOWN;
+    return grandfather-&gt;second;
+}
+
+int main() {
+    ios_base::sync_with_stdio(false);
+    cin.tie(nullptr);
+
+    int relationCount, queryCount;
+    cin &gt;&gt; relationCount &gt;&gt; queryCount;
+    fatherOf.reserve(2 * relationCount);         // one allocation instead of repeated rehashing
+
+    // relation = 0, 1, ..., relationCount-1: store each &quot;father -&gt; son&quot; edge
+    for (int relation = 0; relation &lt; relationCount; relation++) {
+        long long father, son;
+        cin &gt;&gt; father &gt;&gt; son;
+        fatherOf[son] = father;
+    }
+
+    // query = 0, 1, ..., queryCount-1: answer in input order
+    for (int query = 0; query &lt; queryCount; query++) {
+        long long first, second;
+        cin &gt;&gt; first &gt;&gt; second;
+        long long grandfatherFirst = grandfatherOf(first);
+        // cousins: two different people whose (known) grandfathers are the same person
+        bool cousins = first != second &amp;&amp; grandfatherFirst != UNKNOWN
+                       &amp;&amp; grandfatherFirst == grandfatherOf(second);
+        cout &lt;&lt; (cousins ? &quot;YES\n&quot; : &quot;NO\n&quot;);
+    }
+}
+</code><span class="ln"><span class="cp">#</span><span class="cp">include</span><span class="w"> </span><span class="cpf">&lt;iostream&gt;</span></span><span class="ln"><span class="cp">#</span><span class="cp">include</span><span class="w"> </span><span class="cpf">&lt;unordered_map&gt;</span></span><span class="ln"><span class="k">using</span><span class="w"> </span><span class="k">namespace</span><span class="w"> </span><span class="nn">std</span><span class="p">;</span></span><span class="ln"></span><span class="ln"><span class="k">const</span><span class="w"> </span><span class="kt">long</span><span class="w"> </span><span class="kt">long</span><span class="w"> </span><span class="n">UNKNOWN</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mi">-1</span><span class="p">;</span></span><span class="ln"></span><span class="ln sl z1"><span class="n">unordered_map</span><span class="o">&lt;</span><span class="kt">long</span><span class="w"> </span><span class="kt">long</span><span class="p">,</span><span class="w"> </span><span class="kt">long</span><span class="w"> </span><span class="kt">long</span><span class="o">&gt;</span><span class="w"> </span><span class="n">fatherOf</span><span class="p">;</span><span class="w">   </span><span class="c1">// fatherOf[child] = father (ids have 13 digits)</span><span class="sbadge z1">1</span></span><span class="ln"></span><span class="ln sl z3"><span class="c1">// Two hash look-ups: child -&gt; father -&gt; grandfather. UNKNOWN if either link is missing.</span><span class="sbadge z3">3</span></span><span class="ln sl z3"><span class="kt">long</span><span class="w"> </span><span class="kt">long</span><span class="w"> </span><span class="nf">grandfatherOf</span><span class="p">(</span><span class="kt">long</span><span class="w"> </span><span class="kt">long</span><span class="w"> </span><span class="n">person</span><span class="p">)</span><span class="w"> </span><span class="p">{</span></span><span class="ln sl z3"><span class="w">    </span><span class="k">auto</span><span class="w"> </span><span class="n">father</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">fatherOf</span><span class="p">.</span><span class="n">find</span><span class="p">(</span><span class="n">person</span><span class="p">)</span><span class="p">;</span><span class="w">        </span><span class="c1">// find(), never fatherOf[person]: [] would insert</span></span><span class="ln sl z3"><span class="w">    </span><span class="k">if</span><span class="w"> </span><span class="p">(</span><span class="n">father</span><span class="w"> </span><span class="o">=</span><span class="o">=</span><span class="w"> </span><span class="n">fatherOf</span><span class="p">.</span><span class="n">end</span><span class="p">(</span><span class="p">)</span><span class="p">)</span><span class="w"> </span><span class="k">return</span><span class="w"> </span><span class="n">UNKNOWN</span><span class="p">;</span></span><span class="ln sl z3"><span class="w">    </span><span class="k">auto</span><span class="w"> </span><span class="n">grandfather</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">fatherOf</span><span class="p">.</span><span class="n">find</span><span class="p">(</span><span class="n">father</span><span class="o">-</span><span class="o">&gt;</span><span class="n">second</span><span class="p">)</span><span class="p">;</span></span><span class="ln sl z3"><span class="w">    </span><span class="k">if</span><span class="w"> </span><span class="p">(</span><span class="n">grandfather</span><span class="w"> </span><span class="o">=</span><span class="o">=</span><span class="w"> </span><span class="n">fatherOf</span><span class="p">.</span><span class="n">end</span><span class="p">(</span><span class="p">)</span><span class="p">)</span><span class="w"> </span><span class="k">return</span><span class="w"> </span><span class="n">UNKNOWN</span><span class="p">;</span></span><span class="ln sl z3"><span class="w">    </span><span class="k">return</span><span class="w"> </span><span class="n">grandfather</span><span class="o">-</span><span class="o">&gt;</span><span class="n">second</span><span class="p">;</span></span><span class="ln sl z3"><span class="p">}</span></span><span class="ln"></span><span class="ln"><span class="kt">int</span><span class="w"> </span><span class="nf">main</span><span class="p">(</span><span class="p">)</span><span class="w"> </span><span class="p">{</span></span><span class="ln"><span class="w">    </span><span class="n">ios_base</span><span class="o">:</span><span class="o">:</span><span class="n">sync_with_stdio</span><span class="p">(</span><span class="nb">false</span><span class="p">)</span><span class="p">;</span></span><span class="ln"><span class="w">    </span><span class="n">cin</span><span class="p">.</span><span class="n">tie</span><span class="p">(</span><span class="nb">nullptr</span><span class="p">)</span><span class="p">;</span></span><span class="ln"></span><span class="ln"><span class="w">    </span><span class="kt">int</span><span class="w"> </span><span class="n">relationCount</span><span class="p">,</span><span class="w"> </span><span class="n">queryCount</span><span class="p">;</span></span><span class="ln"><span class="w">    </span><span class="n">cin</span><span class="w"> </span><span class="o">&gt;</span><span class="o">&gt;</span><span class="w"> </span><span class="n">relationCount</span><span class="w"> </span><span class="o">&gt;</span><span class="o">&gt;</span><span class="w"> </span><span class="n">queryCount</span><span class="p">;</span></span><span class="ln"><span class="w">    </span><span class="n">fatherOf</span><span class="p">.</span><span class="n">reserve</span><span class="p">(</span><span class="mi">2</span><span class="w"> </span><span class="o">*</span><span class="w"> </span><span class="n">relationCount</span><span class="p">)</span><span class="p">;</span><span class="w">         </span><span class="c1">// one allocation instead of repeated rehashing</span></span><span class="ln"></span><span class="ln sl z2"><span class="w">    </span><span class="c1">// relation = 0, 1, ..., relationCount-1: store each &quot;father -&gt; son&quot; edge</span><span class="sbadge z2">2</span></span><span class="ln sl z2"><span class="w">    </span><span class="k">for</span><span class="w"> </span><span class="p">(</span><span class="kt">int</span><span class="w"> </span><span class="n">relation</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mi">0</span><span class="p">;</span><span class="w"> </span><span class="n">relation</span><span class="w"> </span><span class="o">&lt;</span><span class="w"> </span><span class="n">relationCount</span><span class="p">;</span><span class="w"> </span><span class="n">relation</span><span class="o">+</span><span class="o">+</span><span class="p">)</span><span class="w"> </span><span class="p">{</span></span><span class="ln sl z2"><span class="w">        </span><span class="kt">long</span><span class="w"> </span><span class="kt">long</span><span class="w"> </span><span class="n">father</span><span class="p">,</span><span class="w"> </span><span class="n">son</span><span class="p">;</span></span><span class="ln sl z2"><span class="w">        </span><span class="n">cin</span><span class="w"> </span><span class="o">&gt;</span><span class="o">&gt;</span><span class="w"> </span><span class="n">father</span><span class="w"> </span><span class="o">&gt;</span><span class="o">&gt;</span><span class="w"> </span><span class="n">son</span><span class="p">;</span></span><span class="ln sl z2"><span class="w">        </span><span class="n">fatherOf</span><span class="p">[</span><span class="n">son</span><span class="p">]</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">father</span><span class="p">;</span></span><span class="ln sl z2"><span class="w">    </span><span class="p">}</span></span><span class="ln"></span><span class="ln"><span class="w">    </span><span class="c1">// query = 0, 1, ..., queryCount-1: answer in input order</span></span><span class="ln"><span class="w">    </span><span class="k">for</span><span class="w"> </span><span class="p">(</span><span class="kt">int</span><span class="w"> </span><span class="n">query</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mi">0</span><span class="p">;</span><span class="w"> </span><span class="n">query</span><span class="w"> </span><span class="o">&lt;</span><span class="w"> </span><span class="n">queryCount</span><span class="p">;</span><span class="w"> </span><span class="n">query</span><span class="o">+</span><span class="o">+</span><span class="p">)</span><span class="w"> </span><span class="p">{</span></span><span class="ln"><span class="w">        </span><span class="kt">long</span><span class="w"> </span><span class="kt">long</span><span class="w"> </span><span class="n">first</span><span class="p">,</span><span class="w"> </span><span class="n">second</span><span class="p">;</span></span><span class="ln"><span class="w">        </span><span class="n">cin</span><span class="w"> </span><span class="o">&gt;</span><span class="o">&gt;</span><span class="w"> </span><span class="n">first</span><span class="w"> </span><span class="o">&gt;</span><span class="o">&gt;</span><span class="w"> </span><span class="n">second</span><span class="p">;</span></span><span class="ln sl z3"><span class="w">        </span><span class="kt">long</span><span class="w"> </span><span class="kt">long</span><span class="w"> </span><span class="n">grandfatherFirst</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">grandfatherOf</span><span class="p">(</span><span class="n">first</span><span class="p">)</span><span class="p">;</span><span class="sbadge z3">3</span></span><span class="ln sl z3"><span class="w">        </span><span class="c1">// cousins: two different people whose (known) grandfathers are the same person</span></span><span class="ln sl z3"><span class="w">        </span><span class="kt">bool</span><span class="w"> </span><span class="n">cousins</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">first</span><span class="w"> </span><span class="o">!</span><span class="o">=</span><span class="w"> </span><span class="n">second</span><span class="w"> </span><span class="o">&amp;</span><span class="o">&amp;</span><span class="w"> </span><span class="n">grandfatherFirst</span><span class="w"> </span><span class="o">!</span><span class="o">=</span><span class="w"> </span><span class="n">UNKNOWN</span></span><span class="ln sl z3"><span class="w">                       </span><span class="o">&amp;</span><span class="o">&amp;</span><span class="w"> </span><span class="n">grandfatherFirst</span><span class="w"> </span><span class="o">=</span><span class="o">=</span><span class="w"> </span><span class="n">grandfatherOf</span><span class="p">(</span><span class="n">second</span><span class="p">)</span><span class="p">;</span></span><span class="ln sl z3"><span class="w">        </span><span class="n">cout</span><span class="w"> </span><span class="o">&lt;</span><span class="o">&lt;</span><span class="w"> </span><span class="p">(</span><span class="n">cousins</span><span class="w"> </span><span class="o">?</span><span class="w"> </span><span class="s">&quot;</span><span class="s">YES</span><span class="se">\n</span><span class="s">&quot;</span><span class="w"> </span><span class="o">:</span><span class="w"> </span><span class="s">&quot;</span><span class="s">NO</span><span class="se">\n</span><span class="s">&quot;</span><span class="p">)</span><span class="p">;</span></span><span class="ln"><span class="w">    </span><span class="p">}</span></span><span class="ln"><span class="p">}</span></span></pre></div>
+<div class="probhead" id="en-ex04m1_sort"><span class="stepn">4</span><div class="pbody"><div class="pidline"><code>ex04m1_sort</code> <span class="stars">★★☆</span></div><h3>3 Values Sort</h3><div class="pkey">The sorted array is three zones. Count misplaced[zone][value]. Every pair of elements sitting in each other&#x27;s zone costs one swap; whatever is left forms 3-cycles that cost two swaps per three elements.</div><a class="full" href="ex04m1_sort.html">Full page: how + step-by-step visualizer →</a></div></div>
+<p><strong>New: count twice, then reason with the counts.</strong> The first count gives the zones of the sorted array (all 1s first, then 2s, then 3s). The second count, <code>misplaced[zone][value]</code>, says how many of each value sit in each zone. The answer is a formula on those nine numbers: every pair that sits in each other's zone costs one swap, and the rest form 3-cycles that cost two swaps per three elements.</p>
+<ul>
+<li><span class="slot z1">1</span> <code>countOf[4]</code> and <code>misplaced[4][4]</code></li>
+<li><span class="slot z2">2</span> one pass to count values, one pass to classify positions by zone</li>
+<li><span class="slot z3">3</span> <code>pairSwaps + leftInCycles / 3 * 2</code></li>
+</ul>
+<div class="codebox"><div class="cbar"><span>ex04m1_sort / main.cpp</span><span class="sp"></span><a href="code/ex04m1_sort__main.cpp" download>⬇ .cpp</a><button data-copy="code112">Copy</button></div><pre class="hl"><code id="code112" hidden>#include &lt;iostream&gt;
+#include &lt;vector&gt;
+#include &lt;algorithm&gt;
+using namespace std;
+
+int main() {
+    ios_base::sync_with_stdio(false);
+    cin.tie(nullptr);
+
+    int n;
+    cin &gt;&gt; n;
+    vector&lt;int&gt; values(n);
+    int countOf[4] = {};                       // countOf[v] = how many times v (1..3) appears
+
+    // index = 0, 1, ..., n-1: read the array and count each value
+    for (int index = 0; index &lt; n; index++) {
+        cin &gt;&gt; values[index];
+        countOf[values[index]]++;
+    }
+
+    // In the sorted array, value 1 occupies [0, endOfOnes), 2 occupies [endOfOnes, endOfTwos),
+    // 3 occupies [endOfTwos, n). Call these the zones of 1, 2 and 3.
+    int endOfOnes = countOf[1];
+    int endOfTwos = countOf[1] + countOf[2];
+
+    // misplaced[zone][value] = how many `value`s sit inside the zone that belongs to `zone`
+    long long misplaced[4][4] = {};
+    // index = 0, 1, ..., n-1: classify every position by (its zone, the value it holds)
+    for (int index = 0; index &lt; n; index++) {
+        int zone = index &lt; endOfOnes ? 1 : (index &lt; endOfTwos ? 2 : 3);
+        misplaced[zone][values[index]]++;
+    }
+
+    // 2-cycles: a 2 in the 1-zone and a 1 in the 2-zone fix each other with ONE swap
+    long long pairSwaps = min(misplaced[1][2], misplaced[2][1])
+                        + min(misplaced[1][3], misplaced[3][1])
+                        + min(misplaced[2][3], misplaced[3][2]);
+
+    long long wrongTotal = misplaced[1][2] + misplaced[2][1] + misplaced[1][3]
+                         + misplaced[3][1] + misplaced[2][3] + misplaced[3][2];
+
+    // everything left forms 3-cycles (1-&gt;2-&gt;3-&gt;1 or reverse): TWO swaps fix three elements
+    long long leftInCycles = wrongTotal - 2 * pairSwaps;
+    cout &lt;&lt; pairSwaps + leftInCycles / 3 * 2 &lt;&lt; &#x27;\n&#x27;;
+}
+</code><span class="ln"><span class="cp">#</span><span class="cp">include</span><span class="w"> </span><span class="cpf">&lt;iostream&gt;</span></span><span class="ln"><span class="cp">#</span><span class="cp">include</span><span class="w"> </span><span class="cpf">&lt;vector&gt;</span></span><span class="ln"><span class="cp">#</span><span class="cp">include</span><span class="w"> </span><span class="cpf">&lt;algorithm&gt;</span></span><span class="ln"><span class="k">using</span><span class="w"> </span><span class="k">namespace</span><span class="w"> </span><span class="nn">std</span><span class="p">;</span></span><span class="ln"></span><span class="ln"><span class="kt">int</span><span class="w"> </span><span class="nf">main</span><span class="p">(</span><span class="p">)</span><span class="w"> </span><span class="p">{</span></span><span class="ln"><span class="w">    </span><span class="n">ios_base</span><span class="o">:</span><span class="o">:</span><span class="n">sync_with_stdio</span><span class="p">(</span><span class="nb">false</span><span class="p">)</span><span class="p">;</span></span><span class="ln"><span class="w">    </span><span class="n">cin</span><span class="p">.</span><span class="n">tie</span><span class="p">(</span><span class="nb">nullptr</span><span class="p">)</span><span class="p">;</span></span><span class="ln"></span><span class="ln"><span class="w">    </span><span class="kt">int</span><span class="w"> </span><span class="n">n</span><span class="p">;</span></span><span class="ln"><span class="w">    </span><span class="n">cin</span><span class="w"> </span><span class="o">&gt;</span><span class="o">&gt;</span><span class="w"> </span><span class="n">n</span><span class="p">;</span></span><span class="ln"><span class="w">    </span><span class="n">vector</span><span class="o">&lt;</span><span class="kt">int</span><span class="o">&gt;</span><span class="w"> </span><span class="n">values</span><span class="p">(</span><span class="n">n</span><span class="p">)</span><span class="p">;</span></span><span class="ln sl z1"><span class="w">    </span><span class="kt">int</span><span class="w"> </span><span class="n">countOf</span><span class="p">[</span><span class="mi">4</span><span class="p">]</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="p">{</span><span class="p">}</span><span class="p">;</span><span class="w">                       </span><span class="c1">// countOf[v] = how many times v (1..3) appears</span><span class="sbadge z1">1</span></span><span class="ln"></span><span class="ln sl z2"><span class="w">    </span><span class="c1">// index = 0, 1, ..., n-1: read the array and count each value</span><span class="sbadge z2">2</span></span><span class="ln sl z2"><span class="w">    </span><span class="k">for</span><span class="w"> </span><span class="p">(</span><span class="kt">int</span><span class="w"> </span><span class="n">index</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mi">0</span><span class="p">;</span><span class="w"> </span><span class="n">index</span><span class="w"> </span><span class="o">&lt;</span><span class="w"> </span><span class="n">n</span><span class="p">;</span><span class="w"> </span><span class="n">index</span><span class="o">+</span><span class="o">+</span><span class="p">)</span><span class="w"> </span><span class="p">{</span></span><span class="ln sl z2"><span class="w">        </span><span class="n">cin</span><span class="w"> </span><span class="o">&gt;</span><span class="o">&gt;</span><span class="w"> </span><span class="n">values</span><span class="p">[</span><span class="n">index</span><span class="p">]</span><span class="p">;</span></span><span class="ln sl z2"><span class="w">        </span><span class="n">countOf</span><span class="p">[</span><span class="n">values</span><span class="p">[</span><span class="n">index</span><span class="p">]</span><span class="p">]</span><span class="o">+</span><span class="o">+</span><span class="p">;</span></span><span class="ln sl z2"><span class="w">    </span><span class="p">}</span></span><span class="ln sl z2"></span><span class="ln sl z2"><span class="w">    </span><span class="c1">// In the sorted array, value 1 occupies [0, endOfOnes), 2 occupies [endOfOnes, endOfTwos),</span></span><span class="ln sl z2"><span class="w">    </span><span class="c1">// 3 occupies [endOfTwos, n). Call these the zones of 1, 2 and 3.</span></span><span class="ln sl z2"><span class="w">    </span><span class="kt">int</span><span class="w"> </span><span class="n">endOfOnes</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">countOf</span><span class="p">[</span><span class="mi">1</span><span class="p">]</span><span class="p">;</span></span><span class="ln sl z2"><span class="w">    </span><span class="kt">int</span><span class="w"> </span><span class="n">endOfTwos</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">countOf</span><span class="p">[</span><span class="mi">1</span><span class="p">]</span><span class="w"> </span><span class="o">+</span><span class="w"> </span><span class="n">countOf</span><span class="p">[</span><span class="mi">2</span><span class="p">]</span><span class="p">;</span></span><span class="ln"></span><span class="ln sl z1"><span class="w">    </span><span class="c1">// misplaced[zone][value] = how many `value`s sit inside the zone that belongs to `zone`</span><span class="sbadge z1">1</span></span><span class="ln sl z1"><span class="w">    </span><span class="kt">long</span><span class="w"> </span><span class="kt">long</span><span class="w"> </span><span class="n">misplaced</span><span class="p">[</span><span class="mi">4</span><span class="p">]</span><span class="p">[</span><span class="mi">4</span><span class="p">]</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="p">{</span><span class="p">}</span><span class="p">;</span></span><span class="ln sl z2"><span class="w">    </span><span class="c1">// index = 0, 1, ..., n-1: classify every position by (its zone, the value it holds)</span><span class="sbadge z2">2</span></span><span class="ln sl z2"><span class="w">    </span><span class="k">for</span><span class="w"> </span><span class="p">(</span><span class="kt">int</span><span class="w"> </span><span class="n">index</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mi">0</span><span class="p">;</span><span class="w"> </span><span class="n">index</span><span class="w"> </span><span class="o">&lt;</span><span class="w"> </span><span class="n">n</span><span class="p">;</span><span class="w"> </span><span class="n">index</span><span class="o">+</span><span class="o">+</span><span class="p">)</span><span class="w"> </span><span class="p">{</span></span><span class="ln sl z2"><span class="w">        </span><span class="kt">int</span><span class="w"> </span><span class="n">zone</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">index</span><span class="w"> </span><span class="o">&lt;</span><span class="w"> </span><span class="n">endOfOnes</span><span class="w"> </span><span class="o">?</span><span class="w"> </span><span class="mi">1</span><span class="w"> </span><span class="o">:</span><span class="w"> </span><span class="p">(</span><span class="n">index</span><span class="w"> </span><span class="o">&lt;</span><span class="w"> </span><span class="n">endOfTwos</span><span class="w"> </span><span class="o">?</span><span class="w"> </span><span class="mi">2</span><span class="w"> </span><span class="o">:</span><span class="w"> </span><span class="mi">3</span><span class="p">)</span><span class="p">;</span></span><span class="ln sl z2"><span class="w">        </span><span class="n">misplaced</span><span class="p">[</span><span class="n">zone</span><span class="p">]</span><span class="p">[</span><span class="n">values</span><span class="p">[</span><span class="n">index</span><span class="p">]</span><span class="p">]</span><span class="o">+</span><span class="o">+</span><span class="p">;</span></span><span class="ln sl z2"><span class="w">    </span><span class="p">}</span></span><span class="ln"></span><span class="ln sl z3"><span class="w">    </span><span class="c1">// 2-cycles: a 2 in the 1-zone and a 1 in the 2-zone fix each other with ONE swap</span><span class="sbadge z3">3</span></span><span class="ln sl z3"><span class="w">    </span><span class="kt">long</span><span class="w"> </span><span class="kt">long</span><span class="w"> </span><span class="n">pairSwaps</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">min</span><span class="p">(</span><span class="n">misplaced</span><span class="p">[</span><span class="mi">1</span><span class="p">]</span><span class="p">[</span><span class="mi">2</span><span class="p">]</span><span class="p">,</span><span class="w"> </span><span class="n">misplaced</span><span class="p">[</span><span class="mi">2</span><span class="p">]</span><span class="p">[</span><span class="mi">1</span><span class="p">]</span><span class="p">)</span></span><span class="ln sl z3"><span class="w">                        </span><span class="o">+</span><span class="w"> </span><span class="n">min</span><span class="p">(</span><span class="n">misplaced</span><span class="p">[</span><span class="mi">1</span><span class="p">]</span><span class="p">[</span><span class="mi">3</span><span class="p">]</span><span class="p">,</span><span class="w"> </span><span class="n">misplaced</span><span class="p">[</span><span class="mi">3</span><span class="p">]</span><span class="p">[</span><span class="mi">1</span><span class="p">]</span><span class="p">)</span></span><span class="ln sl z3"><span class="w">                        </span><span class="o">+</span><span class="w"> </span><span class="n">min</span><span class="p">(</span><span class="n">misplaced</span><span class="p">[</span><span class="mi">2</span><span class="p">]</span><span class="p">[</span><span class="mi">3</span><span class="p">]</span><span class="p">,</span><span class="w"> </span><span class="n">misplaced</span><span class="p">[</span><span class="mi">3</span><span class="p">]</span><span class="p">[</span><span class="mi">2</span><span class="p">]</span><span class="p">)</span><span class="p">;</span></span><span class="ln sl z3"></span><span class="ln sl z3"><span class="w">    </span><span class="kt">long</span><span class="w"> </span><span class="kt">long</span><span class="w"> </span><span class="n">wrongTotal</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">misplaced</span><span class="p">[</span><span class="mi">1</span><span class="p">]</span><span class="p">[</span><span class="mi">2</span><span class="p">]</span><span class="w"> </span><span class="o">+</span><span class="w"> </span><span class="n">misplaced</span><span class="p">[</span><span class="mi">2</span><span class="p">]</span><span class="p">[</span><span class="mi">1</span><span class="p">]</span><span class="w"> </span><span class="o">+</span><span class="w"> </span><span class="n">misplaced</span><span class="p">[</span><span class="mi">1</span><span class="p">]</span><span class="p">[</span><span class="mi">3</span><span class="p">]</span></span><span class="ln sl z3"><span class="w">                         </span><span class="o">+</span><span class="w"> </span><span class="n">misplaced</span><span class="p">[</span><span class="mi">3</span><span class="p">]</span><span class="p">[</span><span class="mi">1</span><span class="p">]</span><span class="w"> </span><span class="o">+</span><span class="w"> </span><span class="n">misplaced</span><span class="p">[</span><span class="mi">2</span><span class="p">]</span><span class="p">[</span><span class="mi">3</span><span class="p">]</span><span class="w"> </span><span class="o">+</span><span class="w"> </span><span class="n">misplaced</span><span class="p">[</span><span class="mi">3</span><span class="p">]</span><span class="p">[</span><span class="mi">2</span><span class="p">]</span><span class="p">;</span></span><span class="ln sl z3"></span><span class="ln sl z3"><span class="w">    </span><span class="c1">// everything left forms 3-cycles (1-&gt;2-&gt;3-&gt;1 or reverse): TWO swaps fix three elements</span></span><span class="ln sl z3"><span class="w">    </span><span class="kt">long</span><span class="w"> </span><span class="kt">long</span><span class="w"> </span><span class="n">leftInCycles</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">wrongTotal</span><span class="w"> </span><span class="o">-</span><span class="w"> </span><span class="mi">2</span><span class="w"> </span><span class="o">*</span><span class="w"> </span><span class="n">pairSwaps</span><span class="p">;</span></span><span class="ln sl z3"><span class="w">    </span><span class="n">cout</span><span class="w"> </span><span class="o">&lt;</span><span class="o">&lt;</span><span class="w"> </span><span class="n">pairSwaps</span><span class="w"> </span><span class="o">+</span><span class="w"> </span><span class="n">leftInCycles</span><span class="w"> </span><span class="o">/</span><span class="w"> </span><span class="mi">3</span><span class="w"> </span><span class="o">*</span><span class="w"> </span><span class="mi">2</span><span class="w"> </span><span class="o">&lt;</span><span class="o">&lt;</span><span class="w"> </span><span class="sc">&#x27;</span><span class="sc">\n</span><span class="sc">&#x27;</span><span class="p">;</span></span><span class="ln"><span class="p">}</span></span></pre></div>
+<div class="probhead" id="en-a66_q2a_insertion_count"><span class="stepn">5</span><div class="pbody"><div class="pidline"><code>a66_q2a_insertion_count</code> <span class="stars">★★☆</span></div><h3>Insertion Sort Count</h3><div class="pkey">Value k is shifted by line 07 once for every LARGER value on its LEFT. Count that for all values in one left-to-right scan with a Fenwick tree over the values, then answer each query from a table.</div><a class="full" href="a66_q2a_insertion_count.html">Full page: how + step-by-step visualizer →</a></div></div>
+<p><strong>New: the order matters, so count during the scan.</strong> Value v is shifted once for every larger value to its left. Scan left to right; before marking <code>A[index]</code>, exactly <code>index</code> values are seen, so "larger ones on the left" is <code>index − (seen values ≤ A[index])</code>. A Fenwick tree answers "how many seen values are ≤ v" and records a new value, both in O(log n).</p>
+<ul>
+<li><span class="slot z1">1</span> the Fenwick tree <code>seenCount</code> with <code>markSeen</code> / <code>countSeenAtMost</code>, and the table <code>shiftsOf</code></li>
+<li><span class="slot z2">2</span> left to right: <code>shiftsOf[value] = index − countSeenAtMost(value)</code>, then <code>markSeen(value)</code></li>
+<li><span class="slot z3">3</span> each query is <code>shiftsOf[value]</code></li>
+</ul>
+<div class="codebox"><div class="cbar"><span>a66_q2a_insertion_count / main.cpp</span><span class="sp"></span><a href="code/a66_q2a_insertion_count__main.cpp" download>⬇ .cpp</a><button data-copy="code113">Copy</button></div><pre class="hl"><code id="code113" hidden>#include &lt;iostream&gt;
+#include &lt;vector&gt;
+using namespace std;
+
+// Fenwick tree (binary indexed tree) over the VALUES 1..n.
+// seenCount[...] stores partial counts so that &quot;how many seen values are &lt;= v&quot; takes O(log n).
+int n;
+vector&lt;int&gt; seenCount;
+
+void markSeen(int value) {
+    // node = value, then climb: node += lowbit(node), visiting every cell whose range covers value
+    for (int node = value; node &lt;= n; node += node &amp; (-node)) seenCount[node]++;
+}
+
+int countSeenAtMost(int value) {
+    // node = value, then descend: node -= lowbit(node); the visited ranges tile 1..value exactly
+    int total = 0;
+    for (int node = value; node &gt; 0; node -= node &amp; (-node)) total += seenCount[node];
+    return total;
+}
+
+int main() {
+    ios_base::sync_with_stdio(false);
+    cin.tie(nullptr);
+
+    int queryCount;
+    cin &gt;&gt; n &gt;&gt; queryCount;
+    seenCount.assign(n + 1, 0);
+
+    // shiftsOf[value] = how many elements LEFT of value are LARGER than it
+    //                 = how many times line 07 moves this value one cell to the left
+    vector&lt;int&gt; shiftsOf(n + 1);
+
+    // index = 0, 1, ..., n-1 (left to right): before marking A[index], exactly `index`
+    // values are seen, all of them to its left; those not &lt;= A[index] are larger.
+    for (int index = 0; index &lt; n; index++) {
+        int value;
+        cin &gt;&gt; value;
+        shiftsOf[value] = index - countSeenAtMost(value);
+        markSeen(value);
+    }
+
+    // answer every query in O(1) from the precomputed table
+    for (int query = 0; query &lt; queryCount; query++) {
+        int value;
+        cin &gt;&gt; value;
+        cout &lt;&lt; shiftsOf[value] &lt;&lt; &#x27;\n&#x27;;
+    }
+}
+</code><span class="ln"><span class="cp">#</span><span class="cp">include</span><span class="w"> </span><span class="cpf">&lt;iostream&gt;</span></span><span class="ln"><span class="cp">#</span><span class="cp">include</span><span class="w"> </span><span class="cpf">&lt;vector&gt;</span></span><span class="ln"><span class="k">using</span><span class="w"> </span><span class="k">namespace</span><span class="w"> </span><span class="nn">std</span><span class="p">;</span></span><span class="ln"></span><span class="ln sl z1"><span class="c1">// Fenwick tree (binary indexed tree) over the VALUES 1..n.</span><span class="sbadge z1">1</span></span><span class="ln sl z1"><span class="c1">// seenCount[...] stores partial counts so that &quot;how many seen values are &lt;= v&quot; takes O(log n).</span></span><span class="ln sl z1"><span class="kt">int</span><span class="w"> </span><span class="n">n</span><span class="p">;</span></span><span class="ln sl z1"><span class="n">vector</span><span class="o">&lt;</span><span class="kt">int</span><span class="o">&gt;</span><span class="w"> </span><span class="n">seenCount</span><span class="p">;</span></span><span class="ln sl z1"></span><span class="ln sl z1"><span class="kt">void</span><span class="w"> </span><span class="nf">markSeen</span><span class="p">(</span><span class="kt">int</span><span class="w"> </span><span class="n">value</span><span class="p">)</span><span class="w"> </span><span class="p">{</span></span><span class="ln sl z1"><span class="w">    </span><span class="c1">// node = value, then climb: node += lowbit(node), visiting every cell whose range covers value</span></span><span class="ln sl z1"><span class="w">    </span><span class="k">for</span><span class="w"> </span><span class="p">(</span><span class="kt">int</span><span class="w"> </span><span class="n">node</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">value</span><span class="p">;</span><span class="w"> </span><span class="n">node</span><span class="w"> </span><span class="o">&lt;</span><span class="o">=</span><span class="w"> </span><span class="n">n</span><span class="p">;</span><span class="w"> </span><span class="n">node</span><span class="w"> </span><span class="o">+</span><span class="o">=</span><span class="w"> </span><span class="n">node</span><span class="w"> </span><span class="o">&amp;</span><span class="w"> </span><span class="p">(</span><span class="o">-</span><span class="n">node</span><span class="p">)</span><span class="p">)</span><span class="w"> </span><span class="n">seenCount</span><span class="p">[</span><span class="n">node</span><span class="p">]</span><span class="o">+</span><span class="o">+</span><span class="p">;</span></span><span class="ln sl z1"><span class="p">}</span></span><span class="ln sl z1"></span><span class="ln sl z1"><span class="kt">int</span><span class="w"> </span><span class="nf">countSeenAtMost</span><span class="p">(</span><span class="kt">int</span><span class="w"> </span><span class="n">value</span><span class="p">)</span><span class="w"> </span><span class="p">{</span></span><span class="ln sl z1"><span class="w">    </span><span class="c1">// node = value, then descend: node -= lowbit(node); the visited ranges tile 1..value exactly</span></span><span class="ln sl z1"><span class="w">    </span><span class="kt">int</span><span class="w"> </span><span class="n">total</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mi">0</span><span class="p">;</span></span><span class="ln sl z1"><span class="w">    </span><span class="k">for</span><span class="w"> </span><span class="p">(</span><span class="kt">int</span><span class="w"> </span><span class="n">node</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">value</span><span class="p">;</span><span class="w"> </span><span class="n">node</span><span class="w"> </span><span class="o">&gt;</span><span class="w"> </span><span class="mi">0</span><span class="p">;</span><span class="w"> </span><span class="n">node</span><span class="w"> </span><span class="o">-</span><span class="o">=</span><span class="w"> </span><span class="n">node</span><span class="w"> </span><span class="o">&amp;</span><span class="w"> </span><span class="p">(</span><span class="o">-</span><span class="n">node</span><span class="p">)</span><span class="p">)</span><span class="w"> </span><span class="n">total</span><span class="w"> </span><span class="o">+</span><span class="o">=</span><span class="w"> </span><span class="n">seenCount</span><span class="p">[</span><span class="n">node</span><span class="p">]</span><span class="p">;</span></span><span class="ln sl z1"><span class="w">    </span><span class="k">return</span><span class="w"> </span><span class="n">total</span><span class="p">;</span></span><span class="ln sl z1"><span class="p">}</span></span><span class="ln"></span><span class="ln"><span class="kt">int</span><span class="w"> </span><span class="nf">main</span><span class="p">(</span><span class="p">)</span><span class="w"> </span><span class="p">{</span></span><span class="ln"><span class="w">    </span><span class="n">ios_base</span><span class="o">:</span><span class="o">:</span><span class="n">sync_with_stdio</span><span class="p">(</span><span class="nb">false</span><span class="p">)</span><span class="p">;</span></span><span class="ln"><span class="w">    </span><span class="n">cin</span><span class="p">.</span><span class="n">tie</span><span class="p">(</span><span class="nb">nullptr</span><span class="p">)</span><span class="p">;</span></span><span class="ln"></span><span class="ln"><span class="w">    </span><span class="kt">int</span><span class="w"> </span><span class="n">queryCount</span><span class="p">;</span></span><span class="ln"><span class="w">    </span><span class="n">cin</span><span class="w"> </span><span class="o">&gt;</span><span class="o">&gt;</span><span class="w"> </span><span class="n">n</span><span class="w"> </span><span class="o">&gt;</span><span class="o">&gt;</span><span class="w"> </span><span class="n">queryCount</span><span class="p">;</span></span><span class="ln"><span class="w">    </span><span class="n">seenCount</span><span class="p">.</span><span class="n">assign</span><span class="p">(</span><span class="n">n</span><span class="w"> </span><span class="o">+</span><span class="w"> </span><span class="mi">1</span><span class="p">,</span><span class="w"> </span><span class="mi">0</span><span class="p">)</span><span class="p">;</span></span><span class="ln"></span><span class="ln sl z1"><span class="w">    </span><span class="c1">// shiftsOf[value] = how many elements LEFT of value are LARGER than it</span><span class="sbadge z1">1</span></span><span class="ln sl z1"><span class="w">    </span><span class="c1">//                 = how many times line 07 moves this value one cell to the left</span></span><span class="ln sl z1"><span class="w">    </span><span class="n">vector</span><span class="o">&lt;</span><span class="kt">int</span><span class="o">&gt;</span><span class="w"> </span><span class="n">shiftsOf</span><span class="p">(</span><span class="n">n</span><span class="w"> </span><span class="o">+</span><span class="w"> </span><span class="mi">1</span><span class="p">)</span><span class="p">;</span></span><span class="ln"></span><span class="ln sl z2"><span class="w">    </span><span class="c1">// index = 0, 1, ..., n-1 (left to right): before marking A[index], exactly `index`</span><span class="sbadge z2">2</span></span><span class="ln sl z2"><span class="w">    </span><span class="c1">// values are seen, all of them to its left; those not &lt;= A[index] are larger.</span></span><span class="ln sl z2"><span class="w">    </span><span class="k">for</span><span class="w"> </span><span class="p">(</span><span class="kt">int</span><span class="w"> </span><span class="n">index</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mi">0</span><span class="p">;</span><span class="w"> </span><span class="n">index</span><span class="w"> </span><span class="o">&lt;</span><span class="w"> </span><span class="n">n</span><span class="p">;</span><span class="w"> </span><span class="n">index</span><span class="o">+</span><span class="o">+</span><span class="p">)</span><span class="w"> </span><span class="p">{</span></span><span class="ln sl z2"><span class="w">        </span><span class="kt">int</span><span class="w"> </span><span class="n">value</span><span class="p">;</span></span><span class="ln sl z2"><span class="w">        </span><span class="n">cin</span><span class="w"> </span><span class="o">&gt;</span><span class="o">&gt;</span><span class="w"> </span><span class="n">value</span><span class="p">;</span></span><span class="ln sl z2"><span class="w">        </span><span class="n">shiftsOf</span><span class="p">[</span><span class="n">value</span><span class="p">]</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">index</span><span class="w"> </span><span class="o">-</span><span class="w"> </span><span class="n">countSeenAtMost</span><span class="p">(</span><span class="n">value</span><span class="p">)</span><span class="p">;</span></span><span class="ln sl z2"><span class="w">        </span><span class="n">markSeen</span><span class="p">(</span><span class="n">value</span><span class="p">)</span><span class="p">;</span></span><span class="ln sl z2"><span class="w">    </span><span class="p">}</span></span><span class="ln"></span><span class="ln sl z3"><span class="w">    </span><span class="c1">// answer every query in O(1) from the precomputed table</span><span class="sbadge z3">3</span></span><span class="ln sl z3"><span class="w">    </span><span class="k">for</span><span class="w"> </span><span class="p">(</span><span class="kt">int</span><span class="w"> </span><span class="n">query</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mi">0</span><span class="p">;</span><span class="w"> </span><span class="n">query</span><span class="w"> </span><span class="o">&lt;</span><span class="w"> </span><span class="n">queryCount</span><span class="p">;</span><span class="w"> </span><span class="n">query</span><span class="o">+</span><span class="o">+</span><span class="p">)</span><span class="w"> </span><span class="p">{</span></span><span class="ln sl z3"><span class="w">        </span><span class="kt">int</span><span class="w"> </span><span class="n">value</span><span class="p">;</span></span><span class="ln sl z3"><span class="w">        </span><span class="n">cin</span><span class="w"> </span><span class="o">&gt;</span><span class="o">&gt;</span><span class="w"> </span><span class="n">value</span><span class="p">;</span></span><span class="ln sl z3"><span class="w">        </span><span class="n">cout</span><span class="w"> </span><span class="o">&lt;</span><span class="o">&lt;</span><span class="w"> </span><span class="n">shiftsOf</span><span class="p">[</span><span class="n">value</span><span class="p">]</span><span class="w"> </span><span class="o">&lt;</span><span class="o">&lt;</span><span class="w"> </span><span class="sc">&#x27;</span><span class="sc">\n</span><span class="sc">&#x27;</span><span class="p">;</span></span><span class="ln sl z3"><span class="w">    </span><span class="p">}</span></span><span class="ln"><span class="p">}</span></span></pre></div>
+<h2 id="en-s6"><span class="sn">6</span>Traps</h2>
+<div class="box warn">
+<div class="bt">Mistakes that cost points</div>
+<ul>
+<li><strong>Index out of range.</strong> Check a value is inside the array before <code>seen[value]</code> (Check Mapping reads values up to 2·10⁹).</li>
+<li><strong><code>map[key]</code> inserts.</strong> Look up with <code>find</code>, or a missing key quietly becomes 0 and the map grows.</li>
+<li><strong>Sorting when counting is enough.</strong> Election only needs the K-th total: <code>nth_element</code> is O(m), <code>sort</code> is O(m log m).</li>
+<li><strong>Counting with <code>int</code> when the totals can be large.</strong> In 3 Values Sort the counts are fine as <code>int</code>, but combined formulas over 10⁶ elements are safer in <code>long long</code>.</li>
+</ul>
+</div></div>
+<div class="md th"><h2 id="th-s1"><span class="sn">1</span>ทำงานอย่างไร</h2>
+<p>หลายคำถามฟังดูซับซ้อน แต่ต้องการแค่ <strong>แต่ละอย่างปรากฏกี่ครั้ง</strong> อ่านข้อมูลรอบเดียว เก็บตัวนับไว้สำหรับทุกสิ่งที่ต่างกัน แล้วตอบจากตัวนับ</p>
+<pre class="diagram">input        3  1  3  2  3  1
+              \  \  \  \  \  \
+count[v]     v = 1   2   3            one pass: count[value]++
+                 2   1   3
+question     &quot;is anything repeated?&quot;  -&gt; some count &gt; 1
+             &quot;most common value?&quot;     -&gt; largest count
+             &quot;where would 2 go if sorted?&quot; -&gt; count[1] = 2 cells before it</pre>
+<p>สิ่งเดียวที่ต้องออกแบบคือ <strong>ตัวนับใช้อะไรเป็นดัชนี</strong> ซึ่งถูกกำหนดโดยสิ่งที่คำถามถามถึง</p>
+<table>
+<thead>
+<tr>
+<th>คีย์</th>
+<th>ตัวนับ</th>
+<th>ค่าใช้จ่ายต่อการอัปเดต / เปิดดู</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>จำนวนเต็มเล็ก 0..n</td>
+<td><code>vector&lt;int&gt; count(n + 1)</code> หรือ <code>vector&lt;bool&gt;</code></td>
+<td>O(1)</td>
+</tr>
+<tr>
+<td>ชื่อ หรือ id ขนาดใหญ่</td>
+<td><code>unordered_map&lt;key, int&gt;</code></td>
+<td>O(1) โดยเฉลี่ย</td>
+</tr>
+<tr>
+<td>คู่ของสิ่งเล็ก ๆ</td>
+<td>อาร์เรย์ 2 มิติ <code>count[a][b]</code></td>
+<td>O(1)</td>
+</tr>
+<tr>
+<td>"ที่เห็นมาแล้วมีกี่ตัวที่ ≤ v"</td>
+<td>Fenwick tree บนค่า</td>
+<td>O(log n)</td>
+</tr>
+</tbody>
+</table>
+<h2 id="th-s2"><span class="sn">2</span>ทำไมถึงถูก</h2>
+<div class="box proof">
+<div class="bt">การนับเก็บทุกอย่างที่คำถามต้องการ</div>
+<p>หลายคำถามไม่ขึ้นกับ<strong>ลำดับ</strong>เลย ขึ้นกับแค่ว่าแต่ละค่ามีกี่ตัว (ซ้ำไหม ผลรวม เสียงข้างมาก อันดับของคะแนน) สำหรับคำถามแบบนี้ จำนวนนับคือสรุปที่ครบถ้วน ข้อมูลสองชุดที่จำนวนนับเท่ากันมีคำตอบเดียวกัน การทิ้งลำดับจึงไม่เสียอะไร เมื่อลำดับ<strong>มีผล</strong> (Insertion Count) ให้นับระหว่างกวาดจากซ้ายไปขวา เพื่อให้แต่ละค่าที่นับได้หมายถึง "สิ่งที่อยู่ทางซ้ายของฉัน"</p>
+</div>
+<p><code>unordered_map</code> มีกับดัก: <code>m[key]</code> จะ<strong>แทรก</strong>ค่า 0 เมื่อไม่มี key นั้น ใช้ <code>[]</code> ตอนนับได้ แต่ตอนเปิดดูให้ใช้ <code>m.find(key)</code></p>
+<h2 id="th-s3"><span class="sn">3</span>รูปแบบโค้ด</h2>
+<pre class="snip hl"><span class="c1">// <span class="slot z1">1</span> a counter indexed by what the questions are about</span>
+<span class="n">unordered_map</span><span class="o">&lt;</span><span class="n">string</span><span class="p">,</span><span class="w"> </span><span class="kt">int</span><span class="o">&gt;</span><span class="w"> </span><span class="n">countOf</span><span class="p">;</span><span class="w">          </span><span class="c1">// or vector&lt;int&gt; countOf(n + 1)</span>
+<span class="c1">// <span class="slot z2">2</span> one pass over the input: count</span>
+<span class="k">for</span><span class="w"> </span><span class="p">(</span><span class="kt">int</span><span class="w"> </span><span class="n">index</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mi">0</span><span class="p">;</span><span class="w"> </span><span class="n">index</span><span class="w"> </span><span class="o">&lt;</span><span class="w"> </span><span class="n">n</span><span class="p">;</span><span class="w"> </span><span class="n">index</span><span class="o">+</span><span class="o">+</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
+<span class="w">    </span><span class="n">string</span><span class="w"> </span><span class="n">key</span><span class="p">;</span>
+<span class="w">    </span><span class="n">cin</span><span class="w"> </span><span class="o">&gt;</span><span class="o">&gt;</span><span class="w"> </span><span class="n">key</span><span class="p">;</span>
+<span class="w">    </span><span class="n">countOf</span><span class="p">[</span><span class="n">key</span><span class="p">]</span><span class="o">+</span><span class="o">+</span><span class="p">;</span>
+<span class="p">}</span>
+<span class="c1">// <span class="slot z3">3</span> answer from the counts: look up, compare, select or combine</span></pre>
+<h2 id="th-s4"><span class="sn">4</span>แผนที่</h2>
+<table>
+<thead>
+<tr>
+<th>ขั้น</th>
+<th>โจทย์</th>
+<th><span class="slot z1">1</span> ตัวนับ</th>
+<th><span class="slot z2">2</span> การกวาด</th>
+<th><span class="slot z3">3</span> คำตอบ</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>ex00e3</td>
+<td><code>seen[value]</code> อาร์เรย์ boolean</td>
+<td>หยุดเมื่อพบค่านอก 1..n หรือพบซ้ำ</td>
+<td>YES / NO</td>
+</tr>
+<tr>
+<td>2</td>
+<td>d62_q1a_vote</td>
+<td><code>votesOf[name]</code> แฮชแมป</td>
+<td>หนึ่งเสียงต่อหนึ่งบัตร</td>
+<td>คะแนนมากเป็นอันดับ K (<code>nth_element</code>)</td>
+</tr>
+<tr>
+<td>3</td>
+<td>d62_q1b_grandfather</td>
+<td><code>fatherOf[child]</code> แฮชแมป</td>
+<td>เก็บพ่อ → ลูกทุกคู่</td>
+<td>เปิดดูสองครั้งต่อคน แล้วเทียบ</td>
+</tr>
+<tr>
+<td>4</td>
+<td>ex04m1_sort</td>
+<td><code>countOf[value]</code> แล้ว <code>misplaced[zone][value]</code></td>
+<td>นับ แล้วจัดกลุ่มทุกตำแหน่ง</td>
+<td>สูตร 2-cycle + 3-cycle</td>
+</tr>
+<tr>
+<td>5</td>
+<td>a66_q2a_insertion_count</td>
+<td>Fenwick tree บนค่า</td>
+<td>ซ้ายไปขวา: นับค่าที่ใหญ่กว่าทางซ้าย</td>
+<td>เปิดตารางต่อหนึ่งคำถาม</td>
+</tr>
+</tbody>
+</table>
+<h2 id="th-s5"><span class="sn">5</span>ไล่ทีละข้อ</h2>
+<div class="probhead" id="th-ex00e3"><span class="stepn">1</span><div class="pbody"><div class="pidline"><code>ex00e3</code> <span class="stars">★☆☆</span></div><h3>ตรวจสอบการส่ง (Check Mapping)</h3><div class="pkey">การเรียงสับเปลี่ยนของ 1..n = ทุกค่าอยู่ใน 1..n และไม่มีค่าซ้ำ อาร์เรย์ boolean ที่ใช้ค่าเป็นดัชนีตรวจได้ทั้งสองข้อในรอบเดียว</div><a class="full" href="ex00e3.html">หน้าเต็ม: วิธีคิด + ภาพจำลองทีละขั้น →</a></div></div>
+<p><strong>รูปแบบที่เล็กที่สุด</strong> permutation ของ 1..n คือค่า n ตัว ทุกตัวอยู่ใน 1..n และไม่ซ้ำ อาร์เรย์ boolean ที่ใช้ค่าเป็นดัชนีคือตัวนับ เมื่อผ่านครบ n ตัว หลักรังนกพิราบบอกว่าทุกค่าใน 1..n ถูกพบแล้ว ไม่ต้องตรวจอะไรเพิ่ม</p>
+<ul>
+<li><span class="slot z1">1</span> <code>vector&lt;bool&gt; seen(n + 1)</code></li>
+<li><span class="slot z2">2</span> อ่าน ตรวจช่วงและ <code>seen[value]</code> แล้วทำเครื่องหมาย</li>
+<li><span class="slot z3">3</span> YES ถ้าการกวาดไม่หยุดกลางทาง</li>
+</ul>
+<div class="codebox"><div class="cbar"><span>ex00e3 / main.cpp</span><span class="sp"></span><a href="code/ex00e3__main.cpp" download>⬇ .cpp</a><button data-copy="code114">Copy</button></div><pre class="hl"><code id="code114" hidden>#include &lt;iostream&gt;
+#include &lt;vector&gt;
+using namespace std;
+
+int main() {
+    ios_base::sync_with_stdio(false);
+    cin.tie(nullptr);
+
+    int n;
+    cin &gt;&gt; n;
+
+    // seen[value] becomes true the first time `value` is read (values 1..n; index 0 unused)
+    vector&lt;bool&gt; seen(n + 1);
+    bool isPermutation = true;
+
+    // index = 1, 2, ..., n (left to right): read f(index) and test it immediately.
+    // Breaking early is safe because nothing else has to be read afterwards.
+    for (int index = 1; index &lt;= n; index++) {
+        long long value;                          // |value| can be 2e9: long long is safe
+        cin &gt;&gt; value;
+        if (value &lt; 1 || value &gt; n || seen[value]) {   // outside 1..n, or a repeat
+            isPermutation = false;
+            break;
+        }
+        seen[value] = true;
+    }
+
+    // n values, all inside 1..n, none repeated  =&gt;  every value of 1..n is hit (pigeonhole)
+    cout &lt;&lt; (isPermutation ? &quot;YES&quot; : &quot;NO&quot;) &lt;&lt; &#x27;\n&#x27;;
+}
+</code><span class="ln"><span class="cp">#</span><span class="cp">include</span><span class="w"> </span><span class="cpf">&lt;iostream&gt;</span></span><span class="ln"><span class="cp">#</span><span class="cp">include</span><span class="w"> </span><span class="cpf">&lt;vector&gt;</span></span><span class="ln"><span class="k">using</span><span class="w"> </span><span class="k">namespace</span><span class="w"> </span><span class="nn">std</span><span class="p">;</span></span><span class="ln"></span><span class="ln"><span class="kt">int</span><span class="w"> </span><span class="nf">main</span><span class="p">(</span><span class="p">)</span><span class="w"> </span><span class="p">{</span></span><span class="ln"><span class="w">    </span><span class="n">ios_base</span><span class="o">:</span><span class="o">:</span><span class="n">sync_with_stdio</span><span class="p">(</span><span class="nb">false</span><span class="p">)</span><span class="p">;</span></span><span class="ln"><span class="w">    </span><span class="n">cin</span><span class="p">.</span><span class="n">tie</span><span class="p">(</span><span class="nb">nullptr</span><span class="p">)</span><span class="p">;</span></span><span class="ln"></span><span class="ln"><span class="w">    </span><span class="kt">int</span><span class="w"> </span><span class="n">n</span><span class="p">;</span></span><span class="ln"><span class="w">    </span><span class="n">cin</span><span class="w"> </span><span class="o">&gt;</span><span class="o">&gt;</span><span class="w"> </span><span class="n">n</span><span class="p">;</span></span><span class="ln"></span><span class="ln sl z1"><span class="w">    </span><span class="c1">// seen[value] becomes true the first time `value` is read (values 1..n; index 0 unused)</span><span class="sbadge z1">1</span></span><span class="ln sl z1"><span class="w">    </span><span class="n">vector</span><span class="o">&lt;</span><span class="kt">bool</span><span class="o">&gt;</span><span class="w"> </span><span class="n">seen</span><span class="p">(</span><span class="n">n</span><span class="w"> </span><span class="o">+</span><span class="w"> </span><span class="mi">1</span><span class="p">)</span><span class="p">;</span></span><span class="ln sl z1"><span class="w">    </span><span class="kt">bool</span><span class="w"> </span><span class="n">isPermutation</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="nb">true</span><span class="p">;</span></span><span class="ln"></span><span class="ln sl z2"><span class="w">    </span><span class="c1">// index = 1, 2, ..., n (left to right): read f(index) and test it immediately.</span><span class="sbadge z2">2</span></span><span class="ln sl z2"><span class="w">    </span><span class="c1">// Breaking early is safe because nothing else has to be read afterwards.</span></span><span class="ln sl z2"><span class="w">    </span><span class="k">for</span><span class="w"> </span><span class="p">(</span><span class="kt">int</span><span class="w"> </span><span class="n">index</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mi">1</span><span class="p">;</span><span class="w"> </span><span class="n">index</span><span class="w"> </span><span class="o">&lt;</span><span class="o">=</span><span class="w"> </span><span class="n">n</span><span class="p">;</span><span class="w"> </span><span class="n">index</span><span class="o">+</span><span class="o">+</span><span class="p">)</span><span class="w"> </span><span class="p">{</span></span><span class="ln sl z2"><span class="w">        </span><span class="kt">long</span><span class="w"> </span><span class="kt">long</span><span class="w"> </span><span class="n">value</span><span class="p">;</span><span class="w">                          </span><span class="c1">// |value| can be 2e9: long long is safe</span></span><span class="ln sl z2"><span class="w">        </span><span class="n">cin</span><span class="w"> </span><span class="o">&gt;</span><span class="o">&gt;</span><span class="w"> </span><span class="n">value</span><span class="p">;</span></span><span class="ln sl z2"><span class="w">        </span><span class="k">if</span><span class="w"> </span><span class="p">(</span><span class="n">value</span><span class="w"> </span><span class="o">&lt;</span><span class="w"> </span><span class="mi">1</span><span class="w"> </span><span class="o">|</span><span class="o">|</span><span class="w"> </span><span class="n">value</span><span class="w"> </span><span class="o">&gt;</span><span class="w"> </span><span class="n">n</span><span class="w"> </span><span class="o">|</span><span class="o">|</span><span class="w"> </span><span class="n">seen</span><span class="p">[</span><span class="n">value</span><span class="p">]</span><span class="p">)</span><span class="w"> </span><span class="p">{</span><span class="w">   </span><span class="c1">// outside 1..n, or a repeat</span></span><span class="ln sl z2"><span class="w">            </span><span class="n">isPermutation</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="nb">false</span><span class="p">;</span></span><span class="ln sl z2"><span class="w">            </span><span class="k">break</span><span class="p">;</span></span><span class="ln sl z2"><span class="w">        </span><span class="p">}</span></span><span class="ln sl z2"><span class="w">        </span><span class="n">seen</span><span class="p">[</span><span class="n">value</span><span class="p">]</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="nb">true</span><span class="p">;</span></span><span class="ln sl z2"><span class="w">    </span><span class="p">}</span></span><span class="ln"></span><span class="ln sl z3"><span class="w">    </span><span class="c1">// n values, all inside 1..n, none repeated  =&gt;  every value of 1..n is hit (pigeonhole)</span><span class="sbadge z3">3</span></span><span class="ln sl z3"><span class="w">    </span><span class="n">cout</span><span class="w"> </span><span class="o">&lt;</span><span class="o">&lt;</span><span class="w"> </span><span class="p">(</span><span class="n">isPermutation</span><span class="w"> </span><span class="o">?</span><span class="w"> </span><span class="s">&quot;</span><span class="s">YES</span><span class="s">&quot;</span><span class="w"> </span><span class="o">:</span><span class="w"> </span><span class="s">&quot;</span><span class="s">NO</span><span class="s">&quot;</span><span class="p">)</span><span class="w"> </span><span class="o">&lt;</span><span class="o">&lt;</span><span class="w"> </span><span class="sc">&#x27;</span><span class="sc">\n</span><span class="sc">&#x27;</span><span class="p">;</span></span><span class="ln"><span class="p">}</span></span></pre></div>
+<div class="probhead" id="th-d62_q1a_vote"><span class="stepn">2</span><div class="pbody"><div class="pidline"><code>d62_q1a_vote</code> <span class="stars">★☆☆</span></div><h3>หาผู้ชนะเลือกตั้ง</h3><div class="pkey">นับคะแนนของแต่ละชื่อด้วย hash map เก็บไว้แค่ยอดรวม แล้วเลือกยอดที่มากเป็นอันดับ K ผู้ที่คะแนนเท่ากันไม่ทำให้ตัวเลขนี้เปลี่ยน</div><a class="full" href="d62_q1a_vote.html">หน้าเต็ม: วิธีคิด + ภาพจำลองทีละขั้น →</a></div></div>
+<p><strong>ใหม่: คีย์เป็นสตริง จึงใช้แฮชแมป</strong> หลังนับเสร็จ ชื่อไม่สำคัญแล้ว สำคัญแค่คะแนนรวม คะแนนมากเป็นอันดับ K หาได้ด้วย <code>nth_element</code> ใน O(m) ถูกกว่าการเรียง ผู้สมัครที่คะแนนเท่ากับอันดับ K มีคะแนนเท่ากัน การพิมพ์คะแนนนั้นจึงถูกไม่ว่ากรณีไหน</p>
+<ul>
+<li><span class="slot z1">1</span> <code>unordered_map&lt;string, int&gt; votesOf</code></li>
+<li><span class="slot z2">2</span> <code>votesOf[name]++</code> ทุกบัตร</li>
+<li><span class="slot z3">3</span> คัดคะแนนออกมา ใช้ <code>nth_element</code> กับ <code>greater&lt;int&gt;()</code> แล้วพิมพ์ตำแหน่ง K − 1</li>
+</ul>
+<div class="codebox"><div class="cbar"><span>d62_q1a_vote / main.cpp</span><span class="sp"></span><a href="code/d62_q1a_vote__main.cpp" download>⬇ .cpp</a><button data-copy="code115">Copy</button></div><pre class="hl"><code id="code115" hidden>#include &lt;iostream&gt;
+#include &lt;string&gt;
+#include &lt;unordered_map&gt;
+#include &lt;vector&gt;
+#include &lt;algorithm&gt;
+#include &lt;functional&gt;
+using namespace std;
+
+int main() {
+    ios_base::sync_with_stdio(false);
+    cin.tie(nullptr);
+
+    int voterCount, seatCount;
+    cin &gt;&gt; voterCount &gt;&gt; seatCount;
+
+    // votesOf[name] = number of ballots carrying that name (hash table: O(1) per ballot)
+    unordered_map&lt;string, int&gt; votesOf;
+    // ballot = 0, 1, ..., voterCount-1: read every ballot once and add one vote
+    for (int ballot = 0; ballot &lt; voterCount; ballot++) {
+        string name;
+        cin &gt;&gt; name;
+        votesOf[name]++;                          // a new name starts at 0
+    }
+
+    // keep only the vote totals; the names are no longer needed
+    vector&lt;int&gt; totals;
+    totals.reserve(votesOf.size());
+    for (const auto&amp; entry : votesOf) totals.push_back(entry.second);
+
+    // fewer than seatCount candidates with votes -&gt; everybody is elected
+    int lastPlace = min(seatCount, (int)totals.size()) - 1;   // 0-based rank of the weakest winner
+
+    // put the (lastPlace+1)-th largest total at index lastPlace in O(m) on average
+    nth_element(totals.begin(), totals.begin() + lastPlace, totals.end(), greater&lt;int&gt;());
+
+    // ties with the K-th place are also elected, but they have the same total: print it
+    cout &lt;&lt; totals[lastPlace] &lt;&lt; &#x27;\n&#x27;;
+}
+</code><span class="ln"><span class="cp">#</span><span class="cp">include</span><span class="w"> </span><span class="cpf">&lt;iostream&gt;</span></span><span class="ln"><span class="cp">#</span><span class="cp">include</span><span class="w"> </span><span class="cpf">&lt;string&gt;</span></span><span class="ln"><span class="cp">#</span><span class="cp">include</span><span class="w"> </span><span class="cpf">&lt;unordered_map&gt;</span></span><span class="ln"><span class="cp">#</span><span class="cp">include</span><span class="w"> </span><span class="cpf">&lt;vector&gt;</span></span><span class="ln"><span class="cp">#</span><span class="cp">include</span><span class="w"> </span><span class="cpf">&lt;algorithm&gt;</span></span><span class="ln"><span class="cp">#</span><span class="cp">include</span><span class="w"> </span><span class="cpf">&lt;functional&gt;</span></span><span class="ln"><span class="k">using</span><span class="w"> </span><span class="k">namespace</span><span class="w"> </span><span class="nn">std</span><span class="p">;</span></span><span class="ln"></span><span class="ln"><span class="kt">int</span><span class="w"> </span><span class="nf">main</span><span class="p">(</span><span class="p">)</span><span class="w"> </span><span class="p">{</span></span><span class="ln"><span class="w">    </span><span class="n">ios_base</span><span class="o">:</span><span class="o">:</span><span class="n">sync_with_stdio</span><span class="p">(</span><span class="nb">false</span><span class="p">)</span><span class="p">;</span></span><span class="ln"><span class="w">    </span><span class="n">cin</span><span class="p">.</span><span class="n">tie</span><span class="p">(</span><span class="nb">nullptr</span><span class="p">)</span><span class="p">;</span></span><span class="ln"></span><span class="ln"><span class="w">    </span><span class="kt">int</span><span class="w"> </span><span class="n">voterCount</span><span class="p">,</span><span class="w"> </span><span class="n">seatCount</span><span class="p">;</span></span><span class="ln"><span class="w">    </span><span class="n">cin</span><span class="w"> </span><span class="o">&gt;</span><span class="o">&gt;</span><span class="w"> </span><span class="n">voterCount</span><span class="w"> </span><span class="o">&gt;</span><span class="o">&gt;</span><span class="w"> </span><span class="n">seatCount</span><span class="p">;</span></span><span class="ln"></span><span class="ln sl z1"><span class="w">    </span><span class="c1">// votesOf[name] = number of ballots carrying that name (hash table: O(1) per ballot)</span><span class="sbadge z1">1</span></span><span class="ln sl z1"><span class="w">    </span><span class="n">unordered_map</span><span class="o">&lt;</span><span class="n">string</span><span class="p">,</span><span class="w"> </span><span class="kt">int</span><span class="o">&gt;</span><span class="w"> </span><span class="n">votesOf</span><span class="p">;</span></span><span class="ln sl z2"><span class="w">    </span><span class="c1">// ballot = 0, 1, ..., voterCount-1: read every ballot once and add one vote</span><span class="sbadge z2">2</span></span><span class="ln sl z2"><span class="w">    </span><span class="k">for</span><span class="w"> </span><span class="p">(</span><span class="kt">int</span><span class="w"> </span><span class="n">ballot</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mi">0</span><span class="p">;</span><span class="w"> </span><span class="n">ballot</span><span class="w"> </span><span class="o">&lt;</span><span class="w"> </span><span class="n">voterCount</span><span class="p">;</span><span class="w"> </span><span class="n">ballot</span><span class="o">+</span><span class="o">+</span><span class="p">)</span><span class="w"> </span><span class="p">{</span></span><span class="ln sl z2"><span class="w">        </span><span class="n">string</span><span class="w"> </span><span class="n">name</span><span class="p">;</span></span><span class="ln sl z2"><span class="w">        </span><span class="n">cin</span><span class="w"> </span><span class="o">&gt;</span><span class="o">&gt;</span><span class="w"> </span><span class="n">name</span><span class="p">;</span></span><span class="ln sl z2"><span class="w">        </span><span class="n">votesOf</span><span class="p">[</span><span class="n">name</span><span class="p">]</span><span class="o">+</span><span class="o">+</span><span class="p">;</span><span class="w">                          </span><span class="c1">// a new name starts at 0</span></span><span class="ln sl z2"><span class="w">    </span><span class="p">}</span></span><span class="ln"></span><span class="ln sl z3"><span class="w">    </span><span class="c1">// keep only the vote totals; the names are no longer needed</span><span class="sbadge z3">3</span></span><span class="ln sl z3"><span class="w">    </span><span class="n">vector</span><span class="o">&lt;</span><span class="kt">int</span><span class="o">&gt;</span><span class="w"> </span><span class="n">totals</span><span class="p">;</span></span><span class="ln sl z3"><span class="w">    </span><span class="n">totals</span><span class="p">.</span><span class="n">reserve</span><span class="p">(</span><span class="n">votesOf</span><span class="p">.</span><span class="n">size</span><span class="p">(</span><span class="p">)</span><span class="p">)</span><span class="p">;</span></span><span class="ln sl z3"><span class="w">    </span><span class="k">for</span><span class="w"> </span><span class="p">(</span><span class="k">const</span><span class="w"> </span><span class="k">auto</span><span class="o">&amp;</span><span class="w"> </span><span class="n">entry</span><span class="w"> </span><span class="o">:</span><span class="w"> </span><span class="n">votesOf</span><span class="p">)</span><span class="w"> </span><span class="n">totals</span><span class="p">.</span><span class="n">push_back</span><span class="p">(</span><span class="n">entry</span><span class="p">.</span><span class="n">second</span><span class="p">)</span><span class="p">;</span></span><span class="ln sl z3"></span><span class="ln sl z3"><span class="w">    </span><span class="c1">// fewer than seatCount candidates with votes -&gt; everybody is elected</span></span><span class="ln sl z3"><span class="w">    </span><span class="kt">int</span><span class="w"> </span><span class="n">lastPlace</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">min</span><span class="p">(</span><span class="n">seatCount</span><span class="p">,</span><span class="w"> </span><span class="p">(</span><span class="kt">int</span><span class="p">)</span><span class="n">totals</span><span class="p">.</span><span class="n">size</span><span class="p">(</span><span class="p">)</span><span class="p">)</span><span class="w"> </span><span class="o">-</span><span class="w"> </span><span class="mi">1</span><span class="p">;</span><span class="w">   </span><span class="c1">// 0-based rank of the weakest winner</span></span><span class="ln sl z3"></span><span class="ln sl z3"><span class="w">    </span><span class="c1">// put the (lastPlace+1)-th largest total at index lastPlace in O(m) on average</span></span><span class="ln sl z3"><span class="w">    </span><span class="n">nth_element</span><span class="p">(</span><span class="n">totals</span><span class="p">.</span><span class="n">begin</span><span class="p">(</span><span class="p">)</span><span class="p">,</span><span class="w"> </span><span class="n">totals</span><span class="p">.</span><span class="n">begin</span><span class="p">(</span><span class="p">)</span><span class="w"> </span><span class="o">+</span><span class="w"> </span><span class="n">lastPlace</span><span class="p">,</span><span class="w"> </span><span class="n">totals</span><span class="p">.</span><span class="n">end</span><span class="p">(</span><span class="p">)</span><span class="p">,</span><span class="w"> </span><span class="n">greater</span><span class="o">&lt;</span><span class="kt">int</span><span class="o">&gt;</span><span class="p">(</span><span class="p">)</span><span class="p">)</span><span class="p">;</span></span><span class="ln sl z3"></span><span class="ln sl z3"><span class="w">    </span><span class="c1">// ties with the K-th place are also elected, but they have the same total: print it</span></span><span class="ln sl z3"><span class="w">    </span><span class="n">cout</span><span class="w"> </span><span class="o">&lt;</span><span class="o">&lt;</span><span class="w"> </span><span class="n">totals</span><span class="p">[</span><span class="n">lastPlace</span><span class="p">]</span><span class="w"> </span><span class="o">&lt;</span><span class="o">&lt;</span><span class="w"> </span><span class="sc">&#x27;</span><span class="sc">\n</span><span class="sc">&#x27;</span><span class="p">;</span></span><span class="ln"><span class="p">}</span></span></pre></div>
+<div class="probhead" id="th-d62_q1b_grandfather"><span class="stepn">3</span><div class="pbody"><div class="pidline"><code>d62_q1b_grandfather</code> <span class="stars">★★☆</span></div><h3>ปู่ (Grandfather)</h3><div class="pkey">เก็บ fatherOf[son] ใน hash map โดยใช้เลขบัตร 13 หลักเป็นคีย์ ปู่อยู่ห่างไปสองครั้งของการค้นหา สองคนเป็นลูกพี่ลูกน้องเมื่อเป็นคนละคน ปู่ของทั้งคู่มีจริงและเป็นคนเดียวกัน</div><a class="full" href="d62_q1b_grandfather.html">หน้าเต็ม: วิธีคิด + ภาพจำลองทีละขั้น →</a></div></div>
+<p><strong>ใหม่: แมปเก็บความเชื่อมโยง ไม่ใช่จำนวนนับ</strong> ภาชนะเดิมตอบ "ใครเป็นพ่อของ x" ได้ใน O(1) ปู่คือการเปิดดูสองครั้ง กฎเรื่อง <code>find</code> สำคัญตรงนี้: <code>fatherOf[person]</code> ของคนที่ไม่รู้จักจะแทรกพ่อปลอมเป็น 0</p>
+<ul>
+<li><span class="slot z1">1</span> <code>unordered_map&lt;long long, long long&gt; fatherOf</code></li>
+<li><span class="slot z2">2</span> <code>fatherOf[son] = father</code> ทุกความสัมพันธ์</li>
+<li><span class="slot z3">3</span> <code>grandfatherOf</code> ใช้ <code>find</code> สองครั้ง เป็นลูกพี่ลูกน้องถ้าเป็นคนละคนที่มีปู่ที่รู้จักคนเดียวกัน</li>
+</ul>
+<div class="codebox"><div class="cbar"><span>d62_q1b_grandfather / main.cpp</span><span class="sp"></span><a href="code/d62_q1b_grandfather__main.cpp" download>⬇ .cpp</a><button data-copy="code116">Copy</button></div><pre class="hl"><code id="code116" hidden>#include &lt;iostream&gt;
+#include &lt;unordered_map&gt;
+using namespace std;
+
+const long long UNKNOWN = -1;
+
+unordered_map&lt;long long, long long&gt; fatherOf;   // fatherOf[child] = father (ids have 13 digits)
+
+// Two hash look-ups: child -&gt; father -&gt; grandfather. UNKNOWN if either link is missing.
+long long grandfatherOf(long long person) {
+    auto father = fatherOf.find(person);        // find(), never fatherOf[person]: [] would insert
+    if (father == fatherOf.end()) return UNKNOWN;
+    auto grandfather = fatherOf.find(father-&gt;second);
+    if (grandfather == fatherOf.end()) return UNKNOWN;
+    return grandfather-&gt;second;
+}
+
+int main() {
+    ios_base::sync_with_stdio(false);
+    cin.tie(nullptr);
+
+    int relationCount, queryCount;
+    cin &gt;&gt; relationCount &gt;&gt; queryCount;
+    fatherOf.reserve(2 * relationCount);         // one allocation instead of repeated rehashing
+
+    // relation = 0, 1, ..., relationCount-1: store each &quot;father -&gt; son&quot; edge
+    for (int relation = 0; relation &lt; relationCount; relation++) {
+        long long father, son;
+        cin &gt;&gt; father &gt;&gt; son;
+        fatherOf[son] = father;
+    }
+
+    // query = 0, 1, ..., queryCount-1: answer in input order
+    for (int query = 0; query &lt; queryCount; query++) {
+        long long first, second;
+        cin &gt;&gt; first &gt;&gt; second;
+        long long grandfatherFirst = grandfatherOf(first);
+        // cousins: two different people whose (known) grandfathers are the same person
+        bool cousins = first != second &amp;&amp; grandfatherFirst != UNKNOWN
+                       &amp;&amp; grandfatherFirst == grandfatherOf(second);
+        cout &lt;&lt; (cousins ? &quot;YES\n&quot; : &quot;NO\n&quot;);
+    }
+}
+</code><span class="ln"><span class="cp">#</span><span class="cp">include</span><span class="w"> </span><span class="cpf">&lt;iostream&gt;</span></span><span class="ln"><span class="cp">#</span><span class="cp">include</span><span class="w"> </span><span class="cpf">&lt;unordered_map&gt;</span></span><span class="ln"><span class="k">using</span><span class="w"> </span><span class="k">namespace</span><span class="w"> </span><span class="nn">std</span><span class="p">;</span></span><span class="ln"></span><span class="ln"><span class="k">const</span><span class="w"> </span><span class="kt">long</span><span class="w"> </span><span class="kt">long</span><span class="w"> </span><span class="n">UNKNOWN</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mi">-1</span><span class="p">;</span></span><span class="ln"></span><span class="ln sl z1"><span class="n">unordered_map</span><span class="o">&lt;</span><span class="kt">long</span><span class="w"> </span><span class="kt">long</span><span class="p">,</span><span class="w"> </span><span class="kt">long</span><span class="w"> </span><span class="kt">long</span><span class="o">&gt;</span><span class="w"> </span><span class="n">fatherOf</span><span class="p">;</span><span class="w">   </span><span class="c1">// fatherOf[child] = father (ids have 13 digits)</span><span class="sbadge z1">1</span></span><span class="ln"></span><span class="ln sl z3"><span class="c1">// Two hash look-ups: child -&gt; father -&gt; grandfather. UNKNOWN if either link is missing.</span><span class="sbadge z3">3</span></span><span class="ln sl z3"><span class="kt">long</span><span class="w"> </span><span class="kt">long</span><span class="w"> </span><span class="nf">grandfatherOf</span><span class="p">(</span><span class="kt">long</span><span class="w"> </span><span class="kt">long</span><span class="w"> </span><span class="n">person</span><span class="p">)</span><span class="w"> </span><span class="p">{</span></span><span class="ln sl z3"><span class="w">    </span><span class="k">auto</span><span class="w"> </span><span class="n">father</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">fatherOf</span><span class="p">.</span><span class="n">find</span><span class="p">(</span><span class="n">person</span><span class="p">)</span><span class="p">;</span><span class="w">        </span><span class="c1">// find(), never fatherOf[person]: [] would insert</span></span><span class="ln sl z3"><span class="w">    </span><span class="k">if</span><span class="w"> </span><span class="p">(</span><span class="n">father</span><span class="w"> </span><span class="o">=</span><span class="o">=</span><span class="w"> </span><span class="n">fatherOf</span><span class="p">.</span><span class="n">end</span><span class="p">(</span><span class="p">)</span><span class="p">)</span><span class="w"> </span><span class="k">return</span><span class="w"> </span><span class="n">UNKNOWN</span><span class="p">;</span></span><span class="ln sl z3"><span class="w">    </span><span class="k">auto</span><span class="w"> </span><span class="n">grandfather</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">fatherOf</span><span class="p">.</span><span class="n">find</span><span class="p">(</span><span class="n">father</span><span class="o">-</span><span class="o">&gt;</span><span class="n">second</span><span class="p">)</span><span class="p">;</span></span><span class="ln sl z3"><span class="w">    </span><span class="k">if</span><span class="w"> </span><span class="p">(</span><span class="n">grandfather</span><span class="w"> </span><span class="o">=</span><span class="o">=</span><span class="w"> </span><span class="n">fatherOf</span><span class="p">.</span><span class="n">end</span><span class="p">(</span><span class="p">)</span><span class="p">)</span><span class="w"> </span><span class="k">return</span><span class="w"> </span><span class="n">UNKNOWN</span><span class="p">;</span></span><span class="ln sl z3"><span class="w">    </span><span class="k">return</span><span class="w"> </span><span class="n">grandfather</span><span class="o">-</span><span class="o">&gt;</span><span class="n">second</span><span class="p">;</span></span><span class="ln sl z3"><span class="p">}</span></span><span class="ln"></span><span class="ln"><span class="kt">int</span><span class="w"> </span><span class="nf">main</span><span class="p">(</span><span class="p">)</span><span class="w"> </span><span class="p">{</span></span><span class="ln"><span class="w">    </span><span class="n">ios_base</span><span class="o">:</span><span class="o">:</span><span class="n">sync_with_stdio</span><span class="p">(</span><span class="nb">false</span><span class="p">)</span><span class="p">;</span></span><span class="ln"><span class="w">    </span><span class="n">cin</span><span class="p">.</span><span class="n">tie</span><span class="p">(</span><span class="nb">nullptr</span><span class="p">)</span><span class="p">;</span></span><span class="ln"></span><span class="ln"><span class="w">    </span><span class="kt">int</span><span class="w"> </span><span class="n">relationCount</span><span class="p">,</span><span class="w"> </span><span class="n">queryCount</span><span class="p">;</span></span><span class="ln"><span class="w">    </span><span class="n">cin</span><span class="w"> </span><span class="o">&gt;</span><span class="o">&gt;</span><span class="w"> </span><span class="n">relationCount</span><span class="w"> </span><span class="o">&gt;</span><span class="o">&gt;</span><span class="w"> </span><span class="n">queryCount</span><span class="p">;</span></span><span class="ln"><span class="w">    </span><span class="n">fatherOf</span><span class="p">.</span><span class="n">reserve</span><span class="p">(</span><span class="mi">2</span><span class="w"> </span><span class="o">*</span><span class="w"> </span><span class="n">relationCount</span><span class="p">)</span><span class="p">;</span><span class="w">         </span><span class="c1">// one allocation instead of repeated rehashing</span></span><span class="ln"></span><span class="ln sl z2"><span class="w">    </span><span class="c1">// relation = 0, 1, ..., relationCount-1: store each &quot;father -&gt; son&quot; edge</span><span class="sbadge z2">2</span></span><span class="ln sl z2"><span class="w">    </span><span class="k">for</span><span class="w"> </span><span class="p">(</span><span class="kt">int</span><span class="w"> </span><span class="n">relation</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mi">0</span><span class="p">;</span><span class="w"> </span><span class="n">relation</span><span class="w"> </span><span class="o">&lt;</span><span class="w"> </span><span class="n">relationCount</span><span class="p">;</span><span class="w"> </span><span class="n">relation</span><span class="o">+</span><span class="o">+</span><span class="p">)</span><span class="w"> </span><span class="p">{</span></span><span class="ln sl z2"><span class="w">        </span><span class="kt">long</span><span class="w"> </span><span class="kt">long</span><span class="w"> </span><span class="n">father</span><span class="p">,</span><span class="w"> </span><span class="n">son</span><span class="p">;</span></span><span class="ln sl z2"><span class="w">        </span><span class="n">cin</span><span class="w"> </span><span class="o">&gt;</span><span class="o">&gt;</span><span class="w"> </span><span class="n">father</span><span class="w"> </span><span class="o">&gt;</span><span class="o">&gt;</span><span class="w"> </span><span class="n">son</span><span class="p">;</span></span><span class="ln sl z2"><span class="w">        </span><span class="n">fatherOf</span><span class="p">[</span><span class="n">son</span><span class="p">]</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">father</span><span class="p">;</span></span><span class="ln sl z2"><span class="w">    </span><span class="p">}</span></span><span class="ln"></span><span class="ln"><span class="w">    </span><span class="c1">// query = 0, 1, ..., queryCount-1: answer in input order</span></span><span class="ln"><span class="w">    </span><span class="k">for</span><span class="w"> </span><span class="p">(</span><span class="kt">int</span><span class="w"> </span><span class="n">query</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mi">0</span><span class="p">;</span><span class="w"> </span><span class="n">query</span><span class="w"> </span><span class="o">&lt;</span><span class="w"> </span><span class="n">queryCount</span><span class="p">;</span><span class="w"> </span><span class="n">query</span><span class="o">+</span><span class="o">+</span><span class="p">)</span><span class="w"> </span><span class="p">{</span></span><span class="ln"><span class="w">        </span><span class="kt">long</span><span class="w"> </span><span class="kt">long</span><span class="w"> </span><span class="n">first</span><span class="p">,</span><span class="w"> </span><span class="n">second</span><span class="p">;</span></span><span class="ln"><span class="w">        </span><span class="n">cin</span><span class="w"> </span><span class="o">&gt;</span><span class="o">&gt;</span><span class="w"> </span><span class="n">first</span><span class="w"> </span><span class="o">&gt;</span><span class="o">&gt;</span><span class="w"> </span><span class="n">second</span><span class="p">;</span></span><span class="ln sl z3"><span class="w">        </span><span class="kt">long</span><span class="w"> </span><span class="kt">long</span><span class="w"> </span><span class="n">grandfatherFirst</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">grandfatherOf</span><span class="p">(</span><span class="n">first</span><span class="p">)</span><span class="p">;</span><span class="sbadge z3">3</span></span><span class="ln sl z3"><span class="w">        </span><span class="c1">// cousins: two different people whose (known) grandfathers are the same person</span></span><span class="ln sl z3"><span class="w">        </span><span class="kt">bool</span><span class="w"> </span><span class="n">cousins</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">first</span><span class="w"> </span><span class="o">!</span><span class="o">=</span><span class="w"> </span><span class="n">second</span><span class="w"> </span><span class="o">&amp;</span><span class="o">&amp;</span><span class="w"> </span><span class="n">grandfatherFirst</span><span class="w"> </span><span class="o">!</span><span class="o">=</span><span class="w"> </span><span class="n">UNKNOWN</span></span><span class="ln sl z3"><span class="w">                       </span><span class="o">&amp;</span><span class="o">&amp;</span><span class="w"> </span><span class="n">grandfatherFirst</span><span class="w"> </span><span class="o">=</span><span class="o">=</span><span class="w"> </span><span class="n">grandfatherOf</span><span class="p">(</span><span class="n">second</span><span class="p">)</span><span class="p">;</span></span><span class="ln sl z3"><span class="w">        </span><span class="n">cout</span><span class="w"> </span><span class="o">&lt;</span><span class="o">&lt;</span><span class="w"> </span><span class="p">(</span><span class="n">cousins</span><span class="w"> </span><span class="o">?</span><span class="w"> </span><span class="s">&quot;</span><span class="s">YES</span><span class="se">\n</span><span class="s">&quot;</span><span class="w"> </span><span class="o">:</span><span class="w"> </span><span class="s">&quot;</span><span class="s">NO</span><span class="se">\n</span><span class="s">&quot;</span><span class="p">)</span><span class="p">;</span></span><span class="ln"><span class="w">    </span><span class="p">}</span></span><span class="ln"><span class="p">}</span></span></pre></div>
+<div class="probhead" id="th-ex04m1_sort"><span class="stepn">4</span><div class="pbody"><div class="pidline"><code>ex04m1_sort</code> <span class="stars">★★☆</span></div><h3>เรียงสามค่าด้วยการสลับน้อยที่สุด</h3><div class="pkey">อาร์เรย์ที่เรียงแล้วแบ่งเป็นสามโซน นับ misplaced[zone][value] คู่ที่อยู่ในโซนของกันและกันใช้การสลับครั้งเดียว ที่เหลือเป็นวงสามตัว ใช้สองครั้งต่อสามตัว</div><a class="full" href="ex04m1_sort.html">หน้าเต็ม: วิธีคิด + ภาพจำลองทีละขั้น →</a></div></div>
+<p><strong>ใหม่: นับสองรอบ แล้วคิดจากจำนวนนับ</strong> การนับรอบแรกให้โซนของอาร์เรย์ที่เรียงแล้ว (1 ทั้งหมดก่อน แล้ว 2 แล้ว 3) การนับรอบที่สอง <code>misplaced[zone][value]</code> บอกว่าแต่ละค่าอยู่ในแต่ละโซนกี่ตัว คำตอบคือสูตรจากเลขเก้าตัวนี้: ทุกคู่ที่อยู่ในโซนของกันและกันใช้การสลับหนึ่งครั้ง ที่เหลือเป็นวงสามตัวที่ใช้การสลับสองครั้งต่อสามตัว</p>
+<ul>
+<li><span class="slot z1">1</span> <code>countOf[4]</code> และ <code>misplaced[4][4]</code></li>
+<li><span class="slot z2">2</span> รอบหนึ่งนับค่า อีกรอบจัดแต่ละตำแหน่งตามโซน</li>
+<li><span class="slot z3">3</span> <code>pairSwaps + leftInCycles / 3 * 2</code></li>
+</ul>
+<div class="codebox"><div class="cbar"><span>ex04m1_sort / main.cpp</span><span class="sp"></span><a href="code/ex04m1_sort__main.cpp" download>⬇ .cpp</a><button data-copy="code117">Copy</button></div><pre class="hl"><code id="code117" hidden>#include &lt;iostream&gt;
+#include &lt;vector&gt;
+#include &lt;algorithm&gt;
+using namespace std;
+
+int main() {
+    ios_base::sync_with_stdio(false);
+    cin.tie(nullptr);
+
+    int n;
+    cin &gt;&gt; n;
+    vector&lt;int&gt; values(n);
+    int countOf[4] = {};                       // countOf[v] = how many times v (1..3) appears
+
+    // index = 0, 1, ..., n-1: read the array and count each value
+    for (int index = 0; index &lt; n; index++) {
+        cin &gt;&gt; values[index];
+        countOf[values[index]]++;
+    }
+
+    // In the sorted array, value 1 occupies [0, endOfOnes), 2 occupies [endOfOnes, endOfTwos),
+    // 3 occupies [endOfTwos, n). Call these the zones of 1, 2 and 3.
+    int endOfOnes = countOf[1];
+    int endOfTwos = countOf[1] + countOf[2];
+
+    // misplaced[zone][value] = how many `value`s sit inside the zone that belongs to `zone`
+    long long misplaced[4][4] = {};
+    // index = 0, 1, ..., n-1: classify every position by (its zone, the value it holds)
+    for (int index = 0; index &lt; n; index++) {
+        int zone = index &lt; endOfOnes ? 1 : (index &lt; endOfTwos ? 2 : 3);
+        misplaced[zone][values[index]]++;
+    }
+
+    // 2-cycles: a 2 in the 1-zone and a 1 in the 2-zone fix each other with ONE swap
+    long long pairSwaps = min(misplaced[1][2], misplaced[2][1])
+                        + min(misplaced[1][3], misplaced[3][1])
+                        + min(misplaced[2][3], misplaced[3][2]);
+
+    long long wrongTotal = misplaced[1][2] + misplaced[2][1] + misplaced[1][3]
+                         + misplaced[3][1] + misplaced[2][3] + misplaced[3][2];
+
+    // everything left forms 3-cycles (1-&gt;2-&gt;3-&gt;1 or reverse): TWO swaps fix three elements
+    long long leftInCycles = wrongTotal - 2 * pairSwaps;
+    cout &lt;&lt; pairSwaps + leftInCycles / 3 * 2 &lt;&lt; &#x27;\n&#x27;;
+}
+</code><span class="ln"><span class="cp">#</span><span class="cp">include</span><span class="w"> </span><span class="cpf">&lt;iostream&gt;</span></span><span class="ln"><span class="cp">#</span><span class="cp">include</span><span class="w"> </span><span class="cpf">&lt;vector&gt;</span></span><span class="ln"><span class="cp">#</span><span class="cp">include</span><span class="w"> </span><span class="cpf">&lt;algorithm&gt;</span></span><span class="ln"><span class="k">using</span><span class="w"> </span><span class="k">namespace</span><span class="w"> </span><span class="nn">std</span><span class="p">;</span></span><span class="ln"></span><span class="ln"><span class="kt">int</span><span class="w"> </span><span class="nf">main</span><span class="p">(</span><span class="p">)</span><span class="w"> </span><span class="p">{</span></span><span class="ln"><span class="w">    </span><span class="n">ios_base</span><span class="o">:</span><span class="o">:</span><span class="n">sync_with_stdio</span><span class="p">(</span><span class="nb">false</span><span class="p">)</span><span class="p">;</span></span><span class="ln"><span class="w">    </span><span class="n">cin</span><span class="p">.</span><span class="n">tie</span><span class="p">(</span><span class="nb">nullptr</span><span class="p">)</span><span class="p">;</span></span><span class="ln"></span><span class="ln"><span class="w">    </span><span class="kt">int</span><span class="w"> </span><span class="n">n</span><span class="p">;</span></span><span class="ln"><span class="w">    </span><span class="n">cin</span><span class="w"> </span><span class="o">&gt;</span><span class="o">&gt;</span><span class="w"> </span><span class="n">n</span><span class="p">;</span></span><span class="ln"><span class="w">    </span><span class="n">vector</span><span class="o">&lt;</span><span class="kt">int</span><span class="o">&gt;</span><span class="w"> </span><span class="n">values</span><span class="p">(</span><span class="n">n</span><span class="p">)</span><span class="p">;</span></span><span class="ln sl z1"><span class="w">    </span><span class="kt">int</span><span class="w"> </span><span class="n">countOf</span><span class="p">[</span><span class="mi">4</span><span class="p">]</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="p">{</span><span class="p">}</span><span class="p">;</span><span class="w">                       </span><span class="c1">// countOf[v] = how many times v (1..3) appears</span><span class="sbadge z1">1</span></span><span class="ln"></span><span class="ln sl z2"><span class="w">    </span><span class="c1">// index = 0, 1, ..., n-1: read the array and count each value</span><span class="sbadge z2">2</span></span><span class="ln sl z2"><span class="w">    </span><span class="k">for</span><span class="w"> </span><span class="p">(</span><span class="kt">int</span><span class="w"> </span><span class="n">index</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mi">0</span><span class="p">;</span><span class="w"> </span><span class="n">index</span><span class="w"> </span><span class="o">&lt;</span><span class="w"> </span><span class="n">n</span><span class="p">;</span><span class="w"> </span><span class="n">index</span><span class="o">+</span><span class="o">+</span><span class="p">)</span><span class="w"> </span><span class="p">{</span></span><span class="ln sl z2"><span class="w">        </span><span class="n">cin</span><span class="w"> </span><span class="o">&gt;</span><span class="o">&gt;</span><span class="w"> </span><span class="n">values</span><span class="p">[</span><span class="n">index</span><span class="p">]</span><span class="p">;</span></span><span class="ln sl z2"><span class="w">        </span><span class="n">countOf</span><span class="p">[</span><span class="n">values</span><span class="p">[</span><span class="n">index</span><span class="p">]</span><span class="p">]</span><span class="o">+</span><span class="o">+</span><span class="p">;</span></span><span class="ln sl z2"><span class="w">    </span><span class="p">}</span></span><span class="ln sl z2"></span><span class="ln sl z2"><span class="w">    </span><span class="c1">// In the sorted array, value 1 occupies [0, endOfOnes), 2 occupies [endOfOnes, endOfTwos),</span></span><span class="ln sl z2"><span class="w">    </span><span class="c1">// 3 occupies [endOfTwos, n). Call these the zones of 1, 2 and 3.</span></span><span class="ln sl z2"><span class="w">    </span><span class="kt">int</span><span class="w"> </span><span class="n">endOfOnes</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">countOf</span><span class="p">[</span><span class="mi">1</span><span class="p">]</span><span class="p">;</span></span><span class="ln sl z2"><span class="w">    </span><span class="kt">int</span><span class="w"> </span><span class="n">endOfTwos</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">countOf</span><span class="p">[</span><span class="mi">1</span><span class="p">]</span><span class="w"> </span><span class="o">+</span><span class="w"> </span><span class="n">countOf</span><span class="p">[</span><span class="mi">2</span><span class="p">]</span><span class="p">;</span></span><span class="ln"></span><span class="ln sl z1"><span class="w">    </span><span class="c1">// misplaced[zone][value] = how many `value`s sit inside the zone that belongs to `zone`</span><span class="sbadge z1">1</span></span><span class="ln sl z1"><span class="w">    </span><span class="kt">long</span><span class="w"> </span><span class="kt">long</span><span class="w"> </span><span class="n">misplaced</span><span class="p">[</span><span class="mi">4</span><span class="p">]</span><span class="p">[</span><span class="mi">4</span><span class="p">]</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="p">{</span><span class="p">}</span><span class="p">;</span></span><span class="ln sl z2"><span class="w">    </span><span class="c1">// index = 0, 1, ..., n-1: classify every position by (its zone, the value it holds)</span><span class="sbadge z2">2</span></span><span class="ln sl z2"><span class="w">    </span><span class="k">for</span><span class="w"> </span><span class="p">(</span><span class="kt">int</span><span class="w"> </span><span class="n">index</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mi">0</span><span class="p">;</span><span class="w"> </span><span class="n">index</span><span class="w"> </span><span class="o">&lt;</span><span class="w"> </span><span class="n">n</span><span class="p">;</span><span class="w"> </span><span class="n">index</span><span class="o">+</span><span class="o">+</span><span class="p">)</span><span class="w"> </span><span class="p">{</span></span><span class="ln sl z2"><span class="w">        </span><span class="kt">int</span><span class="w"> </span><span class="n">zone</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">index</span><span class="w"> </span><span class="o">&lt;</span><span class="w"> </span><span class="n">endOfOnes</span><span class="w"> </span><span class="o">?</span><span class="w"> </span><span class="mi">1</span><span class="w"> </span><span class="o">:</span><span class="w"> </span><span class="p">(</span><span class="n">index</span><span class="w"> </span><span class="o">&lt;</span><span class="w"> </span><span class="n">endOfTwos</span><span class="w"> </span><span class="o">?</span><span class="w"> </span><span class="mi">2</span><span class="w"> </span><span class="o">:</span><span class="w"> </span><span class="mi">3</span><span class="p">)</span><span class="p">;</span></span><span class="ln sl z2"><span class="w">        </span><span class="n">misplaced</span><span class="p">[</span><span class="n">zone</span><span class="p">]</span><span class="p">[</span><span class="n">values</span><span class="p">[</span><span class="n">index</span><span class="p">]</span><span class="p">]</span><span class="o">+</span><span class="o">+</span><span class="p">;</span></span><span class="ln sl z2"><span class="w">    </span><span class="p">}</span></span><span class="ln"></span><span class="ln sl z3"><span class="w">    </span><span class="c1">// 2-cycles: a 2 in the 1-zone and a 1 in the 2-zone fix each other with ONE swap</span><span class="sbadge z3">3</span></span><span class="ln sl z3"><span class="w">    </span><span class="kt">long</span><span class="w"> </span><span class="kt">long</span><span class="w"> </span><span class="n">pairSwaps</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">min</span><span class="p">(</span><span class="n">misplaced</span><span class="p">[</span><span class="mi">1</span><span class="p">]</span><span class="p">[</span><span class="mi">2</span><span class="p">]</span><span class="p">,</span><span class="w"> </span><span class="n">misplaced</span><span class="p">[</span><span class="mi">2</span><span class="p">]</span><span class="p">[</span><span class="mi">1</span><span class="p">]</span><span class="p">)</span></span><span class="ln sl z3"><span class="w">                        </span><span class="o">+</span><span class="w"> </span><span class="n">min</span><span class="p">(</span><span class="n">misplaced</span><span class="p">[</span><span class="mi">1</span><span class="p">]</span><span class="p">[</span><span class="mi">3</span><span class="p">]</span><span class="p">,</span><span class="w"> </span><span class="n">misplaced</span><span class="p">[</span><span class="mi">3</span><span class="p">]</span><span class="p">[</span><span class="mi">1</span><span class="p">]</span><span class="p">)</span></span><span class="ln sl z3"><span class="w">                        </span><span class="o">+</span><span class="w"> </span><span class="n">min</span><span class="p">(</span><span class="n">misplaced</span><span class="p">[</span><span class="mi">2</span><span class="p">]</span><span class="p">[</span><span class="mi">3</span><span class="p">]</span><span class="p">,</span><span class="w"> </span><span class="n">misplaced</span><span class="p">[</span><span class="mi">3</span><span class="p">]</span><span class="p">[</span><span class="mi">2</span><span class="p">]</span><span class="p">)</span><span class="p">;</span></span><span class="ln sl z3"></span><span class="ln sl z3"><span class="w">    </span><span class="kt">long</span><span class="w"> </span><span class="kt">long</span><span class="w"> </span><span class="n">wrongTotal</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">misplaced</span><span class="p">[</span><span class="mi">1</span><span class="p">]</span><span class="p">[</span><span class="mi">2</span><span class="p">]</span><span class="w"> </span><span class="o">+</span><span class="w"> </span><span class="n">misplaced</span><span class="p">[</span><span class="mi">2</span><span class="p">]</span><span class="p">[</span><span class="mi">1</span><span class="p">]</span><span class="w"> </span><span class="o">+</span><span class="w"> </span><span class="n">misplaced</span><span class="p">[</span><span class="mi">1</span><span class="p">]</span><span class="p">[</span><span class="mi">3</span><span class="p">]</span></span><span class="ln sl z3"><span class="w">                         </span><span class="o">+</span><span class="w"> </span><span class="n">misplaced</span><span class="p">[</span><span class="mi">3</span><span class="p">]</span><span class="p">[</span><span class="mi">1</span><span class="p">]</span><span class="w"> </span><span class="o">+</span><span class="w"> </span><span class="n">misplaced</span><span class="p">[</span><span class="mi">2</span><span class="p">]</span><span class="p">[</span><span class="mi">3</span><span class="p">]</span><span class="w"> </span><span class="o">+</span><span class="w"> </span><span class="n">misplaced</span><span class="p">[</span><span class="mi">3</span><span class="p">]</span><span class="p">[</span><span class="mi">2</span><span class="p">]</span><span class="p">;</span></span><span class="ln sl z3"></span><span class="ln sl z3"><span class="w">    </span><span class="c1">// everything left forms 3-cycles (1-&gt;2-&gt;3-&gt;1 or reverse): TWO swaps fix three elements</span></span><span class="ln sl z3"><span class="w">    </span><span class="kt">long</span><span class="w"> </span><span class="kt">long</span><span class="w"> </span><span class="n">leftInCycles</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">wrongTotal</span><span class="w"> </span><span class="o">-</span><span class="w"> </span><span class="mi">2</span><span class="w"> </span><span class="o">*</span><span class="w"> </span><span class="n">pairSwaps</span><span class="p">;</span></span><span class="ln sl z3"><span class="w">    </span><span class="n">cout</span><span class="w"> </span><span class="o">&lt;</span><span class="o">&lt;</span><span class="w"> </span><span class="n">pairSwaps</span><span class="w"> </span><span class="o">+</span><span class="w"> </span><span class="n">leftInCycles</span><span class="w"> </span><span class="o">/</span><span class="w"> </span><span class="mi">3</span><span class="w"> </span><span class="o">*</span><span class="w"> </span><span class="mi">2</span><span class="w"> </span><span class="o">&lt;</span><span class="o">&lt;</span><span class="w"> </span><span class="sc">&#x27;</span><span class="sc">\n</span><span class="sc">&#x27;</span><span class="p">;</span></span><span class="ln"><span class="p">}</span></span></pre></div>
+<div class="probhead" id="th-a66_q2a_insertion_count"><span class="stepn">5</span><div class="pbody"><div class="pidline"><code>a66_q2a_insertion_count</code> <span class="stars">★★☆</span></div><h3>นับการเลื่อนใน Insertion Sort</h3><div class="pkey">ค่า k ถูกบรรทัด 07 เลื่อนหนึ่งครั้งต่อค่าที่ใหญ่กว่าซึ่งอยู่ทางซ้ายของมัน นับสิ่งนี้ให้ทุกค่าในการสแกนซ้ายไปขวารอบเดียวด้วย Fenwick tree บนค่า แล้วตอบทุกคำถามจากตาราง</div><a class="full" href="a66_q2a_insertion_count.html">หน้าเต็ม: วิธีคิด + ภาพจำลองทีละขั้น →</a></div></div>
+<p><strong>ใหม่: ลำดับมีผล จึงนับระหว่างกวาด</strong> ค่า v ถูกเลื่อนหนึ่งครั้งต่อค่าที่ใหญ่กว่าที่อยู่ทางซ้าย กวาดจากซ้ายไปขวา ก่อนทำเครื่องหมาย <code>A[index]</code> เราเห็นค่ามาแล้ว <code>index</code> ตัวพอดี "ตัวที่ใหญ่กว่าทางซ้าย" จึงเท่ากับ <code>index − (ค่าที่เห็นแล้วที่ ≤ A[index])</code> Fenwick tree ตอบ "ค่าที่เห็นแล้วมีกี่ตัวที่ ≤ v" และบันทึกค่าใหม่ ทั้งสองอย่างใน O(log n)</p>
+<ul>
+<li><span class="slot z1">1</span> Fenwick tree <code>seenCount</code> พร้อม <code>markSeen</code> / <code>countSeenAtMost</code> และตาราง <code>shiftsOf</code></li>
+<li><span class="slot z2">2</span> ซ้ายไปขวา: <code>shiftsOf[value] = index − countSeenAtMost(value)</code> แล้ว <code>markSeen(value)</code></li>
+<li><span class="slot z3">3</span> แต่ละคำถามคือ <code>shiftsOf[value]</code></li>
+</ul>
+<div class="codebox"><div class="cbar"><span>a66_q2a_insertion_count / main.cpp</span><span class="sp"></span><a href="code/a66_q2a_insertion_count__main.cpp" download>⬇ .cpp</a><button data-copy="code118">Copy</button></div><pre class="hl"><code id="code118" hidden>#include &lt;iostream&gt;
+#include &lt;vector&gt;
+using namespace std;
+
+// Fenwick tree (binary indexed tree) over the VALUES 1..n.
+// seenCount[...] stores partial counts so that &quot;how many seen values are &lt;= v&quot; takes O(log n).
+int n;
+vector&lt;int&gt; seenCount;
+
+void markSeen(int value) {
+    // node = value, then climb: node += lowbit(node), visiting every cell whose range covers value
+    for (int node = value; node &lt;= n; node += node &amp; (-node)) seenCount[node]++;
+}
+
+int countSeenAtMost(int value) {
+    // node = value, then descend: node -= lowbit(node); the visited ranges tile 1..value exactly
+    int total = 0;
+    for (int node = value; node &gt; 0; node -= node &amp; (-node)) total += seenCount[node];
+    return total;
+}
+
+int main() {
+    ios_base::sync_with_stdio(false);
+    cin.tie(nullptr);
+
+    int queryCount;
+    cin &gt;&gt; n &gt;&gt; queryCount;
+    seenCount.assign(n + 1, 0);
+
+    // shiftsOf[value] = how many elements LEFT of value are LARGER than it
+    //                 = how many times line 07 moves this value one cell to the left
+    vector&lt;int&gt; shiftsOf(n + 1);
+
+    // index = 0, 1, ..., n-1 (left to right): before marking A[index], exactly `index`
+    // values are seen, all of them to its left; those not &lt;= A[index] are larger.
+    for (int index = 0; index &lt; n; index++) {
+        int value;
+        cin &gt;&gt; value;
+        shiftsOf[value] = index - countSeenAtMost(value);
+        markSeen(value);
+    }
+
+    // answer every query in O(1) from the precomputed table
+    for (int query = 0; query &lt; queryCount; query++) {
+        int value;
+        cin &gt;&gt; value;
+        cout &lt;&lt; shiftsOf[value] &lt;&lt; &#x27;\n&#x27;;
+    }
+}
+</code><span class="ln"><span class="cp">#</span><span class="cp">include</span><span class="w"> </span><span class="cpf">&lt;iostream&gt;</span></span><span class="ln"><span class="cp">#</span><span class="cp">include</span><span class="w"> </span><span class="cpf">&lt;vector&gt;</span></span><span class="ln"><span class="k">using</span><span class="w"> </span><span class="k">namespace</span><span class="w"> </span><span class="nn">std</span><span class="p">;</span></span><span class="ln"></span><span class="ln sl z1"><span class="c1">// Fenwick tree (binary indexed tree) over the VALUES 1..n.</span><span class="sbadge z1">1</span></span><span class="ln sl z1"><span class="c1">// seenCount[...] stores partial counts so that &quot;how many seen values are &lt;= v&quot; takes O(log n).</span></span><span class="ln sl z1"><span class="kt">int</span><span class="w"> </span><span class="n">n</span><span class="p">;</span></span><span class="ln sl z1"><span class="n">vector</span><span class="o">&lt;</span><span class="kt">int</span><span class="o">&gt;</span><span class="w"> </span><span class="n">seenCount</span><span class="p">;</span></span><span class="ln sl z1"></span><span class="ln sl z1"><span class="kt">void</span><span class="w"> </span><span class="nf">markSeen</span><span class="p">(</span><span class="kt">int</span><span class="w"> </span><span class="n">value</span><span class="p">)</span><span class="w"> </span><span class="p">{</span></span><span class="ln sl z1"><span class="w">    </span><span class="c1">// node = value, then climb: node += lowbit(node), visiting every cell whose range covers value</span></span><span class="ln sl z1"><span class="w">    </span><span class="k">for</span><span class="w"> </span><span class="p">(</span><span class="kt">int</span><span class="w"> </span><span class="n">node</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">value</span><span class="p">;</span><span class="w"> </span><span class="n">node</span><span class="w"> </span><span class="o">&lt;</span><span class="o">=</span><span class="w"> </span><span class="n">n</span><span class="p">;</span><span class="w"> </span><span class="n">node</span><span class="w"> </span><span class="o">+</span><span class="o">=</span><span class="w"> </span><span class="n">node</span><span class="w"> </span><span class="o">&amp;</span><span class="w"> </span><span class="p">(</span><span class="o">-</span><span class="n">node</span><span class="p">)</span><span class="p">)</span><span class="w"> </span><span class="n">seenCount</span><span class="p">[</span><span class="n">node</span><span class="p">]</span><span class="o">+</span><span class="o">+</span><span class="p">;</span></span><span class="ln sl z1"><span class="p">}</span></span><span class="ln sl z1"></span><span class="ln sl z1"><span class="kt">int</span><span class="w"> </span><span class="nf">countSeenAtMost</span><span class="p">(</span><span class="kt">int</span><span class="w"> </span><span class="n">value</span><span class="p">)</span><span class="w"> </span><span class="p">{</span></span><span class="ln sl z1"><span class="w">    </span><span class="c1">// node = value, then descend: node -= lowbit(node); the visited ranges tile 1..value exactly</span></span><span class="ln sl z1"><span class="w">    </span><span class="kt">int</span><span class="w"> </span><span class="n">total</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mi">0</span><span class="p">;</span></span><span class="ln sl z1"><span class="w">    </span><span class="k">for</span><span class="w"> </span><span class="p">(</span><span class="kt">int</span><span class="w"> </span><span class="n">node</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">value</span><span class="p">;</span><span class="w"> </span><span class="n">node</span><span class="w"> </span><span class="o">&gt;</span><span class="w"> </span><span class="mi">0</span><span class="p">;</span><span class="w"> </span><span class="n">node</span><span class="w"> </span><span class="o">-</span><span class="o">=</span><span class="w"> </span><span class="n">node</span><span class="w"> </span><span class="o">&amp;</span><span class="w"> </span><span class="p">(</span><span class="o">-</span><span class="n">node</span><span class="p">)</span><span class="p">)</span><span class="w"> </span><span class="n">total</span><span class="w"> </span><span class="o">+</span><span class="o">=</span><span class="w"> </span><span class="n">seenCount</span><span class="p">[</span><span class="n">node</span><span class="p">]</span><span class="p">;</span></span><span class="ln sl z1"><span class="w">    </span><span class="k">return</span><span class="w"> </span><span class="n">total</span><span class="p">;</span></span><span class="ln sl z1"><span class="p">}</span></span><span class="ln"></span><span class="ln"><span class="kt">int</span><span class="w"> </span><span class="nf">main</span><span class="p">(</span><span class="p">)</span><span class="w"> </span><span class="p">{</span></span><span class="ln"><span class="w">    </span><span class="n">ios_base</span><span class="o">:</span><span class="o">:</span><span class="n">sync_with_stdio</span><span class="p">(</span><span class="nb">false</span><span class="p">)</span><span class="p">;</span></span><span class="ln"><span class="w">    </span><span class="n">cin</span><span class="p">.</span><span class="n">tie</span><span class="p">(</span><span class="nb">nullptr</span><span class="p">)</span><span class="p">;</span></span><span class="ln"></span><span class="ln"><span class="w">    </span><span class="kt">int</span><span class="w"> </span><span class="n">queryCount</span><span class="p">;</span></span><span class="ln"><span class="w">    </span><span class="n">cin</span><span class="w"> </span><span class="o">&gt;</span><span class="o">&gt;</span><span class="w"> </span><span class="n">n</span><span class="w"> </span><span class="o">&gt;</span><span class="o">&gt;</span><span class="w"> </span><span class="n">queryCount</span><span class="p">;</span></span><span class="ln"><span class="w">    </span><span class="n">seenCount</span><span class="p">.</span><span class="n">assign</span><span class="p">(</span><span class="n">n</span><span class="w"> </span><span class="o">+</span><span class="w"> </span><span class="mi">1</span><span class="p">,</span><span class="w"> </span><span class="mi">0</span><span class="p">)</span><span class="p">;</span></span><span class="ln"></span><span class="ln sl z1"><span class="w">    </span><span class="c1">// shiftsOf[value] = how many elements LEFT of value are LARGER than it</span><span class="sbadge z1">1</span></span><span class="ln sl z1"><span class="w">    </span><span class="c1">//                 = how many times line 07 moves this value one cell to the left</span></span><span class="ln sl z1"><span class="w">    </span><span class="n">vector</span><span class="o">&lt;</span><span class="kt">int</span><span class="o">&gt;</span><span class="w"> </span><span class="n">shiftsOf</span><span class="p">(</span><span class="n">n</span><span class="w"> </span><span class="o">+</span><span class="w"> </span><span class="mi">1</span><span class="p">)</span><span class="p">;</span></span><span class="ln"></span><span class="ln sl z2"><span class="w">    </span><span class="c1">// index = 0, 1, ..., n-1 (left to right): before marking A[index], exactly `index`</span><span class="sbadge z2">2</span></span><span class="ln sl z2"><span class="w">    </span><span class="c1">// values are seen, all of them to its left; those not &lt;= A[index] are larger.</span></span><span class="ln sl z2"><span class="w">    </span><span class="k">for</span><span class="w"> </span><span class="p">(</span><span class="kt">int</span><span class="w"> </span><span class="n">index</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mi">0</span><span class="p">;</span><span class="w"> </span><span class="n">index</span><span class="w"> </span><span class="o">&lt;</span><span class="w"> </span><span class="n">n</span><span class="p">;</span><span class="w"> </span><span class="n">index</span><span class="o">+</span><span class="o">+</span><span class="p">)</span><span class="w"> </span><span class="p">{</span></span><span class="ln sl z2"><span class="w">        </span><span class="kt">int</span><span class="w"> </span><span class="n">value</span><span class="p">;</span></span><span class="ln sl z2"><span class="w">        </span><span class="n">cin</span><span class="w"> </span><span class="o">&gt;</span><span class="o">&gt;</span><span class="w"> </span><span class="n">value</span><span class="p">;</span></span><span class="ln sl z2"><span class="w">        </span><span class="n">shiftsOf</span><span class="p">[</span><span class="n">value</span><span class="p">]</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">index</span><span class="w"> </span><span class="o">-</span><span class="w"> </span><span class="n">countSeenAtMost</span><span class="p">(</span><span class="n">value</span><span class="p">)</span><span class="p">;</span></span><span class="ln sl z2"><span class="w">        </span><span class="n">markSeen</span><span class="p">(</span><span class="n">value</span><span class="p">)</span><span class="p">;</span></span><span class="ln sl z2"><span class="w">    </span><span class="p">}</span></span><span class="ln"></span><span class="ln sl z3"><span class="w">    </span><span class="c1">// answer every query in O(1) from the precomputed table</span><span class="sbadge z3">3</span></span><span class="ln sl z3"><span class="w">    </span><span class="k">for</span><span class="w"> </span><span class="p">(</span><span class="kt">int</span><span class="w"> </span><span class="n">query</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mi">0</span><span class="p">;</span><span class="w"> </span><span class="n">query</span><span class="w"> </span><span class="o">&lt;</span><span class="w"> </span><span class="n">queryCount</span><span class="p">;</span><span class="w"> </span><span class="n">query</span><span class="o">+</span><span class="o">+</span><span class="p">)</span><span class="w"> </span><span class="p">{</span></span><span class="ln sl z3"><span class="w">        </span><span class="kt">int</span><span class="w"> </span><span class="n">value</span><span class="p">;</span></span><span class="ln sl z3"><span class="w">        </span><span class="n">cin</span><span class="w"> </span><span class="o">&gt;</span><span class="o">&gt;</span><span class="w"> </span><span class="n">value</span><span class="p">;</span></span><span class="ln sl z3"><span class="w">        </span><span class="n">cout</span><span class="w"> </span><span class="o">&lt;</span><span class="o">&lt;</span><span class="w"> </span><span class="n">shiftsOf</span><span class="p">[</span><span class="n">value</span><span class="p">]</span><span class="w"> </span><span class="o">&lt;</span><span class="o">&lt;</span><span class="w"> </span><span class="sc">&#x27;</span><span class="sc">\n</span><span class="sc">&#x27;</span><span class="p">;</span></span><span class="ln sl z3"><span class="w">    </span><span class="p">}</span></span><span class="ln"><span class="p">}</span></span></pre></div>
+<h2 id="th-s6"><span class="sn">6</span>กับดัก</h2>
+<div class="box warn">
+<div class="bt">ความผิดพลาดที่ทำให้เสียคะแนน</div>
+<ul>
+<li><strong>ดัชนีเกินขอบ</strong> ตรวจว่าค่าอยู่ในอาร์เรย์ก่อนใช้ <code>seen[value]</code> (Check Mapping อ่านค่าได้ถึง 2·10⁹)</li>
+<li><strong><code>map[key]</code> แทรกค่า</strong> เปิดดูด้วย <code>find</code> ไม่อย่างนั้น key ที่ไม่มีจะกลายเป็น 0 เงียบ ๆ และแมปโตขึ้น</li>
+<li><strong>เรียงทั้งที่แค่นับก็พอ</strong> Election ต้องการแค่คะแนนอันดับ K: <code>nth_element</code> ใช้ O(m) ส่วน <code>sort</code> ใช้ O(m log m)</li>
+<li><strong>นับด้วย <code>int</code> เมื่อผลรวมใหญ่ได้</strong> ใน 3 Values Sort จำนวนนับใช้ <code>int</code> ได้ แต่สูตรที่รวมข้อมูล 10⁶ ตัวใช้ <code>long long</code> ปลอดภัยกว่า</li>
+</ul>
+</div></div>
+<div class="pn"><a class="pv" href="alg-prefix-sums.html"><small><span class="en">← previous algorithm</span><span class="th">← อัลกอริทึมก่อนหน้า</span></small><span class="en">Prefix sums</span><span class="th">ผลรวมสะสม (Prefix sums)</span></a><a class="nx" href="alg-one-pass.html"><small><span class="en">next algorithm →</span><span class="th">อัลกอริทึมถัดไป →</span></small><span class="en">One-pass scans: two pointers, sweep &amp; Kadane</span><span class="th">กวาดรอบเดียว: two pointers, sweep และ Kadane</span></a></div>
+
+</div></main>
+</div>
+<script src="assets/site.js"></script>
+</body>
+</html>
