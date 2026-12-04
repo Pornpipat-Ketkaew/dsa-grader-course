@@ -1,0 +1,6 @@
+{
+  "name": "complexity-course-build",
+  "private": true,
+  "description": "Build helpers for the time-complexity course: KaTeX renders math at build time, Playwright checks the pages.",
+  "dependencies": { "katex": "^0.16.22" }
+}
