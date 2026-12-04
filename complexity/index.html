@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>หน้าแรก · Time Complexity สำหรับสอบข้อเขียน</title>
+<script>(function(){try{var t=localStorage.getItem('tc-theme');document.documentElement.dataset.theme=t||((window.matchMedia&&matchMedia('(prefers-color-scheme: dark)').matches)?'dark':'light');}catch(e){}})();</script>
+<link rel="stylesheet" href="assets/katex.min.css">
+<link rel="stylesheet" href="assets/site.css">
+</head>
+<body class="pg-index">
+<header class="top">
+  <button id="menuBtn" title="เมนู">☰</button>
+  <a class="brand" href="index.html"><span class="logo">Θ</span><span class="bt">Time Complexity <small>สำหรับสอบข้อเขียน DSA</small></span></a>
+  <span class="sp"></span>
+  <a class="tbtn hide-sm" href="../index.html" title="กลับหน้าหลักของคอร์ส">หน้าหลัก DSA</a>
+  <button class="tbtn" id="solBtn" title="เปิด/ปิดเฉลยทุกข้อในหน้านี้">เปิดเฉลยทั้งหมด</button>
+  <button class="tbtn" id="themeBtn" title="สลับโหมดสว่าง / มืด">ธีม</button>
+</header>
+<div class="wrap">
+  <nav class="side"><ul class="chs"><li><a class="ch on" href="index.html"><span class="cn">⌂</span><span>หน้าแรก</span></a><ul class="toc"><li><a href="#บทเรยนทงหมด">บทเรียนทั้งหมด</a></li><li><a href="#แผนการอาน">แผนการอ่าน</a></li><li><a href="#ขอสอบแบบไหน-อยบทไหน">ข้อสอบแบบไหน อยู่บทไหน</a></li><li><a href="#สญลกษณทใชในคอรส">สัญลักษณ์ที่ใช้ในคอร์ส</a></li><li><a href="#ความถกตอง">ความถูกต้อง</a></li></ul></li><li><a class="ch" href="01-basics.html"><span class="cn">01</span><span>พื้นฐานการวิเคราะห์อัลกอริทึม</span></a></li><li><a class="ch" href="02-notation.html"><span class="cn">02</span><span>สัญกรณ์เชิงเส้นกำกับ O, Ω, Θ, o, ω</span></a></li><li><a class="ch" href="03-math.html"><span class="cn">03</span><span>เครื่องมือคณิตศาสตร์</span></a></li><li><a class="ch" href="04-loops.html"><span class="cn">04</span><span>วิเคราะห์โค้ดแบบวนลูป</span></a></li><li><a class="ch" href="05-recurrences.html"><span class="cn">05</span><span>โค้ดเรียกซ้ำและการแก้ recurrence (I)</span></a></li><li><a class="ch" href="06-master.html"><span class="cn">06</span><span>Recursion tree และ Master theorem (II)</span></a></li><li><a class="ch" href="07-amortized.html"><span class="cn">07</span><span>การวิเคราะห์แบบ amortized</span></a></li><li><a class="ch" href="08-data-structures.html"><span class="cn">08</span><span>ความซับซ้อนของโครงสร้างข้อมูล</span></a></li><li><a class="ch" href="09-sorting.html"><span class="cn">09</span><span>การเรียงลำดับ การค้นหา และขอบเขตล่าง</span></a></li><li><a class="ch" href="10-algorithms.html"><span class="cn">10</span><span>อัลกอริทึมกราฟ, DP, greedy และ P / NP</span></a></li><li><a class="ch" href="11-exam.html"><span class="cn">11</span><span>ชุดข้อสอบรวม (จำลองสนามจริง)</span></a></li><li><a class="ch" href="summary.html"><span class="cn">★</span><span>สรุปก่อนสอบ</span></a></li></ul></nav>
+  <main><article class="page md">
+<h1 id="time-complexity-สำหรบสอบขอเขยน-dsa">Time Complexity สำหรับสอบข้อเขียน DSA</h1>
+<p class="lead">คอร์สนี้เตรียมคุณสำหรับข้อสอบ <b>ข้อเขียน</b> วิชาโครงสร้างข้อมูลและอัลกอริทึม ที่เน้นทฤษฎีความซับซ้อน ไม่ใช่การเขียนโค้ดแบบ grader: นิยาม O/Ω/Θ และการพิสูจน์, การวิเคราะห์ลูปและการเรียกซ้ำ, การแก้ recurrence, amortized analysis, ความซับซ้อนของโครงสร้างข้อมูลและอัลกอริทึม, ขอบเขตล่าง และ P/NP</p>
+
+<div class="box note"><div class="bt">หมายเหตุ · มีอะไรในคอร์สนี้</div><ul>
+<li><strong>11 บทเรียน</strong> เรียงจากพื้นฐานไปยาก แต่ละบทมีนิยาม ทฤษฎีบท บทพิสูจน์ ตัวอย่างที่ทำให้ดูทีละขั้น และกล่อง "ระวัง" สำหรับจุดที่คนพลาดบ่อย</li>
+<li><strong>แบบฝึกหัดพร้อมเฉลยละเอียดทุกบท</strong> ระดับ ★☆☆ ง่าย ★★☆ กลาง ★★★ ยาก กด "ดูเฉลย" ใต้แต่ละข้อ หรือปุ่ม "เปิดเฉลยทั้งหมด" ด้านบน</li>
+<li><strong>ชุดข้อสอบรวม</strong> (บทที่ 11) จำลองข้อสอบจริงทุกรูปแบบ</li>
+<li><strong>หน้าสรุปก่อนสอบ</strong> หน้าเดียวจบ สำหรับทบทวนคืนก่อนสอบหรือเช้าวันสอบ (พิมพ์ได้)</li>
+</ul></div>
+
+<h2 id="บทเรยนทงหมด">บทเรียนทั้งหมด</h2>
+<div class="cards"><a class="card" href="01-basics.html"><span class="cn">01</span><b>พื้นฐานการวิเคราะห์อัลกอริทึม</b><small>นับจำนวนขั้นตอน, best / worst / average case, อัตราการเติบโต</small></a><a class="card" href="02-notation.html"><span class="cn">02</span><b>สัญกรณ์เชิงเส้นกำกับ O, Ω, Θ, o, ω</b><small>นิยาม, พิสูจน์ด้วย c และ n₀, ใช้ลิมิต, เรียงลำดับฟังก์ชัน</small></a><a class="card" href="03-math.html"><span class="cn">03</span><b>เครื่องมือคณิตศาสตร์</b><small>log, เลขยกกำลัง, ผลรวมอนุกรม, harmonic, Stirling, ประมาณด้วยอินทิกรัล</small></a><a class="card" href="04-loops.html"><span class="cn">04</span><b>วิเคราะห์โค้ดแบบวนลูป</b><small>ลูปซ้อน, ลูปที่ขึ้นกับตัวแปรนอก, ลูป log, ลูป harmonic, while</small></a><a class="card" href="05-recurrences.html"><span class="cn">05</span><b>โค้ดเรียกซ้ำและการแก้ recurrence (I)</b><small>เขียน recurrence จากโค้ด, วิธีแทนค่าซ้ำ, วิธีเดาแล้วพิสูจน์ (substitution)</small></a><a class="card" href="06-master.html"><span class="cn">06</span><b>Recursion tree และ Master theorem (II)</b><small>ต้นไม้การเรียกซ้ำ, Master theorem 3 กรณี, เปลี่ยนตัวแปร, recurrence เชิงเส้น</small></a><a class="card" href="07-amortized.html"><span class="cn">07</span><b>การวิเคราะห์แบบ amortized</b><small>aggregate, accounting, potential: dynamic array, binary counter, multipop</small></a><a class="card" href="08-data-structures.html"><span class="cn">08</span><b>ความซับซ้อนของโครงสร้างข้อมูล</b><small>array, list, stack/queue, heap, BST, AVL, hash, union-find, กราฟ</small></a><a class="card" href="09-sorting.html"><span class="cn">09</span><b>การเรียงลำดับ การค้นหา และขอบเขตล่าง</b><small>sort ทุกแบบ, quicksort เฉลี่ย, decision tree Ω(n log n), selection</small></a><a class="card" href="10-algorithms.html"><span class="cn">10</span><b>อัลกอริทึมกราฟ, DP, greedy และ P / NP</b><small>BFS/DFS, Dijkstra, Bellman-Ford, Floyd, MST, DP, pseudo-polynomial, NP</small></a><a class="card" href="11-exam.html"><span class="cn">11</span><b>ชุดข้อสอบรวม (จำลองสนามจริง)</b><small>ข้อสอบผสมทุกหัวข้อ พร้อมเฉลยละเอียด</small></a><a class="card" href="summary.html"><span class="cn">★</span><b>สรุปก่อนสอบ</b><small>หน้าเดียวจบ: สูตร ตาราง และวิธีคิด สำหรับทบทวนนาทีสุดท้าย</small></a></div>
+
+<h2 id="แผนการอาน">แผนการอ่าน</h2>
+<table>
+<thead>
+<tr>
+<th>เวลาที่มี</th>
+<th>แผน</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>1 สัปดาห์</strong></td>
+<td>วันละ 2 บท (01–10) ทำแบบฝึกหัดทุกข้อ วันสุดท้ายทำบทที่ 11 แบบจับเวลา แล้วอ่านหน้าสรุป</td>
+</tr>
+<tr>
+<td><strong>3 วัน</strong></td>
+<td>วันที่ 1: บท 02, 04 (หัวใจของข้อสอบ) · วันที่ 2: บท 05, 06, 07 · วันที่ 3: บท 08, 09, 10 แล้วทำบทที่ 11</td>
+</tr>
+<tr>
+<td><strong>คืนก่อนสอบ</strong></td>
+<td>อ่านหน้าสรุป แล้วทำแบบฝึกหัดระดับ ★☆☆ และ ★★☆ ของบท 02, 04, 06</td>
+</tr>
+</tbody>
+</table>
+<h2 id="ขอสอบแบบไหน-อยบทไหน">ข้อสอบแบบไหน อยู่บทไหน</h2>
+<table>
+<thead>
+<tr>
+<th>รูปแบบคำถามที่พบบ่อย</th>
+<th>บท</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>"จงพิสูจน์ว่า <span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mord mathnormal" style="margin-right:0.1076em;">f</span><span class="mopen">(</span><span class="mord mathnormal">n</span><span class="mclose">)</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">∈</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mord mathnormal" style="margin-right:0.0278em;">O</span><span class="mopen">(</span><span class="mord mathnormal" style="margin-right:0.0359em;">g</span><span class="mopen">(</span><span class="mord mathnormal">n</span><span class="mclose">))</span></span></span></span> โดยหาค่า <span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.4306em;"></span><span class="mord mathnormal">c</span></span></span></span> และ <span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.5806em;vertical-align:-0.15em;"></span><span class="mord"><span class="mord mathnormal">n</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3011em;"><span style="top:-2.55em;margin-left:0em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mtight">0</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span></span></span></span>"</td>
+<td><a href="02-notation.html">02</a></td>
+</tr>
+<tr>
+<td>"จงเรียงฟังก์ชันต่อไปนี้ตามอัตราการเติบโต"</td>
+<td><a href="02-notation.html">02</a>, <a href="03-math.html">03</a></td>
+</tr>
+<tr>
+<td>"จริงหรือเท็จ: ถ้า <span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.8889em;vertical-align:-0.1944em;"></span><span class="mord mathnormal" style="margin-right:0.1076em;">f</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">∈</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mord mathnormal" style="margin-right:0.0278em;">O</span><span class="mopen">(</span><span class="mord mathnormal" style="margin-right:0.0359em;">g</span><span class="mclose">)</span></span></span></span> แล้ว ..."</td>
+<td><a href="02-notation.html">02</a></td>
+</tr>
+<tr>
+<td>"จงหาความซับซ้อนของโค้ดต่อไปนี้" (ลูป)</td>
+<td><a href="04-loops.html">04</a></td>
+</tr>
+<tr>
+<td>"จงเขียน recurrence ของฟังก์ชันนี้และแก้"</td>
+<td><a href="05-recurrences.html">05</a>, <a href="06-master.html">06</a></td>
+</tr>
+<tr>
+<td>"จงใช้ Master theorem" / "ใช้ได้หรือไม่ เพราะอะไร"</td>
+<td><a href="06-master.html">06</a></td>
+</tr>
+<tr>
+<td>"จงพิสูจน์ด้วย substitution / induction"</td>
+<td><a href="05-recurrences.html">05</a></td>
+</tr>
+<tr>
+<td>"จงแสดงว่า amortized cost เป็น <span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mord mathnormal" style="margin-right:0.0278em;">O</span><span class="mopen">(</span><span class="mord">1</span><span class="mclose">)</span></span></span></span>"</td>
+<td><a href="07-amortized.html">07</a></td>
+</tr>
+<tr>
+<td>"build-heap ใช้เวลาเท่าไร พิสูจน์" / "ความสูงของ AVL"</td>
+<td><a href="08-data-structures.html">08</a></td>
+</tr>
+<tr>
+<td>"เปรียบเทียบ sort ต่าง ๆ" / "ทำไม comparison sort ต้อง <span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mord">Ω</span><span class="mopen">(</span><span class="mord mathnormal">n</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mop">lo<span style="margin-right:0.0139em;">g</span></span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord mathnormal">n</span><span class="mclose">)</span></span></span></span>"</td>
+<td><a href="09-sorting.html">09</a></td>
+</tr>
+<tr>
+<td>"Dijkstra/Prim/Kruskal ใช้เวลาเท่าไร" / "knapsack เป็น polynomial หรือไม่" / P, NP</td>
+<td><a href="10-algorithms.html">10</a></td>
+</tr>
+</tbody>
+</table>
+<h2 id="สญลกษณทใชในคอรส">สัญลักษณ์ที่ใช้ในคอร์ส</h2>
+<ul>
+<li><span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.8889em;vertical-align:-0.1944em;"></span><span class="mop">lo<span style="margin-right:0.0139em;">g</span></span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord mathnormal">n</span></span></span></span> หมายถึง <span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.9386em;vertical-align:-0.2441em;"></span><span class="mop"><span class="mop">lo<span style="margin-right:0.0139em;">g</span></span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.207em;"><span style="top:-2.4559em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mtight">2</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.2441em;"><span></span></span></span></span></span></span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord mathnormal">n</span></span></span></span> ถ้าไม่ระบุฐาน (ในทาง O ฐานไม่สำคัญ), <span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6944em;"></span><span class="mop">ln</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord mathnormal">n</span></span></span></span> คือ <span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.9386em;vertical-align:-0.2441em;"></span><span class="mop"><span class="mop">lo<span style="margin-right:0.0139em;">g</span></span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.0573em;"><span style="top:-2.4559em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mathnormal mtight">e</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.2441em;"><span></span></span></span></span></span></span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord mathnormal">n</span></span></span></span></li>
+<li><span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.8889em;vertical-align:-0.1944em;"></span><span class="mop">l<span style="margin-right:0.0139em;">g</span></span></span></span></span> ไม่ใช้ในคอร์สนี้ เพื่อไม่ให้สับสน</li>
+<li><span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.8889em;vertical-align:-0.1944em;"></span><span class="mord mathnormal" style="margin-right:0.1076em;">f</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">∈</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mord mathnormal" style="margin-right:0.0278em;">O</span><span class="mopen">(</span><span class="mord mathnormal" style="margin-right:0.0359em;">g</span><span class="mclose">)</span></span></span></span> เขียนแทนรูปที่ตำราหลายเล่มเขียนว่า <span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.8889em;vertical-align:-0.1944em;"></span><span class="mord mathnormal" style="margin-right:0.1076em;">f</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mord mathnormal" style="margin-right:0.0278em;">O</span><span class="mopen">(</span><span class="mord mathnormal" style="margin-right:0.0359em;">g</span><span class="mclose">)</span></span></span></span> (ความหมายเดียวกัน)</li>
+<li><span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.4306em;"></span><span class="mord mathnormal">n</span></span></span></span> คือขนาดอินพุต; สำหรับกราฟใช้ <span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6833em;"></span><span class="mord mathnormal" style="margin-right:0.2222em;">V</span></span></span></span> (จำนวนจุด) และ <span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6833em;"></span><span class="mord mathnormal" style="margin-right:0.0576em;">E</span></span></span></span> (จำนวนเส้น)</li>
+<li>★☆☆ ง่าย · ★★☆ กลาง · ★★★ ยาก</li>
+</ul>
+<div class="box tip"><div class="bt">เคล็ดลับ · ความสัมพันธ์กับส่วนอื่นของเว็บ</div><p>ถ้าต้องการฝึก <strong>เขียนโค้ด</strong> แบบ grader ให้ใช้ <a href="../algorithms/index.html">How &amp; Solution</a> และหนังสือเฉลยใน <a href="../index.html">หน้าหลัก</a> คอร์สนี้เน้น <strong>ทฤษฎี</strong> สำหรับข้อสอบข้อเขียนเท่านั้น</p></div>
+
+<h2 id="ความถกตอง">ความถูกต้อง</h2>
+<p>ทุกสูตรนับรอบของลูป คำตอบ recurrence และค่าเป๊ะในเฉลย ได้รับการตรวจด้วยสคริปต์ที่จำลองโค้ดจริงแล้วเทียบกับคำตอบ (ดู <code>complexity/src/check/</code> ใน repository) ถ้าพบจุดที่สงสัย สามารถแจ้งเพื่อแก้ไขได้</p>
+  <nav class="prevnext"><a class="pn next" href="01-basics.html"><small>ถัดไป →</small>พื้นฐานการวิเคราะห์อัลกอริทึม</a></nav>
+  </article></main>
+</div>
+<script src="assets/site.js"></script>
+</body>
+</html>

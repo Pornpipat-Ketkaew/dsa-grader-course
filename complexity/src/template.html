@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{TITLE}} · Time Complexity สำหรับสอบข้อเขียน</title>
+<script>(function(){try{var t=localStorage.getItem('tc-theme');document.documentElement.dataset.theme=t||((window.matchMedia&&matchMedia('(prefers-color-scheme: dark)').matches)?'dark':'light');}catch(e){}})();</script>
+<link rel="stylesheet" href="assets/katex.min.css">
+<link rel="stylesheet" href="assets/site.css">
+</head>
+<body class="{{PAGECLASS}}">
+<header class="top">
+  <button id="menuBtn" title="เมนู">☰</button>
+  <a class="brand" href="index.html"><span class="logo">Θ</span><span class="bt">Time Complexity <small>สำหรับสอบข้อเขียน DSA</small></span></a>
+  <span class="sp"></span>
+  <a class="tbtn hide-sm" href="../index.html" title="กลับหน้าหลักของคอร์ส">หน้าหลัก DSA</a>
+  <button class="tbtn" id="solBtn" title="เปิด/ปิดเฉลยทุกข้อในหน้านี้">เปิดเฉลยทั้งหมด</button>
+  <button class="tbtn" id="themeBtn" title="สลับโหมดสว่าง / มืด">ธีม</button>
+</header>
+<div class="wrap">
+  <nav class="side">{{SIDEBAR}}</nav>
+  <main><article class="page md">
+{{BODY}}
+  <nav class="prevnext">{{PREVNEXT}}</nav>
+  </article></main>
+</div>
+<script src="assets/site.js"></script>
+</body>
+</html>
